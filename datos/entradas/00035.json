@@ -1,0 +1,31 @@
+{
+ "id": 35,
+ "type": "post",
+ "title": "Lego vs Escher",
+ "slug": "lego-vs-escher",
+ "link": "/2007/02/24/lego-vs-escher/",
+ "date": "2007-02-24",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/uncategorized",
+   "name": "Sin Categoria"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><a href=\"http://bergoiata.org/fe/Escher-lego/MC.Escher_in_lego.jpg\"><img src=\"http://bergoiata.org/fe/Escher-lego/MC.Escher_in_lego.jpg\" style=\"width: 475px; height: 355px;\"/></a></p>\n<p><span style=\"font-size:85%;\"><span style=\"font-family:arial;\">mas en </span><a href=\"http://bergoiata.org/fe/Escher-lego/10.htm\" style=\"font-family: arial;\">http://bergoiata.org/fe/Escher-lego/10.htm</a></span></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100303031450_2007_02_e9e517.html",
+  "ts": "20100303031450",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 1,
+ "captures": [
+  "20100303031450_2007_02_e9e517.html"
+ ]
+}

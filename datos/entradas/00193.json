@@ -1,0 +1,39 @@
+{
+ "id": 193,
+ "type": "post",
+ "title": "rave lega",
+ "slug": "rave-lega",
+ "link": "/2009/04/24/rave-lega/",
+ "date": "2009-04-24",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/uncategorized",
+   "name": "Sin Categoria"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><img src=\"http://www.ctm-madrid.es/htdocs/esquemas/80483H2.gif\"/><br/><img src=\"http://www.ctm-madrid.es/htdocs/esquemas/80483H1.gif\"/><br/><img src=\"http://www.ctm-madrid.es/htdocs/esquemas/80481H1.gif\"/><br/><img src=\"http://www.ctm-madrid.es/htdocs/esquemas/80481H2.gif\"/><br/><iframe frameborder=\"0\" height=\"350\" marginheight=\"0\" marginwidth=\"0\" scrolling=\"no\" src=\"http://maps.google.es/maps?f=q&amp;source=s_q&amp;hl=es&amp;geocode=&amp;q=leganes+parquesur&amp;sll=40.317101,-3.746681&amp;sspn=0.092668,0.154495&amp;ie=UTF8&amp;ll=40.334394,-3.745219&amp;spn=0.019134,0.033046&amp;t=h&amp;output=embed\" width=\"425\"></iframe><br/><small><a href=\"http://maps.google.es/maps?f=q&amp;source=embed&amp;hl=es&amp;geocode=&amp;q=leganes+parquesur&amp;sll=40.317101,-3.746681&amp;sspn=0.092668,0.154495&amp;ie=UTF8&amp;ll=40.334394,-3.745219&amp;spn=0.019134,0.033046&amp;t=h\" style=\"color:#0000FF;text-align:left\">Ver mapa más grande</a></small></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100303024655_2009_04_192a90.html",
+  "ts": "20100303024655",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 9,
+ "captures": [
+  "20100303024655_2009_04_192a90.html",
+  "20100512091609_2009_04_192a90.html",
+  "20100512093731_category_uncategorized_bfecbb.html",
+  "20101119080717_2009_04_192a90.html",
+  "20110210095243_2009_04_192a90.html",
+  "20110421003849_2009_04_192a90.html",
+  "20110629152247_2009_04_192a90.html",
+  "20110829163216_2009_04_192a90.html",
+  "20111224032714_2009_04_192a90.html"
+ ]
+}

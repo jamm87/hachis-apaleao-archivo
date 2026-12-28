@@ -1,0 +1,2443 @@
+{
+ "../wp-content/uploads/2010/02/Dibujo.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "url relativa"
+ },
+ "../wp-content/uploads/2010/04/Monumento_a_la_cumbia-1024x765.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "url relativa"
+ },
+ "../wp-content/uploads/2010/04/Monumento_a_la_cumbia.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "file:///C:/DOCUME%7E1/ADMINI%7E1/CONFIG%7E1/Temp/moz-screenshot-1.png": {
+  "kind": "img",
+  "tried": true,
+  "error": "url relativa"
+ },
+ "file:///C:/DOCUME%7E1/owner/CONFIG%7E1/Temp/moz-screenshot-1.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "url relativa"
+ },
+ "file:///C:/DOCUME%7E1/owner/CONFIG%7E1/Temp/moz-screenshot-2.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "url relativa"
+ },
+ "http://1.bp.blogspot.com/_-svpWXLOSM4/RrX66DWJkqI/AAAAAAAAAXc/rk8WBgt-WzI/s1600/banner.jpg": {
+  "kind": "img",
+  "path": "media/externas/2b350cee5d_banner.jpg",
+  "source": "wayback"
+ },
+ "http://1.bp.blogspot.com/_AKhieY64yzs/Rgp8L749BGI/AAAAAAAAAAk/WmPH9qSWY00/s1600-h/Chinatown+rappers.bmp": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://1.bp.blogspot.com/_AKhieY64yzs/Rgp8L749BGI/AAAAAAAAAAk/WmPH9qSWY00/s400/Chinatown+rappers.bmp": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://1.bp.blogspot.com/_AKhieY64yzs/Sm4hCI1wzbI/AAAAAAAAAHE/jPGFvup4rFc/s1600-h/DJ+1st+Klass-+Old+School+Hip+Hop.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://1.bp.blogspot.com/_AKhieY64yzs/Sm4hCI1wzbI/AAAAAAAAAHE/jPGFvup4rFc/s400/DJ+1st+Klass-+Old+School+Hip+Hop.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://1.bp.blogspot.com/_AKhieY64yzs/SndDeCQfzhI/AAAAAAAAAHU/4WY4yyjS9eE/s1600-h/Gazelle_noms.gif": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://1.bp.blogspot.com/_AKhieY64yzs/SndDeCQfzhI/AAAAAAAAAHU/4WY4yyjS9eE/s400/Gazelle_noms.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://1.bp.blogspot.com/_AKhieY64yzs/SwxiqgNA_RI/AAAAAAAAAIk/6sbro_R5Dww/s1600/mary+anne+hobbs.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://1.bp.blogspot.com/_AKhieY64yzs/SwxiqgNA_RI/AAAAAAAAAIk/6sbro_R5Dww/s400/mary+anne+hobbs.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://1.bp.blogspot.com/_NBEI0461_iI/Smd436qIydI/AAAAAAAAAys/yfczoXOqp14/s400/chavo.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://1.bp.blogspot.com/_VyD3PZ9haDI/S6Fa4oHnONI/AAAAAAAAAXw/dSt-BegL6BQ/s320/tapa-cabeza-009.jpg": {
+  "kind": "img",
+  "path": "media/externas/3f9bce77b5_tapa-cabeza-009.jpg",
+  "source": "wayback"
+ },
+ "http://1.bp.blogspot.com/_eZBubDPK_JU/S7ffl78A0gI/AAAAAAAAABs/sd7ZmnG1Hus/s1600/snareslive.jpg": {
+  "kind": "img",
+  "path": "media/externas/ecdb0660ce_snareslive.jpg",
+  "source": "wayback"
+ },
+ "http://1.bp.blogspot.com/_yyjl3G1Wq7E/Svxrcocwd8I/AAAAAAAAAsY/DUDbLpYluhQ/s1600-h/anton_corbijn04.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://1.bp.blogspot.com/_yyjl3G1Wq7E/Svxrcocwd8I/AAAAAAAAAsY/DUDbLpYluhQ/s320/anton_corbijn04.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://1.bp.blogspot.com/_yyjl3G1Wq7E/Szfk-Vn-spI/AAAAAAAAAtU/arb3EkT9RPQ/s1600-h/florence.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://1.bp.blogspot.com/_yyjl3G1Wq7E/Szfk-Vn-spI/AAAAAAAAAtU/arb3EkT9RPQ/s200/florence.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://1.bp.blogspot.com/_yyjl3G1Wq7E/SzltSP8p5GI/AAAAAAAAAtc/PVsX31Emjag/s1600-h/nin.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://1.bp.blogspot.com/_yyjl3G1Wq7E/SzltSP8p5GI/AAAAAAAAAtc/PVsX31Emjag/s200/nin.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://2.bp.blogspot.com/_-_QQ0Db1loM/RfkusW1NAjI/AAAAAAAABfc/UM1dX69Yr5s/s1600-h/ksolo.jpeg": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (text/html; charset=UTF-8)"
+ },
+ "http://2.bp.blogspot.com/_AKhieY64yzs/RkOSjilCrBI/AAAAAAAAABs/YbTwzq_cphE/s1600-h/HIPHOP+CARTELCOLOR.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://2.bp.blogspot.com/_AKhieY64yzs/RkOSjilCrBI/AAAAAAAAABs/YbTwzq_cphE/s400/HIPHOP+CARTELCOLOR.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://2.bp.blogspot.com/_AKhieY64yzs/Sna7iAE1FEI/AAAAAAAAAHM/J_M-4R8qbQw/s1600-h/1201627141472.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://2.bp.blogspot.com/_AKhieY64yzs/Sna7iAE1FEI/AAAAAAAAAHM/J_M-4R8qbQw/s400/1201627141472.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://2.bp.blogspot.com/_AKhieY64yzs/SvnOEQnxT-I/AAAAAAAAAIE/4WZz1ko3W_s/s1600-h/sugar+sugart.JPG": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://2.bp.blogspot.com/_AKhieY64yzs/SvnOEQnxT-I/AAAAAAAAAIE/4WZz1ko3W_s/s320/sugar+sugart.JPG": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://2.bp.blogspot.com/_AKhieY64yzs/SxREWbmmJ3I/AAAAAAAAAI0/zF-fzzTTCJk/s1600/concierto+stylus.JPG": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://2.bp.blogspot.com/_AKhieY64yzs/SxREWbmmJ3I/AAAAAAAAAI0/zF-fzzTTCJk/s400/concierto+stylus.JPG": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://2.bp.blogspot.com/_Bk-wO-1564s/SvD5lTjq9EI/AAAAAAAAErk/LyrKtLCfuao/s400/front.jpg": {
+  "kind": "img",
+  "path": "media/externas/4534bbbd54_front.jpg",
+  "source": "wayback"
+ },
+ "http://2.bp.blogspot.com/_Gc2KwzZdybU/So5d-402LpI/AAAAAAAAClw/u73fO1UOEgY/s320/DJ_Yoda-How_To_Cut_and_Paste_The_Thirties_Edition_b.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://2.bp.blogspot.com/_HpIRpJGLlh8/R4jeoKuLmeI/AAAAAAAAABM/f63hAneZLMI/s1600/The%2BRoots%2Bof%2BChicha.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://2.bp.blogspot.com/_KniqjnIBIX8/TH1wVPvSGOI/AAAAAAAAALk/R7FKqFLFVUY/S1600-R/header7b.jpg": {
+  "kind": "img",
+  "path": "media/externas/753eeae31a_header7b.jpg",
+  "source": "wayback"
+ },
+ "http://2.bp.blogspot.com/_NBEI0461_iI/SwHiacNpFyI/AAAAAAAAA68/vzRnvYMeZBk/s400/DJ+UVE+-+2009+-+Despamix.jpg": {
+  "kind": "img",
+  "path": "media/externas/596589e7c7_DJ_UVE_-_2009_-_Despamix.jpg",
+  "source": "wayback"
+ },
+ "http://2.bp.blogspot.com/_ORjFf0-b4k4/STAEvcJi2OI/AAAAAAAADD8/V7ndBNuiMys/s1600-h/Folder.JPG": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://2.bp.blogspot.com/_ORjFf0-b4k4/STAEvcJi2OI/AAAAAAAADD8/V7ndBNuiMys/s320/Folder.JPG": {
+  "kind": "img",
+  "path": "media/externas/8b30c3df2f_Folder.JPG",
+  "source": "wayback"
+ },
+ "http://2.bp.blogspot.com/_RrRbR0szs7c/Rl8Ca5LZ28I/AAAAAAAABk0/TSbMUvrC4Jc/s400/refugio+puente+negro+IM000205.JPG": {
+  "kind": "img",
+  "path": "media/externas/68b5d84151_refugio_puente_negro_IM000205.JPG",
+  "source": "wayback"
+ },
+ "http://2.bp.blogspot.com/_VyD3PZ9haDI/SxgkU0F0v2I/AAAAAAAAAVs/blIjeGQq6cE/s320/Tapa+Sonidero.jpg": {
+  "kind": "img",
+  "path": "media/externas/34cf48b170_Tapa_Sonidero.jpg",
+  "source": "wayback"
+ },
+ "http://2.bp.blogspot.com/_u3PedaJ-N8Q/SKxgQsTRJgI/AAAAAAAAAWw/Cxlzmz6pFUE/s400/grace-jones.jpg": {
+  "kind": "img",
+  "path": "media/externas/4d8e6f514f_grace-jones.jpg",
+  "source": "wayback"
+ },
+ "http://2.bp.blogspot.com/_yyjl3G1Wq7E/S0HpzLMqJBI/AAAAAAAAAt0/tN1mKBc9qfg/s1600-h/Loud_Rocks.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://2.bp.blogspot.com/_yyjl3G1Wq7E/S0HpzLMqJBI/AAAAAAAAAt0/tN1mKBc9qfg/s200/Loud_Rocks.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://2.bp.blogspot.com/_yyjl3G1Wq7E/SzDJn4oAwoI/AAAAAAAAAtM/Se75miojElo/s1600-h/Black-Sabbath.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://2.bp.blogspot.com/_yyjl3G1Wq7E/SzDJn4oAwoI/AAAAAAAAAtM/Se75miojElo/s200/Black-Sabbath.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://24.media.tumblr.com/tumblr_m9xfg3HUoR1ruds6vo1_400.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://3.bp.blogspot.com/_Gc2KwzZdybU/SpEsejId4DI/AAAAAAAACno/0TZXtg7rf8E/s320/00+Rob+Swift+-+Turntable+Jazz+Jazzlicious+Vol.+2+2008.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://3.bp.blogspot.com/_QSg0HqDQ01I/TBZXDuRYzaI/AAAAAAAAAAc/EWIg49bdS3s/S1600-R/LaFabrikaresistefirmas.jpg": {
+  "kind": "img",
+  "path": "media/externas/5fc8d801e3_LaFabrikaresistefirmas.jpg",
+  "source": "wayback"
+ },
+ "http://3.bp.blogspot.com/_VyD3PZ9haDI/Sm_FwOhx0VI/AAAAAAAAAP0/_3M5H6OPHfw/s320/tapa+princ.jpg": {
+  "kind": "img",
+  "path": "media/externas/62b3c608ee_tapa_princ.jpg",
+  "source": "wayback"
+ },
+ "http://3.bp.blogspot.com/_iidZvto2mLM/TFg4LuoiSDI/AAAAAAAAAh4/aIGWXZvlt_E/s1600/dsci0518.jpg": {
+  "kind": "img",
+  "path": "media/externas/51c467661e_dsci0518.jpg",
+  "source": "wayback"
+ },
+ "http://3.bp.blogspot.com/_kYd5IAIQlEk/TBJ1nsUAuCI/AAAAAAAAA7k/QirmyaYFlYY/s400/SINNERS.png": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://3.bp.blogspot.com/_pu2OtRyNamk/SxjYb86FMgI/AAAAAAAAIx0/zjsXhPMdQ9g/s400/Shirley+Bassey+-+The+Remix+Album+8negro.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://3.bp.blogspot.com/_pv7nX_LlCYQ/SPYulLySQLI/AAAAAAAABKs/j1Cok--hEkU/s400/mohawks+-+The+Champ_front.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://3.bp.blogspot.com/_yyjl3G1Wq7E/S0uygywSkTI/AAAAAAAAAt8/F4lO17ecyW4/s1600-h/age-of-winters+(1).jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://3.bp.blogspot.com/_yyjl3G1Wq7E/S0uygywSkTI/AAAAAAAAAt8/F4lO17ecyW4/s200/age-of-winters+(1).jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://3.bp.blogspot.com/_yyjl3G1Wq7E/SypWFBeariI/AAAAAAAAAtE/3deH2MpXybY/s1600-h/4036579281_18e80363b1_o.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://3.bp.blogspot.com/_yyjl3G1Wq7E/SypWFBeariI/AAAAAAAAAtE/3deH2MpXybY/s200/4036579281_18e80363b1_o.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://3.bp.blogspot.com/_yyjl3G1Wq7E/SzuqD7GaRCI/AAAAAAAAAts/cL5JbN0MuNg/s200/soulwax.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://4.bp.blogspot.com/_5NbaMEgHixk/R9PO5RdFx3I/AAAAAAAAAFw/9Ze8CSucWFQ/s1600-h/Sace+2+Oscuro-+Res+m%C3%BAsica+%281995%29.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://4.bp.blogspot.com/_5NbaMEgHixk/R9PO5RdFx3I/AAAAAAAAAFw/9Ze8CSucWFQ/s320/Sace+2+Oscuro-+Res+m%C3%BAsica+%281995%29.jpg": {
+  "kind": "img",
+  "path": "media/externas/de0ae0a848_Sace_2_Oscuro-_Res_m_sica_1995_.jpg",
+  "source": "wayback"
+ },
+ "http://4.bp.blogspot.com/_AKhieY64yzs/RgmDC0ZtIxI/AAAAAAAAAAM/OikBii0rsuM/s1600-h/R-476322-1144934543.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://4.bp.blogspot.com/_AKhieY64yzs/RgmDC0ZtIxI/AAAAAAAAAAM/OikBii0rsuM/s320/R-476322-1144934543.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://4.bp.blogspot.com/_AKhieY64yzs/Rma-atANqEI/AAAAAAAAAB0/kAU4rvoDXog/s1600-h/113untitled.bmp": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://4.bp.blogspot.com/_AKhieY64yzs/Rma-atANqEI/AAAAAAAAAB0/kAU4rvoDXog/s400/113untitled.bmp": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://4.bp.blogspot.com/_AKhieY64yzs/SCITAjAhcqI/AAAAAAAAADA/olU1ktGPZWU/s320/banner2.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://4.bp.blogspot.com/_AKhieY64yzs/Skou-M8T-gI/AAAAAAAAAGk/wUM_S1YKPKU/s1600-h/image003.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://4.bp.blogspot.com/_AKhieY64yzs/Skou-M8T-gI/AAAAAAAAAGk/wUM_S1YKPKU/s400/image003.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://4.bp.blogspot.com/_Bk-wO-1564s/SvD5lRKQI_I/AAAAAAAAErc/AQ4ebrjl6xs/s400/CUMBIA+CHANGO.jpg": {
+  "kind": "img",
+  "path": "media/externas/22db303711_CUMBIA_CHANGO.jpg",
+  "source": "wayback"
+ },
+ "http://4.bp.blogspot.com/_ORjFf0-b4k4/SRHI0hgiiPI/AAAAAAAAC8U/B5rBG3ZItfA/s1600/Folder.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://4.bp.blogspot.com/_eZBubDPK_JU/S7ffmLxC_-I/AAAAAAAAAB0/x5C78hGIy70/s1600/back.jpg": {
+  "kind": "img",
+  "path": "media/externas/3fa3cf54cd_back.jpg",
+  "source": "wayback"
+ },
+ "http://4.bp.blogspot.com/_eZBubDPK_JU/S9x8qP65ZMI/AAAAAAAAAB8/ZLP2hQng_YA/s1600/backft+otto3+copia.jpg": {
+  "kind": "img",
+  "path": "media/externas/ab78b52df4_backft_otto3_copia.jpg",
+  "source": "wayback"
+ },
+ "http://4.bp.blogspot.com/_h27bMdJvc5c/TKTNTlADvOI/AAAAAAAAC4c/g8kOarFBJYU/s1600/Jazzanova-.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://4.bp.blogspot.com/_nWZ3GF1WqAM/SzEupkn-uGI/AAAAAAAACNM/TvgmOHuW9EQ/s400/Toy-selecta-Mexmore-ep.jpg": {
+  "kind": "img",
+  "path": "media/externas/ad9dc19f76_Toy-selecta-Mexmore-ep.jpg",
+  "source": "wayback"
+ },
+ "http://4.bp.blogspot.com/_yyjl3G1Wq7E/Swsae2FXVAI/AAAAAAAAAs4/RzcT0ylzrUs/s1600/barras-sempte.gif": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://4.bp.blogspot.com/_yyjl3G1Wq7E/Swsae2FXVAI/AAAAAAAAAs4/RzcT0ylzrUs/s200/barras-sempte.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://5.media.tumblr.com/tumblr_kqd0v4I4G51qztn11o1_500.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (text/html; charset=utf-8)"
+ },
+ "http://62.15.226.148/tc/2009/11/21/16016148.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://8.media.tumblr.com/OuWxlMqQpquknonfMjMTpuvuo1_500.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://a1.sphotos.ak.fbcdn.net/hphotos-ak-ash3/166043_393156787392776_100000953749920_1083552_2074857939_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://a287.ac-images.myspacecdn.com/images01/82/l_9aee534f1e10b9a9853bad6527685226.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://a3.sphotos.ak.fbcdn.net/hphotos-ak-prn1/528191_302374436495295_247410131991726_753415_352650024_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://a368.ac-images.myspacecdn.com/images01/61/l_af2c8fbbb9d2bd3565364aa89fba76df.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://a4.sphotos.ak.fbcdn.net/hphotos-ak-snc7/428655_10150711299876908_656981907_11589817_655362502_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://a435.ac-images.myspacecdn.com/images01/28/l_680b9506c30f1bb71328d1dcf1473f22.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://a455.ac-images.myspacecdn.com/images01/6/l_6ebd2888cee99d8a34dad7a979fb4636.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://a5.sphotos.ak.fbcdn.net/hphotos-ak-snc6/199073_182260115152546_180598628652028_433263_4227108_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://a585.ac-images.myspacecdn.com/images01/55/l_f2b7629e90399306633ce3490977bed8.jpg": {
+  "kind": "img",
+  "path": "media/externas/4e5ca50872_l_f2b7629e90399306633ce3490977bed8.jpg",
+  "source": "wayback"
+ },
+ "http://a8.sphotos.ak.fbcdn.net/hphotos-ak-snc6/250176_1665480610782_1650282161_1277359_2074345_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://a91.ac-images.myspacecdn.com/images01/42/l_3ed526c03b43762e37787d988cdb71ba.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://abismal.ludotk.es/imagenes/preflyerenero_web.jpg": {
+  "kind": "img",
+  "path": "media/externas/af6856bd4c_preflyerenero_web.jpg",
+  "source": "wayback"
+ },
+ "http://abismal.ludotk.es/poster7NOV_1000alto.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://ambigu.radiotres.org/imagenes/DAM-l.jpg": {
+  "kind": "img",
+  "path": "media/externas/68a5fd6031_DAM-l.jpg",
+  "source": "wayback"
+ },
+ "http://antichristus.a.n.pic.centerblog.net/f113d767-m.jpg": {
+  "kind": "img",
+  "path": "media/externas/c5bafa2440_f113d767-m.jpg",
+  "source": "wayback"
+ },
+ "http://bergoiata.org/fe/Escher-lego/MC.Escher_in_lego.jpg": {
+  "kind": "img",
+  "path": "media/externas/be91fea55b_MC.Escher_in_lego.jpg",
+  "source": "wayback"
+ },
+ "http://blog.rhapsody.com/diplo_blog.jpg": {
+  "kind": "img",
+  "path": "media/externas/6889b7770e_diplo_blog.jpg",
+  "source": "wayback"
+ },
+ "http://branthansen.typepad.com/photos/uncategorized/2007/11/12/acheroset.jpg": {
+  "kind": "img",
+  "path": "media/externas/8b67b8e89e_acheroset.jpg",
+  "source": "wayback"
+ },
+ "http://byfiles.storage.msn.com/x1pPHu2K6HCG6oMgyq6Ug3wAi3SzUmkY5js7D2DSZaRLjMMMT_WiCGL7ETsdswvo8ZQzwObPzayAqif4kiTMg29_L8sd4YKHaxge4qMgxX6WnSWWM4zG7Vc4g": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://c1.ac-images.myspacecdn.com/images02/85/l_d088318941c2445084739645734d66fc.jpg": {
+  "kind": "img",
+  "path": "media/externas/9d15cb2f0f_l_d088318941c2445084739645734d66fc.jpg",
+  "source": "wayback"
+ },
+ "http://c2.ac-images.myspacecdn.com/images01/15/l_e502d5ae4b4bfb8d7392d75e1d6a88d1.jpg": {
+  "kind": "img",
+  "path": "media/externas/40574f9823_l_e502d5ae4b4bfb8d7392d75e1d6a88d1.jpg",
+  "source": "wayback"
+ },
+ "http://c2.ac-images.myspacecdn.com/images02/108/l_a67fcaa36f014d47aa35854d2bea8aa9.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://c2.ac-images.myspacecdn.com/images02/129/l_df397c6028604cdc9a90118b963d09a1.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://c2.ac-images.myspacecdn.com/images02/147/l_a64b3d43d55f46bc96cdaff5b81ebda9.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://c3.ac-images.myspacecdn.com/images02/126/l_487eacb3ce8f412e99d000c45d1ef61e.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://c3.ac-images.myspacecdn.com/images02/90/l_7237259da657471db27c285939661a86.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://c4.ac-images.myspacecdn.com/images02/133/l_3c4ef4d9a6384b03b72fb45905393983.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://c4.ac-images.myspacecdn.com/images02/14/l_e766999389644dd8aed9e600652c24ff.png": {
+  "kind": "img",
+  "path": "media/externas/939b5fd1bd_l_e766999389644dd8aed9e600652c24ff.png",
+  "source": "wayback"
+ },
+ "http://cache.boston.com/universal/site_graphics/blogs/bigpicture/carnival_02_23/c29_18073039.jpg": {
+  "kind": "img",
+  "path": "media/externas/7487271230_c29_18073039.jpg",
+  "source": "wayback"
+ },
+ "http://cantstopthenoize.files.wordpress.com/2009/04/va-fabriclive45mixedbya-trak.jpeg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://cdn.thefader.com/wp-content/uploads/2010/06/africa_image_main.jpg": {
+  "kind": "img",
+  "path": "media/externas/123da127ea_africa_image_main.jpg",
+  "source": "wayback"
+ },
+ "http://clanky.vychytane.cz/blackian/imgnplus2/benik.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://crilax.com/image/twitter.png": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://distribution.ihiphop.com/wp-content/uploads/2009/10/WEBsiteCover.jpg": {
+  "kind": "img",
+  "path": "media/externas/ef72f48b5f_WEBsiteCover.jpg",
+  "source": "wayback"
+ },
+ "http://djmehdi.coolcats.fr/wp-content//LDN1.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (text/html; charset=UTF-8)"
+ },
+ "http://dkdesignstudio.files.wordpress.com/2009/03/periodic_table_of_typefaces_large.jpg": {
+  "kind": "img",
+  "path": "media/externas/271b53ccf0_periodic_table_of_typefaces_large.jpg",
+  "source": "wayback"
+ },
+ "http://ec1.images-amazon.com/images/P/B00004VULV.01._SS500_SCLZZZZZZZ_V1116130055_.jpg": {
+  "kind": "img",
+  "path": "media/externas/88e810470e_B00004VULV.01._SS500_SCLZZZZZZZ_V1116130055_.jpg",
+  "source": "wayback"
+ },
+ "http://en.wikipedia.org/wiki/Image:Useyourfingers.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://estoespaverlo1.files.wordpress.com/2008/05/wordpresslogo2.jpg": {
+  "kind": "img",
+  "path": "media/externas/1ef3949958_wordpresslogo2.jpg",
+  "source": "wayback"
+ },
+ "http://factmag-images.s3.amazonaws.com/wp-content/uploads/2011/06/factmix-royal-t-6.24.2011.jpg": {
+  "kind": "img",
+  "path": "media/externas/c285934e6d_factmix-royal-t-6.24.2011.jpg",
+  "source": "wayback"
+ },
+ "http://farm1.static.flickr.com/111/271490729_16889a3fd4_o.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm1.static.flickr.com/170/434976728_8d1967082b.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm1.static.flickr.com/172/465488230_2c4b5597f8_o.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://farm1.static.flickr.com/172/465488230_741e06badc_t.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm1.static.flickr.com/175/367394780_657c1b822f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm1.static.flickr.com/186/465500080_169cb9909c_o.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://farm1.static.flickr.com/186/465500080_c59438841d_t.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm1.static.flickr.com/202/465487972_5eb1abee2a_o.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://farm1.static.flickr.com/202/465487972_7e7a109b0c_t.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm1.static.flickr.com/209/465492485_4af49c0ac4_o.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://farm1.static.flickr.com/209/465492485_9d30d706ea_t.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm1.static.flickr.com/212/465488128_637a098c46_t.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm1.static.flickr.com/212/465488128_a078616d98_o.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://farm1.static.flickr.com/221/465487844_09d93204c1_o.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://farm1.static.flickr.com/221/465487844_361a100096_t.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm1.static.flickr.com/221/465488046_5c0cd04c56_o.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://farm1.static.flickr.com/221/465488046_87c4c90f15_t.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm2.static.flickr.com/1245/1403606550_b100940cdb_o.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm2.static.flickr.com/1256/542437278_9a37f33e47.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm3.static.flickr.com/2209/2001126138_202b02ba83.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm3.static.flickr.com/2676/3842139952_0f4e2692cf_o.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://farm5.static.flickr.com/4070/4425096070_196ded09d8_b.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://feelingmnml.files.wordpress.com/2010/01/music_akad.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://fiberfib.com/cartel/fib07_cartel.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://fotos.vivito.net/pics/pic-1972752260.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://frontcounter.wstsdmrkt.com/content/wp-content/uploads/2007/08/jboogie.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://g.virbcdn.com/cdnImages/resize_510x1500/Image-101276-1003087-Snap1.jpg": {
+  "kind": "img",
+  "path": "media/externas/050a0f48c5_Image-101276-1003087-Snap1.jpg",
+  "source": "wayback"
+ },
+ "http://generationbass.com/wp-content/uploads/2009/07/dancing_cheetah_cover01.jpg": {
+  "kind": "img",
+  "path": "media/externas/3fb899b93f_dancing_cheetah_cover01.jpg",
+  "source": "wayback"
+ },
+ "http://generationbass.com/wp-content/uploads/2009/12/sonido.jpg": {
+  "kind": "img",
+  "path": "media/externas/d83a4ac018_sonido.jpg",
+  "source": "wayback"
+ },
+ "http://generationbass.com/wp-content/uploads/2010/01/damien-hirst-jewelled-skull.jpg": {
+  "kind": "img",
+  "path": "media/externas/b5323ea8fb_damien-hirst-jewelled-skull.jpg",
+  "source": "wayback"
+ },
+ "http://getfile5.posterous.com/getfile/files.posterous.com/bassmusic/neUyucjftgQtxDUhe9WZTtG0qpQTMOcIRwsieYh8YrpbRNNqoOKdNPgo0Aa6/TB_playboyanthem_1500px.jpg.scaled.1000.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2006/10/a3_web.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2006/10/a3_web.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2009/07/blood_diamond_mixtape.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2009/07/blood_diamond_mixtape.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/01/2ai3uqs-300x264.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/01/2ai3uqs-300x264.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/01/2ai3uqs.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/01/2ai3uqs.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/01/panoramicaw-300x71.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/01/panoramicaw-300x71.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/01/panoramicaw.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/01/panoramicaw.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/02/1266500876691.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/02/1266500876691.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/02/84_stoneroses_l_2601062-e1266260241201.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/02/84_stoneroses_l_2601062-e1266260241201.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/02/84_stoneroses_l_2601062.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/02/84_stoneroses_l_2601062.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/02/Dibujo.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/02/Dibujo.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/02/R-896125-1170442502-150x150.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/02/R-896125-1170442502-150x150.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/02/R-896125-1170442502.jpeg": {
+  "kind": "link",
+  "path": "media/uploads/2010/02/R-896125-1170442502.jpeg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/02/cover.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/02/cover.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/02/sonicyouth2-300x300.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/02/sonicyouth2-300x300.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/02/sonicyouth2.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/02/sonicyouth2.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/02/stone-roses-the-stone-roses-s-4688141-e1266259778958-300x174.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/02/stone-roses-the-stone-roses-s-4688141-e1266259778958-300x174.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/02/stone-roses-the-stone-roses-s-4688141.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/02/stone-roses-the-stone-roses-s-4688141.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/03/4ab9d444c0784172_b11f81c72802c126_o.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/03/4ab9d444c0784172_b11f81c72802c126_o.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/03/FUNK1.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/03/FUNK1.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/03/RY2yaQONiKP2UHgO6p2u.0.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/03/RY2yaQONiKP2UHgO6p2u.0.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/03/TOFFANA_PARTY_FLYER_OK_425px.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/03/TOFFANA_PARTY_FLYER_OK_425px.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/03/bikini-girls-cover.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/03/bikini-girls-cover.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/03/fwdrinsebloc2.gif": {
+  "kind": "img",
+  "path": "media/uploads/2010/03/fwdrinsebloc2.gif",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/03/massiveatt.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/03/massiveatt.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/20100412_Sticky_Noodles.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/20100412_Sticky_Noodles.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/2618695511_c8b1281f93.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/2618695511_c8b1281f93.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/2q9lvv5.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/2q9lvv5.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/Editado-InvasionX_22abril_flyer.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/Editado-InvasionX_22abril_flyer.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/GURU-Jazzmatazz-Vol.1-1993.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/GURU-Jazzmatazz-Vol.1-1993.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/Gang20Starr-150x150.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/Gang20Starr-150x150.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/Gang20Starr.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/04/Gang20Starr.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/Remix-por-no-Llorar.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/Remix-por-no-Llorar.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/cavalcade555.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/cavalcade555.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/cypress-300x300.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/cypress-300x300.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/cypress.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/04/cypress.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/frikstailers.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/frikstailers.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/guru-e1272233621165.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/guru-e1272233621165.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/guru.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/04/guru.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/kkkumbia-side-a.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/kkkumbia-side-a.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/krusty_kamp_2-1024x1014.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/krusty_kamp_2-1024x1014.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/krusty_kamp_2.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/04/krusty_kamp_2.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/sexpistols.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/sexpistols.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/simian-md-150x150.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/04/simian-md-150x150.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/simian-md.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/04/simian-md.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/sunny_10.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/04/sweetcaretos.jpeg": {
+  "kind": "link",
+  "path": "media/uploads/2010/04/sweetcaretos.jpeg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/05/Nk89AYpkOtkPAzHCN20x.0.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/05/Nk89AYpkOtkPAzHCN20x.0.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/05/Portada.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/05/Portada.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/05/blackkeys4521-300x300.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/05/blackkeys4521-300x300.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/05/blackkeys4521.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/05/blackkeys4521.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/05/la-fabrica-2.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/05/la-fabrica-2.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/05/sugar_sugart.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/05/sugar_sugart.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/06/R-454913-1171916793.jpeg": {
+  "kind": "img",
+  "path": "media/uploads/2010/06/R-454913-1171916793.jpeg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/06/SUPREME.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/06/SUPREME.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/06/cover.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/06/cover.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/06/uhQKv5CtF3p7M9Td5c6Z.0.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/06/uhQKv5CtF3p7M9Td5c6Z.0.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/06/yoda.jpeg": {
+  "kind": "img",
+  "path": "media/uploads/2010/06/yoda.jpeg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/08/ModestMouse-GoodNewsForPeopleWhoLov.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/08/ModestMouse-GoodNewsForPeopleWhoLov.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/08/dela_laraza_front.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/08/dela_laraza_front.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/08/dub-elements.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/08/dub-elements.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/10/Participantes-Red-Bull-Thre3stylecSebas-Romero_Red-Bull-Photofiles-640x425-300x199.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/10/Participantes-Red-Bull-Thre3stylecSebas-Romero_Red-Bull-Photofiles-640x425-300x199.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/10/Participantes-Red-Bull-Thre3stylecSebas-Romero_Red-Bull-Photofiles-640x425.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2010/10/Participantes-Red-Bull-Thre3stylecSebas-Romero_Red-Bull-Photofiles-640x425.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2010/12/perros-navidad-limpio-300x256.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2010/12/perros-navidad-limpio-300x256.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/01/2_0005.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/01/2_0005.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/01/Punk-O-Rama-4.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/01/Punk-O-Rama-4.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/01/punk-o-rama2-300x300.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/01/punk-o-rama2-300x300.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/01/punk-o-rama2.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2011/01/punk-o-rama2.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/02/9fmib8.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/02/9fmib8.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/02/Captura2.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/02/Captura2.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/02/Coachells-08-143.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/02/Coachells-08-143.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/02/coverepf.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/02/coverepf.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/03/CA2E1GOe6vQ.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/03/CA2E1GOe6vQ.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/03/Finalisimo_Cartel_SugarSugar_Final_Color_tuenti1-733x1024.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/03/Finalisimo_Cartel_SugarSugar_Final_Color_tuenti1-733x1024.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/03/Finalisimo_Cartel_SugarSugar_Final_Color_tuenti1.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2011/03/Finalisimo_Cartel_SugarSugar_Final_Color_tuenti1.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/03/calooor.png": {
+  "kind": "img",
+  "path": "media/uploads/2011/03/calooor.png",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/03/poster4marzo_943.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/03/poster4marzo_943.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/03/rec-2011.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/03/rec-2011.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/03/soukis.gif": {
+  "kind": "img",
+  "path": "media/uploads/2011/03/soukis.gif",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/03/wood-roots.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/03/wood-roots.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/5604802932_537920b34f_o.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/5604802932_537920b34f_o.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/DemokracyHSSWT-1.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/DemokracyHSSWT-1.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/FDAUaniversario-flyer.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/FDAUaniversario-flyer.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/FFIGHTERS.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/FFIGHTERS.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/G_APES.png": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/G_APES.png",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/Hash-TagPNG.png": {
+  "kind": "link",
+  "path": "media/uploads/2011/04/Hash-TagPNG.png",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/Hash-TagPNG600.png": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/Hash-TagPNG600.png",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/SweatCast2.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/SweatCast2.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/TP-Familia-front.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/TP-Familia-front.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/TP-Familia-front1.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/TP-Familia-front1.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/afisbpfrontal700.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/afisbpfrontal700.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/art_full.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/art_full.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/artworks-000006586195-antur0-original.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/artworks-000006586195-antur0-original.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/n75927570334_4150111_5863.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/n75927570334_4150111_5863.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/the_fall.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/the_fall.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/04/zombie20abril.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/04/zombie20abril.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/05/G.O.D.-Series-001.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/05/G.O.D.-Series-001.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/05/SweatCast2.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/05/SweatCast2.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/05/cabeza-038.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/05/cabeza-038.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/05/guitarra-electrica_cort_garage-2_1-300x300.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/05/guitarra-electrica_cort_garage-2_1.jpg": {
+  "kind": "link",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/06/Copia-de-cartel-3-copia-.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/06/Copia-de-cartel-3-copia-.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/06/Therapy.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/06/Therapy.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/06/bichosolo3.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/06/bichosolo3.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/06/giant-rubber-mega-duck.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/06/giant-rubber-mega-duck.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/06/jaquealrey.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/06/jaquealrey.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/06/mapale-dance-carnival-barranquilla-colombia-01.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/06/mapale-dance-carnival-barranquilla-colombia-01.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/09/337748_10150312218058190_180394643189_7863894_35554077_o.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/09/final.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/09/final.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/11/19-11-11-CODE-8-ANIVERSARIO3.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/11/19-11-11-CODE-8-ANIVERSARIO3.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/11/rbma.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/11/rbma.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2011/12/Untitled-100a0.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2011/12/Untitled-100a0.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/01/396079_230593787021852_229944547086776_556814_857895805_n.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/01/396079_230593787021852_229944547086776_556814_857895805_n.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/02/421878_142374282551814_100003377301348_149247_993529328_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/02/SUGART4.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/02/SUGART4.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/02/Sugar-cartel-1280x768.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/02/Sugar-cartel-1280x768.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/02/wpid-395413_370455992979896_100000464959093_1502504_665916925_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/03/003-300x134.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/03/003-300x134.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/03/003.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2012/03/003.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/03/Andy-stott-300x198.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/03/Andy-stott-300x198.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/03/Andy-stott.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2012/03/Andy-stott.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/03/ECO1.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/03/ECO1.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/03/Malaria-sugart-prev-.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/03/Malaria-sugart-prev-.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/03/moz-screenshot-4.png": {
+  "kind": "img",
+  "path": "media/uploads/2012/03/moz-screenshot-4.png",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/03/photek1.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/03/photek1.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/03/wpid-34c467d642ae11cf21a8938a03f62904.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/03/wpid-34c467d642ae11cf21a8938a03f62904.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/04/Gran-Plan-vol1-peq.png": {
+  "kind": "img",
+  "path": "media/uploads/2012/04/Gran-Plan-vol1-peq.png",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/04/Mk6uTyae74uy3y57SqaiTEBQANCFANgU.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/04/Mk6uTyae74uy3y57SqaiTEBQANCFANgU.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/04/RedBullThre3Style.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/04/RedBullThre3Style.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/04/artworks-000021383835-dwyavz-crop.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/04/artworks-000021383835-dwyavz-crop.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/04/cartel-jpeg.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/04/cartel-jpeg.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/04/lev-2012.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/04/lev-2012.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/05/71280f325719bcbc6378409455d1b760.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/05/71280f325719bcbc6378409455d1b760.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/05/CARTEL-723x1024.png": {
+  "kind": "img",
+  "path": "media/uploads/2012/05/CARTEL-723x1024.png",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/05/CARTEL.png": {
+  "kind": "link",
+  "path": "media/uploads/2012/05/CARTEL.png",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/05/Livestream-session-copia.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/05/Livestream-session-copia.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/05/The-Limit-VIP-Artwork.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/05/The-Limit-VIP-Artwork.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/05/ehn3web_mini1.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/05/ehn3web_mini1.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/05/low_poster_a2_v2.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/05/low_poster_a2_v2.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/05/timthumb.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/05/timthumb.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/06/479219_351242211608517_1639992530_o-723x1024.jpg": {
+  "kind": "img",
+  "path": "media/uploads-wayback/a462d26058_479219_351242211608517_1639992530_o-723x1024.jpg",
+  "source": "wayback"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/06/479219_351242211608517_1639992530_o.jpg": {
+  "kind": "link",
+  "path": "media/uploads-wayback/97905e5202_479219_351242211608517_1639992530_o.jpg",
+  "source": "wayback"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/06/Cartel-Borgore.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/06/Cartel-Borgore.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/06/blanconegro-20120605-000855-1600x1200-681x1024.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/06/blanconegro-20120605-000855-1600x1200-681x1024.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/06/blanconegro-20120605-000855-1600x1200.jpg": {
+  "kind": "link",
+  "path": "media/uploads/2012/06/blanconegro-20120605-000855-1600x1200.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/07/Aquasella.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/07/Aquasella.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/08/250758_309891862428019_1783995499_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/08/HOLY_OTHER_FRONT_PACK_RGB-450x450.jpg": {
+  "kind": "img",
+  "path": "media/uploads/2012/08/HOLY_OTHER_FRONT_PACK_RGB-450x450.jpg",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-content/uploads/2012/12/gif-dep.gif": {
+  "kind": "img",
+  "path": "media/uploads/2012/12/gif-dep.gif",
+  "source": "backup-local"
+ },
+ "http://hachisapaleao.crilax.com/wp-includes/images/smilies/icon_biggrin.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://hachisapaleao.crilax.com/wp-includes/images/smilies/icon_wink.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://hiphopmadrid.com/wp-content/uploads/2008/03/dano-nethone-acqua-toffana-directo.jpg": {
+  "kind": "img",
+  "path": "media/externas/8b71798586_dano-nethone-acqua-toffana-directo.jpg",
+  "source": "wayback"
+ },
+ "http://hiphopmadrid.com/wp-content/uploads/2008/12/keith_murray_madrid_7_diciembre.jpg": {
+  "kind": "img",
+  "path": "media/externas/7190ae0728_keith_murray_madrid_7_diciembre.jpg",
+  "source": "wayback"
+ },
+ "http://homepage.mac.com/timdashwood/.Pictures/3D/HD100-3D-test-3.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i1.soundcloud.com/avatars-000000611141-r10rce-crop.jpg?30a3e4": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i1.soundcloud.com/avatars-000000876473-49s8n6-crop.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i114.photobucket.com/albums/n273/imrickjamesbitch2006/cockney.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (text/html; charset=utf-8)"
+ },
+ "http://i116.photobucket.com/albums/o31/elhombretragico/cid_42EB4C85-5904-4FD4-93DA-95E4280.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i1193.photobucket.com/albums/aa357/ahorasuenaelcaballito/caballitopary_aniversario-copia.gif": {
+  "kind": "img",
+  "path": "media/externas/15f7cfe019_caballitopary_aniversario-copia.gif",
+  "source": "wayback"
+ },
+ "http://i170.photobucket.com/albums/u254/afrovalen/cartelvalencia.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i172.photobucket.com/albums/w40/soulsation/fatjoe.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i18.tinypic.com/2mrcup0.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i187.photobucket.com/albums/x72/or3x/200.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i188.photobucket.com/albums/z261/serpienteonirica/IS016-1.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i195.photobucket.com/albums/z279/bintatuta/IS_RBEXTRA_24_5_08.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i2.photobucket.com/albums/y28/cuenka/crumb_selfportrait.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i249.photobucket.com/albums/gg226/arbustmadrid/ACAPULCO_FPM_DEFbaja.jpg": {
+  "kind": "img",
+  "path": "media/externas/18b12f62d0_ACAPULCO_FPM_DEFbaja.jpg",
+  "source": "wayback"
+ },
+ "http://i32.tinypic.com/4kirso.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i34.tinypic.com/f1bgp4.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i36.tinypic.com/1sib90.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i375.photobucket.com/albums/oo194/morejaia/01052009006.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i375.photobucket.com/albums/oo194/morejaia/3500814764_6904860a2d_b.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i375.photobucket.com/albums/oo194/morejaia/3504211670_402b1c191f_o.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i375.photobucket.com/albums/oo194/morejaia/P8220026.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i397.photobucket.com/albums/pp56/azdjmelo/winter.jpg": {
+  "kind": "img",
+  "path": "media/externas/9108b1cea4_winter.jpg",
+  "source": "wayback"
+ },
+ "http://i41.photobucket.com/albums/e283/muchosucks/vectrum.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i46.tinypic.com/mwrsoz.jpg": {
+  "kind": "img",
+  "path": "media/externas/5fc1e6895c_mwrsoz.jpg",
+  "source": "wayback"
+ },
+ "http://i48.tinypic.com/30vomck.jpg": {
+  "kind": "img",
+  "path": "media/externas/c03e5686c4_30vomck.jpg",
+  "source": "wayback"
+ },
+ "http://i49.tinypic.com/2wlrd4m.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "error de red"
+ },
+ "http://i50.tinypic.com/ad1c.jpg": {
+  "kind": "img",
+  "path": "media/externas/2c6c077ca6_ad1c.jpg",
+  "source": "wayback"
+ },
+ "http://i61.photobucket.com/albums/h48/xol13rdm/28_11FightKlubLoft.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i61.photobucket.com/albums/h48/xol13rdm/Setem-2911.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i61.photobucket.com/albums/h48/xol13rdm/Twist-2009-diciembre-a.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i61.photobucket.com/albums/h48/xol13rdm/Unity-abril-Soko-a.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i61.photobucket.com/albums/h48/xol13rdm/complex001.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i61.photobucket.com/albums/h48/xol13rdm/efimera.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://i61.photobucket.com/albums/h48/xol13rdm/twist-2-aniversario-a.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://ic.i.tsatic-cdn.net/1373/635_340/8a538_1373887.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://image.redbull.com/images/976/9999/601/11/573/flyer_holydubs_b.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://image.redbull.com/images/976/9999/601/138/695/flyer_holydubs_a.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://image.redbull.com/images/976/9999/601/30/617/Flyer_Modeselektor_1.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://image.redbull.com/images/976/9999/601/927/494/Flyer_Modeselektor_2.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://images.wikia.com/absurdopedia/images/e/e0/Mahou_shoujo_action.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://images.xlr8r.com/files/podcasts/thumbnails/virgo-podcast.jpg": {
+  "kind": "img",
+  "path": "media/externas/521ea15f43_virgo-podcast.jpg",
+  "source": "wayback"
+ },
+ "http://img.tar.hu/migu/size2/19445259.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://img111.imageshack.us/img111/7203/mapafuenlath3.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://img13.nnm.ru/b/a/2/4/d/eee8284397b6d7ca48ce0f8151e.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://img137.imageshack.us/img137/9881/laedaddeorosi6.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://img207.imageshack.us/img207/3459/masterplainqt3.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://img217.imageshack.us/img217/1746/antimad07flyerwh5.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://img221.imageshack.us/img221/8703/mapafuenlandando2gr3.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://img412.imageshack.us/img412/9933/cartelbootcampmyspacerg4.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://img692.imageshack.us/img692/2641/l05f4e713a2944d2e9eb1f1.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://img84.imageshack.us/img84/3998/comollegar.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://imgkk.com/i/sZSVnc.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://joescolto.tarry.cat/wp-content/uploads/2009/03/generation-next-music-by-pepsi.jpg": {
+  "kind": "img",
+  "path": "media/externas/b53e42a41b_generation-next-music-by-pepsi.jpg",
+  "source": "wayback"
+ },
+ "http://libsyn.com/images/maddecent/toldnotsoldfrontF.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://longplayradio.files.wordpress.com/2011/01/long-play-mix-2010.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://loopscollective.com/bboy/botylogo.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 403"
+ },
+ "http://media.tumblr.com/tumblr_l6bnsiRtMe1qz88mf.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (text/html; charset=utf-8)"
+ },
+ "http://media1.flukiest.com/i/08/40/40480/l_720059.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://minnesotaindependent.com/wp-content/uploads/2008/10/beavis_and_butthead1.jpg": {
+  "kind": "img",
+  "path": "media/externas/da05695350_beavis_and_butthead1.jpg",
+  "source": "wayback"
+ },
+ "http://mishkanyc.verbsite.com.lg1.simplecdn.net/bloglin/wp-content/uploads/2010/02/KW-XVI-back.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (text/html)"
+ },
+ "http://mishkanyc.verbsite.com.lg1.simplecdn.net/bloglin/wp-content/uploads/2010/02/kwxviFRONT.jpg": {
+  "kind": "img",
+  "path": "media/externas/2945efb5de_kwxviFRONT.jpg",
+  "source": "wayback"
+ },
+ "http://msagrada.files.wordpress.com/2010/08/flyer-munecos-web.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://myspace-098.vo.llnwd.net/01171/89/02/1171002098_m.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://myspace-274.vo.llnwd.net/01428/47/29/1428749274_l.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://myspace-797.vo.llnwd.net/01497/79/76/1497986797_l.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://neonized.net/blog/wp-content/files/2009/01/l_0f53cab6fc89cbcb7fa5f8b05843dd69-500x500.jpg": {
+  "kind": "img",
+  "path": "media/externas/483941e1a6_l_0f53cab6fc89cbcb7fa5f8b05843dd69-500x500.jpg",
+  "source": "wayback"
+ },
+ "http://ntsfrsh.com/cocobass/Jairomendez/ARTE.png": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://orz.4chan.org/wg/src/1246260588802.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 403"
+ },
+ "http://palmsout.net/media/sample%20wednesday/42-ChemBro9599/images/brothersgonnaworkitout.gif": {
+  "kind": "img",
+  "path": "media/externas/835469e28c_brothersgonnaworkitout.gif",
+  "source": "wayback"
+ },
+ "http://palmsout.net/media/sample%20wednesday/42-ChemBro9599/images/digyourownhole.jpg": {
+  "kind": "img",
+  "path": "media/externas/7be5f4cfec_digyourownhole.jpg",
+  "source": "wayback"
+ },
+ "http://palmsout.net/media/sample%20wednesday/42-ChemBro9599/images/exitplanetdust.jpg": {
+  "kind": "img",
+  "path": "media/externas/3674d5b3cd_exitplanetdust.jpg",
+  "source": "wayback"
+ },
+ "http://photos-g.ak.fbcdn.net/hphotos-ak-snc3/hs051.snc3/13843_102522496437502_100000392574174_63103_3015414_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://redbullmusicacademyradio.com/uploads/show_pics/modeselektor_456_001.jpg": {
+  "kind": "img",
+  "path": "media/externas/cab3c917df_modeselektor_456_001.jpg",
+  "source": "wayback"
+ },
+ "http://rudemusic.net/wp-content/uploads/2010/11/sicariochikoscso.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://runningdownhill.files.wordpress.com/2008/07/battles460.jpg": {
+  "kind": "img",
+  "path": "media/externas/43444e2800_battles460.jpg",
+  "source": "wayback"
+ },
+ "http://s3.amazonaws.com/mad_decent_production/public/system/uploads/files/6317/large/blondtronGOOD.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (application/octet-stream)"
+ },
+ "http://serato.com/sharedimages/57/9057/9057_article_big.jpeg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://shavva.files.wordpress.com/2009/04/molotov_-_donde_jugaran_las_ninas-front.jpg": {
+  "kind": "img",
+  "path": "media/externas/d37f3fe825_molotov_-_donde_jugaran_las_ninas-front.jpg",
+  "source": "wayback"
+ },
+ "http://shockraver.free.fr/pictures/sarula17.jpg": {
+  "kind": "img",
+  "path": "media/externas/a85a98b3c5_sarula17.jpg",
+  "source": "wayback"
+ },
+ "http://silicongarden.tv/design/silicongarden/images/construction/logo.png": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://solar.physics.montana.edu/munoz/AboutMe/ColombianMusic/NaturalRegions/Caribe/Espanol_Instrumentos_Cumbia.jpg": {
+  "kind": "img",
+  "path": "media/externas/406d499825_Espanol_Instrumentos_Cumbia.jpg",
+  "source": "wayback"
+ },
+ "http://sp1.fotologs.net/photo/1/22/78/vibrador/1206386609_f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sp1.fotologs.net/photo/1/56/127/sonico_00/1207307514_f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sp2.fotologs.net/photo/50/46/77/btbcrew/1168091738_f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sp6.fotologs.net/photo/6/26/40/rollo_rave/1218022902126_f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sp7.fotologs.net/photo/39/9/121/djdelamuerte/1209405174_f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sp7.fotologs.net/photo/55/59/61/caracolnaranja/1163771374_f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sp8.fotologs.net/photo/40/28/57/sound_6tems/1208788993_f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sp8.fotologs.net/photo/40/28/57/sound_6tems/1209326060_f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://spb.fotologs.net/photo/27/31/71/2007_y_mas/1179977228_f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://spc.fotologs.net/photo/12/1/21/antixstress/1208809122_f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://spd.fotologs.net/photo/61/57/76/shaarky/1199091262_f.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sphotos.ak.fbcdn.net/hphotos-ak-ash2/hs054.ash2/36044_164696806889150_100000464959093_503880_1305048_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sphotos.ak.fbcdn.net/hphotos-ak-ash2/hs469.ash2/74286_448083043860_698623860_5546315_6380888_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sphotos.ak.fbcdn.net/hphotos-ak-ash2/hs492.ash2/76520_10150089701956908_656981907_7388054_6858418_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sphotos.ak.fbcdn.net/hphotos-ak-snc4/hs1391.snc4/164344_1693962461737_1018069679_1898466_1089881_n.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://static.flickr.com/96/216302644_c848d2d9cd_o.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://steveaoki.dimmak.com/blog/files/flyer2.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://sufmart.com/imagenes/slim.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://terraweb.wr.usgs.gov/kids/glasses.GIF": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://therub.crewcial.org/history/hhhart/HOHH-2001.jpg": {
+  "kind": "img",
+  "path": "media/externas/d2e5c4d344_HOHH-2001.jpg",
+  "source": "wayback"
+ },
+ "http://therub.crewcial.org/history/hhhart/HOHH-2002.jpg": {
+  "kind": "img",
+  "path": "media/externas/ada85c2b3e_HOHH-2002.jpg",
+  "source": "wayback"
+ },
+ "http://therub.crewcial.org/history/hhhart/HOHH-2003.jpg": {
+  "kind": "img",
+  "path": "media/externas/19a31c1df2_HOHH-2003.jpg",
+  "source": "wayback"
+ },
+ "http://thirdworlds.net/img/bwl.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://thumb1.mixcloud.com/w/300/h/300/q/85/upload/images/extaudio/a96fae31-e5af-4b02-ab7b-17d0ec43fefd.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://tkn-records.com/private/bilder/viewimage.php?id=404": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://tripulacionkamikaze.com/CUMBIA/SU-MAJESTAD-LA-CUMBIA-BANNER.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (text/html; charset=UTF-8)"
+ },
+ "http://upload.wikimedia.org/wikipedia/commons/c/cc/Roland_TR-909.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://upload.wikimedia.org/wikipedia/en/6/6a/Cut_n_run_logo.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://upload.wikimedia.org/wikipedia/en/d/db/Hooray.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://userserve-ak.last.fm/serve/_/347181/The+Streets.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://wuzzadem.typepad.com/photos/uncategorized/king.gif": {
+  "kind": "img",
+  "path": "media/externas/6213e1e314_king.gif",
+  "source": "wayback"
+ },
+ "http://www.989.fm/thedrive/wp-content/q_thumb.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.afromontreal.com/artists_pics/amadouetmariam.jpg": {
+  "kind": "img",
+  "path": "media/externas/751663eace_amadouetmariam.jpg",
+  "source": "wayback"
+ },
+ "http://www.alittlebeat.com/_almacen/alb6aniversario.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.antiworld070707.com/imagedump/070707poster_update1605075.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.billboard.com/billboard/photos/daily/2003/dizzee_rascal_cover.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.breaklovers.com/mixtapes/footworks.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.breakspoll.com/registration/pictures/1Misc246.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.breakspoll.com/registration/pictures/93Misc4.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.cafelapalma.com/IMAGENES/grupos/KORAZONCRUDOX.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.carhartt-wip.com/images/8012.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.clubbingspain.com/imagenes/Dj2d2_480.jpg": {
+  "kind": "img",
+  "path": "media/externas/9e3d1ecf49_Dj2d2_480.jpg",
+  "source": "wayback"
+ },
+ "http://www.clubbingspain.com/imagenes/podcast005_G.jpg": {
+  "kind": "img",
+  "path": "media/externas/8920e74265_podcast005_G.jpg",
+  "source": "wayback"
+ },
+ "http://www.commoncause.de/motorcitydrumensemble.jpg": {
+  "kind": "img",
+  "path": "media/externas/ca3c32f22d_motorcitydrumensemble.jpg",
+  "source": "wayback"
+ },
+ "http://www.comparestoreprices.co.uk/images/no/none-91-92-football-league-players-cards--part-1.gif": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://www.cookinsoul.com/wp-content/uploads/2009/06/mj-tribute-cover500x500.jpg": {
+  "kind": "img",
+  "path": "media/externas/b2f3d336d6_mj-tribute-cover500x500.jpg",
+  "source": "wayback"
+ },
+ "http://www.csolafabrika.org/wordpress/imagenes/index/3_aniversario.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.ctm-madrid.es/htdocs/esquemas/80481H1.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.ctm-madrid.es/htdocs/esquemas/80481H2.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.ctm-madrid.es/htdocs/esquemas/80483H1.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.ctm-madrid.es/htdocs/esquemas/80483H2.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.designboom.com/contest/files/2002.jpg": {
+  "kind": "img",
+  "path": "media/externas/8c1700c892_2002.jpg",
+  "source": "wayback"
+ },
+ "http://www.diamantestyle.com.ar/empacho/villadiamanteempachodigitalx800.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.discobelle.net/wp-content/uploads/2010/03/Klang_Web-452x452.jpg": {
+  "kind": "img",
+  "path": "media/externas/bb241e8b23_Klang_Web-452x452.jpg",
+  "source": "wayback"
+ },
+ "http://www.discogs.com/image/R-476322-1125587920.jpeg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://www.discogs.com/image/R-476322-1125587933.jpeg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://www.discogs.com/image/R-476322-1144934543.jpeg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://www.doradoysagrado.org/wp-content/uploads/2011/05/flyer-27Mayo_WEB.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.egifts4u.biz/images/LEATHER-BALL-YELLOW.jpg": {
+  "kind": "img",
+  "path": "media/externas/d35828870f_LEATHER-BALL-YELLOW.jpg",
+  "source": "wayback"
+ },
+ "http://www.elpais.com/recorte/20090620elpepicul_3/XLCO/Ies/20090620elpepicul_3.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.emayocutz.com/wp-content/uploads/Mexican-Dubwiser-V.2.-1.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (text/html)"
+ },
+ "http://www.erolalkan.co.uk/site/wp-content/themes/mimbo2.2/images/Quiet-Sunday-night-down-the-local-400x400.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.esflog.com/backend/1639/117466640061906.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.esmadrid.com/backend/carnaval/2009/xx/img_alta/rec_01.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.festivaldeortigueira.com/mediateca/carteis/2010.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.forosocialsierra.org/imagenes/Lafabrika/Cartel-fabrika-Defcopia.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.goaclub.es/wp-content/uploads/2010/01/kiki.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.grupo-kapital.com/fabrik/images/colocafliers/fliers/387_19-12-09_CODE060_.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.hararca.com/kadiq/blackout1front_ms.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.hararca.com/kadiq/kadiq_mecka_logo_400px.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.hhgroups.com/img/conciertos/method_redman_sick_jacken_madrid_2010.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.honeygingerlemon.com/assets/logos/who_sampled.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.ibiza-spotlight.com/image/night/club_reviews/2007/weekly_preview_17_sept/we%20love%20space.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.imperioh2.cl/portal/images/articles/entrevistas/djdosddos.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.infinite-potential.info/oddsfiles/intoxicated.bmp": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (text/html; charset=ISO-8859-1)"
+ },
+ "http://www.intromusica.com/images/backwebverano2010.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://www.keyboardmuseum.com/pic/s/seik/stanton_watch.JPG": {
+  "kind": "img",
+  "path": "media/externas/bb4c55a897_stanton_watch.JPG",
+  "source": "wayback"
+ },
+ "http://www.kinetec.co.uk/images/products/bbk009.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.klub.fm/blog/wp-content/uploads/2010/benji_b.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.lafactoriadelritmo.com/fact17/discos/chinat.jpg": {
+  "kind": "img",
+  "path": "media/externas/e49b087044_chinat.jpg",
+  "source": "wayback"
+ },
+ "http://www.lastsigh.com/reviews/images/mind.jpg": {
+  "kind": "img",
+  "path": "media/externas/35e660d035_mind.jpg",
+  "source": "wayback"
+ },
+ "http://www.meltingpot-records.net/images/stories/MELTING_PODCAST_24_Insom_PotHead_mix_500.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (text/html)"
+ },
+ "http://www.monegrosfestival.com/Images/pantallazo-ini.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (text/html; charset=UTF-8)"
+ },
+ "http://www.musicvideos.su/Album4/the-prodigy_experience-expanded.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.musiczone.it/pictures/20090903/craze-klever.jpeg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.negrophonic.com/wp-content/uploads/2010/02/image-3.jpg": {
+  "kind": "img",
+  "path": "media/externas/727c1d1417_image-3.jpg",
+  "source": "wayback"
+ },
+ "http://www.neoteo.com/Portals/0/imagenes/cache/4EEDx580y1000.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.nuevaradio.org/theplatform/imgs/f_12_01_07_8.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.pdxindub.com/files/mattersofdub.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.protoman.com/bg.gif": {
+  "kind": "img",
+  "path": "media/externas/27567ac3c1_bg.gif",
+  "source": "wayback"
+ },
+ "http://www.qside.ru/logos/78logo.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.rappcats.com/xxx/liberation-closed.jpg": {
+  "kind": "img",
+  "path": "media/externas/a05bc71847_liberation-closed.jpg",
+  "source": "wayback"
+ },
+ "http://www.rinse.fm/images/email/yellow_eflyer.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://www.seaserpentproductions.com/images/RedBlue3DGlasses.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.shoptradition.com/store/blog/uploaded_images/MH01-746577.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.shoptradition.com/store/blog/uploaded_images/lcn-784428.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.spectraliquid.com/images/cardo_main2.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.squareamerica.com/images3/e16.jpg": {
+  "kind": "img",
+  "path": "media/externas/1e537ea0e6_e16.jpg",
+  "source": "wayback"
+ },
+ "http://www.textura.org/imagesgraphics/henke/roland808.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://www.theclashblog.com/wp-content/uploads/2009/06/rp.jpg": {
+  "kind": "img",
+  "path": "media/externas/94ef282fbe_rp.jpg",
+  "source": "wayback"
+ },
+ "http://www.thefader.com/wp-content/uploads/2009/11/borgore.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.theheatwave.co.uk/hwimages/events/rinse090702-01.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.themml.com/uploads/artists/14522/0_1484_square.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.thenightoftheunexpected.nl/images/W47_444807-Sensational-en-Spectre.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.trashmenagerie.com/images/djyoda/yodabear.jpg": {
+  "kind": "img",
+  "path": "media/externas/9ded3cc589_yodabear.jpg",
+  "source": "wayback"
+ },
+ "http://www.trustthedj.com/images/MarkMoore/streetlife_djs_gunn.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.westcoastpioneers.com/typo3temp/pics/cover_the_knights_of_the_turntables_fresh_mess_1984_jdc_0041_f_be359578e2.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.xlr8r.com/files/chanchamixtape_0720.jpg": {
+  "kind": "img",
+  "path": "media/externas/041308748b_chanchamixtape_0720.jpg",
+  "source": "wayback"
+ },
+ "http://www.xlr8r.com/files/podcasts/thumbnails/kode9-large.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ },
+ "http://www.xlr8r.com/files/podcasts/thumbnails/moby-podcast.jpg": {
+  "kind": "img",
+  "path": "media/externas/84f962dd5a_moby-podcast.jpg",
+  "source": "wayback"
+ },
+ "http://www.xn--viarock-5za.tv/img/festival/cartel2010hd.jpg": {
+  "kind": "link",
+  "tried": true
+ },
+ "http://x.myspace.com/images/spacer.gif": {
+  "kind": "img",
+  "tried": true,
+  "error": "no-imagen (image/gif)"
+ },
+ "http://zene.ize.hu/_files/pics/00001/00001063.jpg": {
+  "kind": "img",
+  "tried": true,
+  "error": "HTTP 404"
+ }
+}

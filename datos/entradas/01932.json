@@ -1,0 +1,51 @@
+{
+ "id": 1932,
+ "type": "post",
+ "title": "SweatCAST#5 – JMontero/MT",
+ "slug": "sweatcast5-jmonteromt",
+ "link": "/2012/02/08/sweatcast5-jmonteromt/",
+ "date": "2012-02-08",
+ "datetime": "2012-02-08T18:19:57+00:00",
+ "author": "e150",
+ "categories": [
+  {
+   "url": "/category/90",
+   "name": "BASS MUSIC"
+  },
+  {
+   "url": "/category/electronica",
+   "name": "ELECTRÓNICA"
+  },
+  {
+   "url": "/category/electronica/deep-house",
+   "name": "deep house"
+  },
+  {
+   "url": "/category/sesiones",
+   "name": "MIX"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [
+  "MIX",
+  "deep house",
+  "·BASS MUSIC",
+  "·ELECTRÓNICA"
+ ],
+ "content": "<div><object height=\"600\" width=\"600\"><param name=\"movie\" value=\"http://www.mixcloud.com/media/swf/player/mixcloudLoader.swf?feed=http%3A%2F%2Fwww.mixcloud.com%2FHachisApaleao%2Fjmontero-sweatcast5%2F&amp;embed_uuid=0292e24f-8198-496c-a7fb-d706d358f503&amp;stylecolor=&amp;embed_type=widget_standard\"/><param name=\"allowFullScreen\" value=\"true\"/><param name=\"wmode\" value=\"opaque\"/><param name=\"allowscriptaccess\" value=\"always\"/><embed allowfullscreen=\"true\" allowscriptaccess=\"always\" height=\"600\" src=\"http://www.mixcloud.com/media/swf/player/mixcloudLoader.swf?feed=http%3A%2F%2Fwww.mixcloud.com%2FHachisApaleao%2Fjmontero-sweatcast5%2F&amp;embed_uuid=0292e24f-8198-496c-a7fb-d706d358f503&amp;stylecolor=&amp;embed_type=widget_standard\" type=\"application/x-shockwave-flash\" width=\"600\" wmode=\"opaque\"/></object>\n<div style=\"clear:both; height:3px;\"></div>\n<p style=\"display:block; font-size:12px; font-family:Helvetica, Arial, sans-serif; margin:0; padding: 3px 4px; color:#02a0c7;\"><a href=\"http://www.mixcloud.com/HachisApaleao/jmontero-sweatcast5/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=resource_link\" style=\"color:#02a0c7; font-weight:bold;\" target=\"_blank\">JMontero – SweatCAST#5</a><span> by </span><a href=\"http://www.mixcloud.com/HachisApaleao/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=profile_link\" style=\"color:#02a0c7; font-weight:bold;\" target=\"_blank\">Hachisapaleao</a><span> on </span><a href=\"http://www.mixcloud.com/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=homepage_link\" style=\"color:#02a0c7; font-weight:bold;\" target=\"_blank\"> Mixcloud</a></p>\n<div style=\"clear:both; height:3px;\"></div>\n</div>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20120308051244_feed_c8d8f6.html",
+  "ts": "20120308051244",
+  "kind": "feed",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 4,
+ "captures": [
+  "20120308051244_feed_c8d8f6.html",
+  "20120308051249_2012_02_b115fc.html",
+  "20120308051315_category_90_6affb5.html",
+  "20120319124028_category_electronica_c818b7.html"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": 2228,
+ "type": "post",
+ "title": "SweatCast#7 – JMontero",
+ "slug": "sweatcast7-jmontero",
+ "link": "/2012/06/12/sweatcast7-jmontero/",
+ "date": "2012-06-12",
+ "datetime": "2012-06-12T14:24:02+0200",
+ "author": "E150 aka Malaria",
+ "categories": [
+  {
+   "url": "/category/90",
+   "name": "BASS MUSIC"
+  },
+  {
+   "url": "/category/electronica/techno-electronica",
+   "name": "techno"
+  },
+  {
+   "url": "/category/sesiones",
+   "name": "MIX"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<div><object height=\"480\" width=\"600\"><param name=\"movie\" value=\"//www.mixcloud.com/media/swf/player/mixcloudLoader.swf?feed=http%3A%2F%2Fwww.mixcloud.com%2FHachisApaleao%2Fjmontero-sweatcast7%2F&amp;embed_uuid=0bb9868a-8fd0-4481-8230-19dfe50b1e37&amp;stylecolor=&amp;embed_type=widget_standard\"/><param name=\"allowFullScreen\" value=\"true\"/><param name=\"wmode\" value=\"opaque\"/><param name=\"allowscriptaccess\" value=\"always\"/><embed allowfullscreen=\"true\" allowscriptaccess=\"always\" height=\"480\" src=\"//www.mixcloud.com/media/swf/player/mixcloudLoader.swf?feed=http%3A%2F%2Fwww.mixcloud.com%2FHachisApaleao%2Fjmontero-sweatcast7%2F&amp;embed_uuid=0bb9868a-8fd0-4481-8230-19dfe50b1e37&amp;stylecolor=&amp;embed_type=widget_standard\" type=\"application/x-shockwave-flash\" width=\"600\" wmode=\"opaque\"/></object>\n<div style=\"clear:both; height:3px;\"></div>\n<p style=\"display:block; font-size:12px; font-family:Helvetica, Arial, sans-serif; margin:0; padding: 3px 4px; color:#02a0c7;\"><a href=\"http://www.mixcloud.com/HachisApaleao/jmontero-sweatcast7/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=resource_link\" style=\"color:#02a0c7; font-weight:bold;\" target=\"_blank\">JMontero – SweatCast#7</a><span> by </span><a href=\"http://www.mixcloud.com/HachisApaleao/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=profile_link\" style=\"color:#02a0c7; font-weight:bold;\" target=\"_blank\">Hachisapaleao</a><span> on </span><a href=\"http://www.mixcloud.com/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=homepage_link\" style=\"color:#02a0c7; font-weight:bold;\" target=\"_blank\"> Mixcloud</a></p>\n<div style=\"clear:both; height:3px;\"></div>\n</div>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20120623045112_robots.txt_e4a69a.html",
+  "ts": "20120623045112",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 6,
+ "captures": [
+  "20120623045112_robots.txt_e4a69a.html",
+  "20120623045123_home_a3d555.html",
+  "20120630222506_robots.txt_e4a69a.html",
+  "20120630222514_home_a3d555.html",
+  "20121204005417_home_1486fb.html",
+  "20130203020618_home_a3d555.html"
+ ]
+}

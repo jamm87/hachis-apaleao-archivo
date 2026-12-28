@@ -1,0 +1,38 @@
+{
+ "id": 303,
+ "type": "page",
+ "title": "Subidas a Megaupload",
+ "slug": "subidas-a-megaupload",
+ "link": "/subidas-a-megaupload/",
+ "date": "2010-01-20",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/uncategorized",
+   "name": "Sin Categoria"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p>Tan solo seleccionar el archivo y añadirle una descripción.</p>\n<p>Los archivos nunca serán borrados y <span style=\"color: #ff0000;\">no podrán pesar mas de 100Mb.</span></p>\n<p><object classid=\"clsid:d27cdb6e-ae6d-11cf-96b8-444553540000\" codebase=\"http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0\" height=\"90\" width=\"350\"><param name=\"src\" value=\"http://www.megaupload.com/filebox/?t=2&amp;c=0&amp;u=32955970.669baf722b\"/><param name=\"wmode\" value=\"transparent\"/><embed height=\"90\" src=\"http://www.megaupload.com/filebox/?t=2&amp;c=0&amp;u=32955970.669baf722b\" type=\"application/x-shockwave-flash\" width=\"350\" wmode=\"transparent\"/></object></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100305043754_subidas-a-megaupload_6d94b6.html",
+  "ts": "20100305043754",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 8,
+ "captures": [
+  "20100305043754_subidas-a-megaupload_6d94b6.html",
+  "20100512093742_subidas-a-megaupload_6d94b6.html",
+  "20101119080402_subidas-a-megaupload_6d94b6.html",
+  "20110210100723_subidas-a-megaupload_6d94b6.html",
+  "20110421004129_subidas-a-megaupload_6d94b6.html",
+  "20110629152344_subidas-a-megaupload_6d94b6.html",
+  "20110829163624_subidas-a-megaupload_6d94b6.html",
+  "20111224035123_subidas-a-megaupload_6d94b6.html"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": 100,
+ "type": "post",
+ "title": "Jeff Mills & Montpelier Philharmonic Orchestra – The Bells",
+ "slug": "jeff-mills-montpelier-philharmonic-orchestra-the-bells",
+ "link": "/2007/05/14/jeff-mills-montpelier-philharmonic-orchestra-the-bells/",
+ "date": "2007-05-14",
+ "datetime": null,
+ "author": null,
+ "categories": [],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><object height=\"350\" width=\"425\"><param name=\"movie\" value=\"http://www.youtube.com/v/STpOak4iAJY\"/><param name=\"wmode\" value=\"transparent\"/><embed height=\"350\" src=\"http://www.youtube.com/v/STpOak4iAJY\" type=\"application/x-shockwave-flash\" width=\"425\" wmode=\"transparent\"/></object></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100303024145_2007_05_3e8d3f.html",
+  "ts": "20100303024145",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 8,
+ "captures": [
+  "20100303024145_2007_05_3e8d3f.html",
+  "20100512091808_2007_05_3e8d3f.html",
+  "20101119080452_2007_05_3e8d3f.html",
+  "20110210095531_2007_05_3e8d3f.html",
+  "20110421003718_2007_05_3e8d3f.html",
+  "20110629152108_2007_05_3e8d3f.html",
+  "20110829163257_2007_05_3e8d3f.html",
+  "20111224033833_2007_05_3e8d3f.html"
+ ]
+}

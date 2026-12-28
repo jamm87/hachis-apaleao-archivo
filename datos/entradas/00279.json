@@ -1,0 +1,47 @@
+{
+ "id": 279,
+ "type": "post",
+ "title": "Qside",
+ "slug": "qside",
+ "link": "/2009/12/14/qside/",
+ "date": "2009-12-14",
+ "datetime": null,
+ "author": "e150",
+ "categories": [
+  {
+   "url": "/category/88",
+   "name": "BREAKS"
+  },
+  {
+   "url": "/category/90",
+   "name": "BASS MUSIC"
+  },
+  {
+   "url": "/category/downloads",
+   "name": "DESCARGAS"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<div style=\"text-align: center;\"><a href=\"http://www.qside.ru\" onblur=\"try {parent.deselectBloggerImageGracefully();} catch(e) {}\"><img alt=\"\" border=\"0\" src=\"http://www.qside.ru/logos/78logo.gif\" style=\"margin: 0px auto 10px; display: block; text-align: center; cursor: pointer; width: 442px; height: 105px;\"/></a>buena web rusa de descargas, aunque le fallan a veces los servidores, o muy complicados o muy rayados del copyright, aun así, muchos maxis de breaks, drum and bass, y electrónica en general, además de rock, rap y tal.<br/><a href=\"http://www.qside.ru\">http://www.qside.ru</a></div>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100305044345_page_5_db1ea6.html",
+  "ts": "20100305044345",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 9,
+ "captures": [
+  "20100305044345_page_5_db1ea6.html",
+  "20100411231850_category_88_page_3_b00398.html",
+  "20100510043431_2009_12_cc1061.html",
+  "20101119080157_2009_12_cc1061.html",
+  "20110210095303_2009_12_cc1061.html",
+  "20110421003905_2009_12_cc1061.html",
+  "20110629151549_2009_12_cc1061.html",
+  "20110829163530_2009_12_cc1061.html",
+  "20111224034041_2009_12_cc1061.html"
+ ]
+}

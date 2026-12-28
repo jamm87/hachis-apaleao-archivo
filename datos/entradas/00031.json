@@ -1,0 +1,40 @@
+{
+ "id": 31,
+ "type": "post",
+ "title": "Tiga & Zyntherius – Sunglasses At Night",
+ "slug": "tiga-zyntherius-sunglasses-at-night",
+ "link": "/2007/02/14/tiga-zyntherius-sunglasses-at-night/",
+ "date": "2007-02-14",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/90/electro",
+   "name": "electro"
+  },
+  {
+   "url": "/category/video",
+   "name": "video"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><object classid=\"clsid:d27cdb6e-ae6d-11cf-96b8-444553540000\" codebase=\"http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0\" height=\"350\" width=\"425\"><param name=\"wmode\" value=\"transparent\"/><param name=\"src\" value=\"http://www.youtube.com/v/NsW7SwtdmaA\"/><embed height=\"350\" src=\"http://www.youtube.com/v/NsW7SwtdmaA\" type=\"application/x-shockwave-flash\" width=\"425\" wmode=\"transparent\"/></object></p>\n<p>feliz san valentin….pffffffffffff</p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100512090300_2007_02_e9e517.html",
+  "ts": "20100512090300",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 6,
+ "captures": [
+  "20100512090300_2007_02_e9e517.html",
+  "20110210095526_2007_02_e9e517.html",
+  "20110421003301_2007_02_e9e517.html",
+  "20110629152647_2007_02_e9e517.html",
+  "20110829163443_2007_02_e9e517.html",
+  "20111224034516_2007_02_e9e517.html"
+ ]
+}

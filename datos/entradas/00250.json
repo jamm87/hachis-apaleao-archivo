@@ -1,0 +1,46 @@
+{
+ "id": 250,
+ "type": "post",
+ "title": "Beavis & Butthead",
+ "slug": "beavis-butthead",
+ "link": "/2009/10/06/beavis-butthead/",
+ "date": "2009-10-06",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/cmyk",
+   "name": "CMYK"
+  },
+  {
+   "url": "/category/uncategorized",
+   "name": "Sin Categoria"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><a href=\"http://minnesotaindependent.com/wp-content/uploads/2008/10/beavis_and_butthead1.jpg\" onblur=\"try {parent.deselectBloggerImageGracefully();} catch(e) {}\"><img alt=\"\" border=\"0\" src=\"http://minnesotaindependent.com/wp-content/uploads/2008/10/beavis_and_butthead1.jpg\" style=\"margin: 0pt 10px 10px 0pt; float: left; cursor: pointer; width: 317px; height: 305px;\"/></a><br/>la película<br/>juegos<br/>serie completa<br/>dvds<br/>3gp</p>\n<p>todo en <a href=\"http://www.taringa.net/posts/tv-peliculas-series/2148290/Beavis-and-Butthead-completo.html\">TARINGA</a></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100303014819_category_cmyk_3764f2.html",
+  "ts": "20100303014819",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 12,
+ "captures": [
+  "20100303014819_category_cmyk_3764f2.html",
+  "20100510043412_2009_10_2b4c64.html",
+  "20100512093546_category_cmyk_3764f2.html",
+  "20101119080529_category_cmyk_3764f2.html",
+  "20101119080723_2009_10_2b4c64.html",
+  "20110210095441_category_cmyk_3764f2.html",
+  "20110210095633_2009_10_2b4c64.html",
+  "20110421003859_2009_10_2b4c64.html",
+  "20110421004059_category_cmyk_3764f2.html",
+  "20110629151544_2009_10_2b4c64.html",
+  "20110829163654_2009_10_2b4c64.html",
+  "20111224034930_2009_10_2b4c64.html"
+ ]
+}

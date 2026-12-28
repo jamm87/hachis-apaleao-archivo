@@ -1,0 +1,40 @@
+{
+ "id": 58,
+ "type": "post",
+ "title": "Q Magazine rock lists",
+ "slug": "q-magazine-rock-lists",
+ "link": "/2007/03/15/q-magazine-rock-lists/",
+ "date": "2007-03-15",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/other",
+   "name": "OTROS"
+  },
+  {
+   "url": "/category/web",
+   "name": "web"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><span style=\"font-size: 85%;\"><span style=\"font-family: arial;\"> </span></span></p>\n<div class=\"wp-caption alignleft\" style=\"width: 89px\"><img alt=\"\" class=\"\" height=\"79\" src=\"http://www.989.fm/thedrive/wp-content/q_thumb.jpg\" width=\"79\"/><p class=\"wp-caption-text\">Q Magazine</p></div>\n<p>Listas de los mejores discos, conciertos, singles, temas… Segun los lectores y redactores de QMagazine de las ultimas decadas<br/>\n<span style=\"font-family: arial;\">Con la lista de </span><a href=\"http://www.rocklistmusic.co.uk/qlistspage2.html#Die%C3%A2%C2%80%C2%A6\" style=\"font-family: arial;\">los 50 artistas que deberias haber visto en directo antes de morirte</a><span style=\"font-family: arial;\"> y todoxD</span></p>\n<p><a href=\"http://www.rocklistmusic.co.uk/qlistspage2.html\" style=\"font-family: arial;\">http://www.rocklistmusic.co.uk/qlistspage2.html</a><br/>\n<a href=\"http://home.q4music.com/\" style=\"font-family: arial;\"></a></p>\n<p><a href=\"http://home.q4music.com/\" style=\"font-family: arial;\">Q Magazine</a></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20101119080748_category_web_de6adf.html",
+  "ts": "20101119080748",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 6,
+ "captures": [
+  "20101119080748_category_web_de6adf.html",
+  "20110210095500_category_web_de6adf.html",
+  "20110421004123_category_web_de6adf.html",
+  "20110629152339_category_web_de6adf.html",
+  "20110829163731_category_web_de6adf.html",
+  "20111224034130_category_web_de6adf.html"
+ ]
+}

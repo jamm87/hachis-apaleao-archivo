@@ -1,0 +1,34 @@
+{
+ "id": 213,
+ "type": "post",
+ "title": "accordion hero",
+ "slug": "accordion-hero",
+ "link": "/2009/07/03/accordion-hero/",
+ "date": "2009-07-03",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/cmyk",
+   "name": "CMYK"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<div class=\"wp-caption aligncenter\" style=\"width: 810px\"><a href=\"http://branthansen.typepad.com/photos/uncategorized/2007/11/12/acheroset.jpg\" onblur=\"try {parent.deselectBloggerImageGracefully();} catch(e) {}\"><img alt=\"\" border=\"0\" height=\"600\" src=\"http://branthansen.typepad.com/photos/uncategorized/2007/11/12/acheroset.jpg\" style=\"margin-top: 0pt; margin-bottom: 10px; cursor: pointer; width: 468px; height: 351px; border: 0pt none;\" width=\"800\"/></a><p class=\"wp-caption-text\">Acordion Hero</p></div>\n<p style=\"text-align: center;\">\n</p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100512093546_category_cmyk_3764f2.html",
+  "ts": "20100512093546",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 4,
+ "captures": [
+  "20100512093546_category_cmyk_3764f2.html",
+  "20101119080529_category_cmyk_3764f2.html",
+  "20110210095441_category_cmyk_3764f2.html",
+  "20110421004059_category_cmyk_3764f2.html"
+ ]
+}

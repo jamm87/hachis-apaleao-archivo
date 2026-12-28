@@ -1,0 +1,32 @@
+{
+ "id": 125,
+ "type": "post",
+ "title": "Jotamayuscula, video promo",
+ "slug": "jotamayuscula-video-promo",
+ "link": "/2007/09/21/jotamayuscula-video-promo/",
+ "date": "2007-09-21",
+ "datetime": null,
+ "author": null,
+ "categories": [],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><object height=\"350\" width=\"425\"><param name=\"movie\" value=\"http://www.youtube.com/v/-UuV-bNTntM\"/><param name=\"wmode\" value=\"transparent\"/><embed height=\"350\" src=\"http://www.youtube.com/v/-UuV-bNTntM\" type=\"application/x-shockwave-flash\" width=\"425\" wmode=\"transparent\"/></object></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100303015522_2007_09_453d8e.html",
+  "ts": "20100303015522",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 7,
+ "captures": [
+  "20100303015522_2007_09_453d8e.html",
+  "20100512091813_2007_09_453d8e.html",
+  "20101119080129_2007_09_453d8e.html",
+  "20110210095542_2007_09_453d8e.html",
+  "20110420170037_2007_09_453d8e.html",
+  "20110629152413_2007_09_453d8e.html",
+  "20111224034522_2007_09_453d8e.html"
+ ]
+}

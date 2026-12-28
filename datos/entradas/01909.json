@@ -1,0 +1,63 @@
+{
+ "id": 1909,
+ "type": "post",
+ "title": "nuevo podcast! SweatCast#4 – Automan (Mix)",
+ "slug": "nuevo-podcast-sweatcast4-automan-mix",
+ "link": "/2011/12/17/nuevo-podcast-sweatcast4-automan-mix/",
+ "date": "2011-12-17",
+ "datetime": "2011-12-17T17:34:16+00:00",
+ "author": "e150",
+ "categories": [
+  {
+   "url": "/category/90",
+   "name": "BASS MUSIC"
+  },
+  {
+   "url": "/category/90/uk-funky-90",
+   "name": "UK Funky"
+  },
+  {
+   "url": "/category/downloads",
+   "name": "DESCARGAS"
+  },
+  {
+   "url": "/category/electronica/deep-house",
+   "name": "deep house"
+  },
+  {
+   "url": "/category/sweatcast",
+   "name": "SweatCast"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [
+  "DESCARGAS",
+  "SweatCast",
+  "UK Funky",
+  "deep house",
+  "·BASS MUSIC"
+ ],
+ "content": "<div><object height=\"600\" width=\"600\"><param name=\"movie\" value=\"http://www.mixcloud.com/media/swf/player/mixcloudLoader.swf?feed=http%3A%2F%2Fwww.mixcloud.com%2FHachisApaleao%2Fautoman-sweatcast4%2F&amp;embed_uuid=acc8d14b-8fe2-401b-ac79-e6b42301dee9&amp;stylecolor=&amp;embed_type=widget_standard\"/><param name=\"allowFullScreen\" value=\"true\"/><param name=\"wmode\" value=\"opaque\"/><param name=\"allowscriptaccess\" value=\"always\"/><embed allowfullscreen=\"true\" allowscriptaccess=\"always\" height=\"600\" src=\"http://www.mixcloud.com/media/swf/player/mixcloudLoader.swf?feed=http%3A%2F%2Fwww.mixcloud.com%2FHachisApaleao%2Fautoman-sweatcast4%2F&amp;embed_uuid=acc8d14b-8fe2-401b-ac79-e6b42301dee9&amp;stylecolor=&amp;embed_type=widget_standard\" type=\"application/x-shockwave-flash\" width=\"600\" wmode=\"opaque\"/></object>\n<div style=\"clear:both; height:3px;\"></div>\n<p style=\"display:block; font-size:12px; font-family:Helvetica, Arial, sans-serif; margin:0; padding: 3px 4px; color:#02a0c7;\"><a href=\"http://www.mixcloud.com/HachisApaleao/automan-sweatcast4/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=resource_link\" style=\"color:#02a0c7; font-weight:bold;\" target=\"_blank\">Automan – SweatCAST#4</a><span> by </span><a href=\"http://www.mixcloud.com/HachisApaleao/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=profile_link\" style=\"color:#02a0c7; font-weight:bold;\" target=\"_blank\">Hachisapaleao</a><span> on </span><a href=\"http://www.mixcloud.com/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=homepage_link\" style=\"color:#02a0c7; font-weight:bold;\" target=\"_blank\"> Mixcloud</a></p>\n<div style=\"clear:both; height:3px;\"></div>\n</div>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20111224034629_feed_atom_8ada70.html",
+  "ts": "20111224034629",
+  "kind": "feed",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 11,
+ "captures": [
+  "20111224034629_feed_atom_8ada70.html",
+  "20111224034944_category_sweatcast_3b8ebd.html",
+  "20111229021140_category_downloads_53e3c5.html",
+  "20120102164852_feed_c8d8f6.html",
+  "20120106023805_category_90_6affb5.html",
+  "20120117194536_home_1486fb.html",
+  "20120308051244_feed_c8d8f6.html",
+  "20120308051315_category_90_6affb5.html",
+  "20120308053237_2011_12_a049a9.html",
+  "20120319114014_category_downloads_53e3c5.html",
+  "20120319124028_category_electronica_c818b7.html"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": 17,
+ "type": "post",
+ "title": "Birdy Nam Nam",
+ "slug": "birdy-nam-nam",
+ "link": "/2007/01/08/birdy-nam-nam/",
+ "date": "2007-01-08",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/88",
+   "name": "BREAKS"
+  },
+  {
+   "url": "/category/90/electro",
+   "name": "electro"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><span style=\"font-size: 85%;\"><span style=\"font-family: arial;\">q grandes que son</span></span></p>\n<p><object classid=\"clsid:d27cdb6e-ae6d-11cf-96b8-444553540000\" codebase=\"http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0\" height=\"346\" style=\"font-family: arial;\" width=\"430\"><param name=\"flashvars\" value=\"m=1511147130&amp;type=video\"/><param name=\"src\" value=\"http://lads.myspace.com/videos/vplayer.swf\"/><embed flashvars=\"m=1511147130&amp;type=video\" height=\"346\" src=\"http://lads.myspace.com/videos/vplayer.swf\" style=\"font-family: arial;\" type=\"application/x-shockwave-flash\" width=\"430\"/></object><span style=\"font-size: 85%;\"><br/>\n<a href=\"http://vids.myspace.com/index.cfm?fuseaction=vids.home\" style=\"font-family: arial;\"></a><br/>\n<span style=\"font-family: arial;\"><br/>\nHay disco por ahi muy gordo tambien, yo me baje “birdy nam nam – cdrip 320kbps”</span><br/>\n<span style=\"font-family: arial;\">tienen una version de un tema de vitalic a base de crabs y cosas de esasxD<br/>\n<a href=\"http://www.myspace.com/birdynamnam\">Birdy Nam Nam en MySpace.com</a><br/>\n<a href=\"http://www.birdynamnam.com/home.html\">Web Oficial</a><br/>\na cuidarse el rap</span></span></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100512093906_2007_01_7a5284.html",
+  "ts": "20100512093906",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 2,
+ "captures": [
+  "20100303024629_2007_01_7a5284.html",
+  "20100512093906_2007_01_7a5284.html"
+ ]
+}

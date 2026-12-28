@@ -1,0 +1,41 @@
+{
+ "id": 39,
+ "type": "post",
+ "title": "Mahou",
+ "slug": "mahou",
+ "link": "/2007/02/27/mahou/",
+ "date": "2007-02-27",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/cmyk",
+   "name": "CMYK"
+  },
+  {
+   "url": "/category/uncategorized",
+   "name": "Sin Categoria"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><span style=\"font-size: 85%;\"><span style=\"font-family: arial;\">en la absurdopedia rusa</span><br/>\n<a href=\"http://absurdopedia.wikia.com/wiki/%D0%94%D0%B5%D0%B2%D0%BE%D1%87%D0%BA%D0%B8-%D0%B2%D0%BE%D0%BB%D1%88%D0%B5%D0%B1%D0%BD%D0%B8%D1%86%D1%8B\" style=\"font-family: arial;\"><span style=\"text-decoration: underline;\">link con el articulo</span></a></span></p>\n<p><a href=\"http://images.google.es/imgres?imgurl=http://absurdopedia.wikia.com/images/thumb/e/e0/Mahou_shoujo_action.jpg/200px-Mahou_shoujo_action.jpg&amp;imgrefurl=http://absurdopedia.wikia.com/wiki/%25D0%2594%25D0%25B\"></a><a href=\"http://images.wikia.com/absurdopedia/images/e/e0/Mahou_shoujo_action.jpg\"><img alt=\"No se puede mostrar la imagen “http://images.wikia.com/absurdopedia/images/e/e0/Mahou_shoujo_action.jpg” porque contiene errores.\" src=\"http://images.wikia.com/absurdopedia/images/e/e0/Mahou_shoujo_action.jpg\" style=\"width: 485px; height: 351px;\"/></a></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100512090300_2007_02_e9e517.html",
+  "ts": "20100512090300",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 7,
+ "captures": [
+  "20100303031450_2007_02_e9e517.html",
+  "20100512090300_2007_02_e9e517.html",
+  "20110210095526_2007_02_e9e517.html",
+  "20110421003301_2007_02_e9e517.html",
+  "20110629152647_2007_02_e9e517.html",
+  "20110829163443_2007_02_e9e517.html",
+  "20111224034516_2007_02_e9e517.html"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": 234,
+ "type": "post",
+ "title": null,
+ "slug": "234",
+ "link": "/2009/08/04/234/",
+ "date": "2009-08-04",
+ "datetime": null,
+ "author": null,
+ "categories": [],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><iframe frameborder=\"0\" height=\"380\" name=\"fairplayer\" scrolling=\"no\" src=\"http://fairtilizer.com/track/20354?fairplayer=large\" width=\"220\"></iframe></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100512093919_2009_08_020d34.html",
+  "ts": "20100512093919",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 1,
+ "captures": [
+  "20100512093919_2009_08_020d34.html"
+ ]
+}

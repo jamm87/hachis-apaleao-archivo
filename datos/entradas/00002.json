@@ -1,0 +1,54 @@
+{
+ "id": 2,
+ "type": "page",
+ "title": "Hachís Apaleao somos…",
+ "slug": "about",
+ "link": "/about/",
+ "date": "2010-01-19",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/uncategorized",
+   "name": "Sin Categoria"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p>Hachís Apaleao está formado por:</p>\n<p>JMontero aka E150 (Administrador de contenidos)</p>\n<p style=\"padding-left: 30px;\">Twitter: @<a href=\"http://twitter.com/BombaLapa\" target=\"_blank\">BombaLapa</a><br/>\nMyspace: /<a href=\"http://myspace.com/mdema\" target=\"_blank\">Mdema</a></p>\n<p>Jose aka Esekienes (Colaborador habitual)</p>\n<p style=\"padding-left: 30px;\">Twitter: <a href=\"http://twitter.com/eseneka\" target=\"_blank\">@Eseneka</a><br/>\nFacebook: <a href=\"http://www.facebook.com/#!/profile.php?id=1556514120\" target=\"_blank\">Jose</a></p>\n<p>Hugo aka Raytrax (host y ayuda técnica desde <a href=\"http://www.crilax.com/\" target=\"_blank\">Crilax</a>)</p>\n<p style=\"padding-left: 30px;\">Twitter: @<a href=\"http://twitter.com/raytrax\" target=\"_blank\">raytrax</a></p>\n<p>Y las colaboraciones esporádicas de Fabricio aka Yapo</p>\n<p>Contacto:</p>\n<p><a href=\"hachisapaleao@crilax.com\">hachisapaleao@crilax.com</a></p>\n<p><a href=\"http://twitter.com/hachisapaleao\" target=\"_blank\">twitter.com/hachisapaleao</a></p>\n<p><a href=\"http://SoundCloud.com/hachisapaleao\" target=\"_blank\">SoundCloud.com/hachisapaleao</a></p>\n<p><a href=\"http://www.facebook.com/profile.php?id=100001138801397\" target=\"_blank\">FaceBook</a></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20101119080207_about_b23268.html",
+  "ts": "20101119080207",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [
+  {
+   "id": 249,
+   "author": "Oskr1",
+   "date_text": "21 Marzo, 2010 en 14:00",
+   "date": "2010-03-21",
+   "html": "<p>hola, </p><p>buscando cosas mias por la web he visto que habeis colgado el link de footworks. MUCHAS GRACIAS. </p><p>Hace ya un par de años saque otra mixtape con Dj Noan y Ziakstyle (aka El Marqués del Funk). Os paso el link para que disfruteis de ella, y por si quereis subirla al blog. </p><p>Con limón sabe mejor,….. Ziakstyle, Oskr#1 &amp; Dj Noan<br/>\n<span class=\"descarga-retirada\">[aquí había un enlace de descarga]</span> </p><p>Gracias de nuevo. </p><p>Saludos.</p>"
+  },
+  {
+   "id": 958,
+   "author": "So You Think You Can Dance - Season 7, Episode 4",
+   "date_text": "20 febrero, 2011 a las 15:05",
+   "date": "2011-02-20",
+   "html": "<p><strong>Thank you…</strong></p><p>Your post was mentioned on our So You Think You Can Dance website…</p>"
+  }
+ ],
+ "n_captures": 9,
+ "captures": [
+  "20100303021912_about_b23268.html",
+  "20100512093959_about_b23268.html",
+  "20101119080207_about_b23268.html",
+  "20101228082221_about_b23268.html",
+  "20110210100646_about_b23268.html",
+  "20110421003343_about_b23268.html",
+  "20110629152135_about_b23268.html",
+  "20110829163612_about_b23268.html",
+  "20111224032949_about_b23268.html"
+ ]
+}

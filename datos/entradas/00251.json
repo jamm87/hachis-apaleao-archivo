@@ -1,0 +1,46 @@
+{
+ "id": 251,
+ "type": "post",
+ "title": "Luis Aguilé – El Tío Calambres",
+ "slug": "luis-aguile-el-tio-calambres",
+ "link": "/2009/10/13/luis-aguile-el-tio-calambres/",
+ "date": "2009-10-13",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/other/latin",
+   "name": "latin"
+  },
+  {
+   "url": "/category/other/old-stuff",
+   "name": "Old Stuff"
+  },
+  {
+   "url": "/category/video",
+   "name": "video"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p>DEP</p>\n<p><object height=\"344\" width=\"425\"><param name=\"movie\" value=\"http://www.youtube.com/v/5qQzpRDmy1A&amp;hl=es&amp;fs=1&amp;\"/><param name=\"allowFullScreen\" value=\"true\"/><param name=\"allowscriptaccess\" value=\"always\"/><embed allowfullscreen=\"true\" allowscriptaccess=\"always\" height=\"344\" src=\"http://www.youtube.com/v/5qQzpRDmy1A&amp;hl=es&amp;fs=1&amp;\" type=\"application/x-shockwave-flash\" width=\"425\"/></object></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100510043412_2009_10_2b4c64.html",
+  "ts": "20100510043412",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 8,
+ "captures": [
+  "20100510043412_2009_10_2b4c64.html",
+  "20101119080723_2009_10_2b4c64.html",
+  "20101121075214_category_other_latin_f16da0.html",
+  "20110210095633_2009_10_2b4c64.html",
+  "20110421003859_2009_10_2b4c64.html",
+  "20110629151544_2009_10_2b4c64.html",
+  "20110829163654_2009_10_2b4c64.html",
+  "20111224034930_2009_10_2b4c64.html"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": 85,
+ "type": "post",
+ "title": "Fat Joe en Razzmatazz",
+ "slug": "fat-joe-en-razzmatazz",
+ "link": "/2007/04/18/fat-joe-en-razzmatazz/",
+ "date": "2007-04-18",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/88/rap-breaks",
+   "name": "rap"
+  },
+  {
+   "url": "/category/eventos",
+   "name": "EVENTOS"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><a href=\"http://i172.photobucket.com/albums/w40/soulsation/fatjoe.jpg\"><img src=\"http://i172.photobucket.com/albums/w40/soulsation/fatjoe.jpg\" style=\"width: 772px; height: 519px;\"/></a></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100303032259_2007_04_67dad8.html",
+  "ts": "20100303032259",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 7,
+ "captures": [
+  "20100303032259_2007_04_67dad8.html",
+  "20101119080117_2007_04_67dad8.html",
+  "20110210095141_2007_04_67dad8.html",
+  "20110421003713_2007_04_67dad8.html",
+  "20110629152653_2007_04_67dad8.html",
+  "20110829163448_2007_04_67dad8.html",
+  "20111224034247_2007_04_67dad8.html"
+ ]
+}

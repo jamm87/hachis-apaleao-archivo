@@ -1,0 +1,26 @@
+{
+ "id": 11,
+ "type": "post",
+ "title": "hola leo",
+ "slug": "hola-leo",
+ "link": "/2007/01/02/hola-leo/",
+ "date": "2007-01-02",
+ "datetime": null,
+ "author": "e150",
+ "categories": [],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><object height=\"355\" width=\"425\"><param name=\"movie\" value=\"http://www.jbnightology.com/christmascard/playerXmas.swf?id=1511709782\"/><embed height=\"355\" src=\"http://www.jbnightology.com/christmascard/playerXmas.swf?id=1511709782\" type=\"application/x-shockwave-flash\" width=\"425\"/></object></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100303021706_page_32_e95039.html",
+  "ts": "20100303021706",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 1,
+ "captures": [
+  "20100303021706_page_32_e95039.html"
+ ]
+}

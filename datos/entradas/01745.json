@@ -1,0 +1,61 @@
+{
+ "id": 1745,
+ "type": "post",
+ "title": "Hachís Apaleao presenta SWEATcast#2 feat. J.Montero",
+ "slug": "hachis-apaleao-presenta-sweatcast2-feat-j-montero",
+ "link": "/2011/05/04/hachis-apaleao-presenta-sweatcast2-feat-j-montero/",
+ "date": "2011-05-04",
+ "datetime": "2011-05-03T23:14:51+00:00",
+ "author": "e150",
+ "categories": [
+  {
+   "url": "/category/90",
+   "name": "BASS MUSIC"
+  },
+  {
+   "url": "/category/90/dubstep",
+   "name": "dubstep"
+  },
+  {
+   "url": "/category/electronica",
+   "name": "ELECTRÓNICA"
+  },
+  {
+   "url": "/category/sweatcast",
+   "name": "SweatCast"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [
+  "SweatCast",
+  "dubstep",
+  "·BASS MUSIC",
+  "·ELECTRÓNICA"
+ ],
+ "content": "<div><a href=\"http://hachisapaleao.crilax.com/wp-content/uploads/2011/05/SweatCast2.jpg\"><img alt=\"\" class=\"aligncenter size-full wp-image-1751\" height=\"600\" src=\"http://hachisapaleao.crilax.com/wp-content/uploads/2011/05/SweatCast2.jpg\" title=\"SweatCast2\" width=\"600\"/></a></div>\n<div><object height=\"500\" width=\"600\"><param name=\"movie\" value=\"http://www.mixcloud.com/media/swf/player/mixcloudLoader.swf?v=106\"/><param name=\"allowFullScreen\" value=\"true\"/><param name=\"allowscriptaccess\" value=\"always\"/><param name=\"flashVars\" value=\"feed=http://www.mixcloud.com/api/1/cloudcast/HachisApaleao/jmontero-sweat-cast-2.json&amp;embed_uuid=2c649ec5-15ca-40df-8a31-33c83e6a5df8&amp;embed_type=widget_standard\"/><embed allowfullscreen=\"true\" allowscriptaccess=\"always\" flashvars=\"feed=http://www.mixcloud.com/api/1/cloudcast/HachisApaleao/jmontero-sweat-cast-2.json&amp;embed_uuid=2c649ec5-15ca-40df-8a31-33c83e6a5df8&amp;embed_type=widget_standard\" height=\"500\" src=\"http://www.mixcloud.com/media/swf/player/mixcloudLoader.swf?v=106\" type=\"application/x-shockwave-flash\" width=\"600\"/></object> \n<p style=\"display: block; font-size: 12px; font-family: Helvetica, Arial, sans-serif; margin: 0; padding: 3px 4px 3px 4px; color: #999;\"><a href=\"http://www.mixcloud.com/HachisApaleao/jmontero-sweat-cast-2/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=cloudcast_link\" style=\"color: #02a0c7; font-weight: bold;\" target=\"_blank\">Jmontero – Sweat Cast #2</a> by <a href=\"http://www.mixcloud.com/HachisApaleao/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=profile_link\" style=\"color: #02a0c7; font-weight: bold;\" target=\"_blank\">Hachisapaleao</a> on <a href=\"http://www.mixcloud.com/?utm_source=widget&amp;utm_medium=web&amp;utm_campaign=base_links&amp;utm_term=homepage_link\" style=\"color: #02a0c7; font-weight: bold;\" target=\"_blank\"> Mixcloud</a></p>\n</div>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20110503232720_feed_c8d8f6.html",
+  "ts": "20110503232720",
+  "kind": "feed",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 14,
+ "captures": [
+  "20110503232720_feed_c8d8f6.html",
+  "20110511140017_home_a3d555.html",
+  "20110512052513_2011_05_fda76d.html",
+  "20110628045806_category_electronica_c818b7.html",
+  "20110628051454_category_90_6affb5.html",
+  "20110629152334_category_sweatcast_3b8ebd.html",
+  "20110712135821_2011_05_fda76d.html",
+  "20110828021440_category_90_6affb5.html",
+  "20110828021505_category_electronica_c818b7.html",
+  "20110829163236_category_sweatcast_3b8ebd.html",
+  "20110910232132_2011_05_fda76d.html",
+  "20111111045218_2011_05_fda76d.html",
+  "20111125214105_category_electronica_c818b7.html",
+  "20111224034944_category_sweatcast_3b8ebd.html"
+ ]
+}

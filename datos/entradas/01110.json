@@ -1,0 +1,50 @@
+{
+ "id": 1110,
+ "type": "post",
+ "title": "Nike y Focus – Write the future",
+ "slug": "nike-y-focus-write-the-future",
+ "link": "/2010/05/24/nike-y-focus-write-the-future/",
+ "date": "2010-05-24",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/downloads",
+   "name": "DESCARGAS"
+  },
+  {
+   "url": "/category/other/rock",
+   "name": "Rock"
+  },
+  {
+   "url": "/category/video",
+   "name": "video"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><object classid=\"clsid:d27cdb6e-ae6d-11cf-96b8-444553540000\" codebase=\"http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0\" height=\"225\" width=\"400\"><param name=\"allowfullscreen\" value=\"true\"/><param name=\"allowscriptaccess\" value=\"always\"/><param name=\"src\" value=\"http://vimeo.com/moogaloop.swf?clip_id=11986016&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1\"/><embed allowfullscreen=\"true\" allowscriptaccess=\"always\" height=\"225\" src=\"http://vimeo.com/moogaloop.swf?clip_id=11986016&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1\" type=\"application/x-shockwave-flash\" width=\"400\"/></object></p>\n<p>Empezando por que el anuncio es increible, lo acompañan con el clasicazo de de Focus “Hocus Pocus”</p>\n<p>[mp3player width=300 height=100 config=fmp_jw_widget_config.xml id=1 file=http://hachisapaleao.crilax.com/wp-content/uploads/2010/05/Focus-Hocus-Pocus.mp3]</p>\n<p><span class=\"descarga-retirada\">[aquí había un enlace de descarga]</span> </p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20110629152140_category_video_736d60.html",
+  "ts": "20110629152140",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 12,
+ "captures": [
+  "20100926132951_2010_05_afb45c.html",
+  "20101017110020_category_video_736d60.html",
+  "20101126104354_2010_05_afb45c.html",
+  "20110208211714_category_other_page_2_174898.html",
+  "20110210095651_2010_05_afb45c.html",
+  "20110210100713_category_video_736d60.html",
+  "20110420015339_category_video_736d60.html",
+  "20110421003013_2010_05_afb45c.html",
+  "20110629152140_category_video_736d60.html",
+  "20110629152439_2010_05_afb45c.html",
+  "20110829163704_2010_05_afb45c.html",
+  "20111224033924_2010_05_afb45c.html"
+ ]
+}

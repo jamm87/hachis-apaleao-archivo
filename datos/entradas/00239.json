@@ -1,0 +1,45 @@
+{
+ "id": 239,
+ "type": "post",
+ "title": "Furthur",
+ "slug": "furthur",
+ "link": "/2009/08/14/furthur/",
+ "date": "2009-08-14",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/electronica",
+   "name": "ELECTRÓNICA"
+  },
+  {
+   "url": "/category/eventos",
+   "name": "EVENTOS"
+  },
+  {
+   "url": "/category/other",
+   "name": "OTROS"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><a href=\"http://www.myspace.com/furthurvision\" onblur=\"try {parent.deselectBloggerImageGracefully();} catch(e) {}\"><img alt=\"\" border=\"0\" src=\"http://c3.ac-images.myspacecdn.com/images02/90/l_7237259da657471db27c285939661a86.jpg\" style=\"margin: 0pt 10px 10px 0pt; float: left; cursor: pointer; width: 468px; height: 713px;\"/></a></p>\n<p><a href=\"http://www.myspace.com/furthurvision\">http://www.myspace.com/furthurvision</a></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100512093919_2009_08_020d34.html",
+  "ts": "20100512093919",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 7,
+ "captures": [
+  "20100512093919_2009_08_020d34.html",
+  "20101119080147_2009_08_020d34.html",
+  "20110210095623_2009_08_020d34.html",
+  "20110421003854_2009_08_020d34.html",
+  "20110629151713_2009_08_020d34.html",
+  "20110829163342_2009_08_020d34.html",
+  "20111224034554_2009_08_020d34.html"
+ ]
+}

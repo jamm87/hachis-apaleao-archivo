@@ -1,0 +1,33 @@
+{
+ "id": 184,
+ "type": "post",
+ "title": "DOMINGO",
+ "slug": "domingo",
+ "link": "/2008/12/03/domingo/",
+ "date": "2008-12-03",
+ "datetime": null,
+ "author": null,
+ "categories": [],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><img src=\"http://hiphopmadrid.com/wp-content/uploads/2008/12/keith_murray_madrid_7_diciembre.jpg\"/></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100305040509_2008_12_ea535a.html",
+  "ts": "20100305040509",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 8,
+ "captures": [
+  "20100305040509_2008_12_ea535a.html",
+  "20100512091828_2008_12_ea535a.html",
+  "20101119080508_2008_12_ea535a.html",
+  "20110210095607_2008_12_ea535a.html",
+  "20110421004006_2008_12_ea535a.html",
+  "20110629152236_2008_12_ea535a.html",
+  "20110829163327_2008_12_ea535a.html",
+  "20111224034548_2008_12_ea535a.html"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": 2215,
+ "type": "post",
+ "title": "Tino Casal – Bailar Hasta Morir (Dynamicron Grindin’ da Floor Edit)",
+ "slug": "tino-casal-bailar-hasta-morir-dynamicron-grindin-da-floor-edit",
+ "link": "/2012/05/31/tino-casal-bailar-hasta-morir-dynamicron-grindin-da-floor-edit/",
+ "date": "2012-05-31",
+ "datetime": "2012-05-31T01:15:21+0200",
+ "author": "E150 aka Malaria",
+ "categories": [
+  {
+   "url": "/category/88",
+   "name": "BREAKS"
+  },
+  {
+   "url": "/category/downloads",
+   "name": "DESCARGAS"
+  }
+ ],
+ "tags": [
+  {
+   "url": "/tag/dynamicron",
+   "name": "Dynamicron"
+  }
+ ],
+ "feed_terms": [],
+ "content": "<p><iframe allowfullscreen=\"\" frameborder=\"0\" height=\"450\" src=\"http://www.youtube.com/embed/9gaoejwrjeo\" width=\"600\"></iframe><br/>\n<object height=\"81\" width=\"100%\"><param name=\"movie\" value=\"http://player.soundcloud.com/player.swf?url=http%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F21446995&amp;g=1&amp;auto_play=&amp;show_comments=&amp;color=&amp;theme_color=\"/><param name=\"allowscriptaccess\" value=\"always\"/><embed allowscriptaccess=\"always\" height=\"81\" src=\"http://player.soundcloud.com/player.swf?url=http%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F21446995&amp;g=1&amp;auto_play=&amp;show_comments=&amp;color=&amp;theme_color=\" type=\"application/x-shockwave-flash\" width=\"100%\"> </embed></object></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20120623045112_robots.txt_e4a69a.html",
+  "ts": "20120623045112",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 4,
+ "captures": [
+  "20120623045112_robots.txt_e4a69a.html",
+  "20120623045123_home_a3d555.html",
+  "20120630222506_robots.txt_e4a69a.html",
+  "20120630222514_home_a3d555.html"
+ ]
+}

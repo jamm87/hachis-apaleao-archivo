@@ -1,0 +1,39 @@
+{
+ "id": 356,
+ "type": "page",
+ "title": "Aviso Legal",
+ "slug": "aviso-legal",
+ "link": "/aviso-legal/",
+ "date": "2010-01-26",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/uncategorized",
+   "name": "Sin Categoria"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<h3><span style=\"color: #800000;\"><strong>Información General</strong></span></h3>\n<p>Hachis Apaleao es un Blog Privado de acceso Publico exclusivamente limitado a la aceptación de los términos legales descritos aquí mismo. Dicho Blog es de acceso Gratuito y sin ánimo de lucro ni finalidades de ámbito comercial. El sitio crilax.com o sus subdominios no fomentan la piratería ni el uso de ella, así, el uso del contenido web como la descarga externa de contenido quedará en absoluta responsabilidad del usuario y no del sitio.<br/>\nLa comunidad pública que engloba el sitio promueve el respeto mutuo de usuarios sin discriminación alguna y la finalidad de disfrute del mismo.</p>\n<h3><span style=\"color: #800000;\"><strong>Propiedad Intelectual y uso de los Contenidos</strong></span></h3>\n<p>Todos los gráficos, fotografías, marcas registradas, logotipos, sonidos, música y material artístico (en conjunto, el “Contenido”)que hay en el sitio es propiedad del Autor y no del sitio, o bien está controlado por Copyright o le ha sido otorgado mediante licencia y está protegido por legislación referente a imagen comercial, derechos de autor, patentes y marcas registradas, y otras leyes de derechos de propiedad intelectual y competencia desleal. El diseño, estructura, banners, selección, expresión, estilo y disposición de dicho Contenido, que hay en el sitio es propiedad de Hachis Apaleao incluido el código informático.</p>\n<h3><span style=\"color: #800000;\"><strong>Protección de Datos</strong></span></h3>\n<p>De conformidad con la Ley Orgánica 15/1999 de 13 de diciembre de Protección de Datos de Carácter Personal (LOPD), los datos suministrados por el Usuario quedarán incorporados en un fichero automatizado, el cual será procesado exclusivamente para la finalidad descrita. Estos se recogerán a través de los mecanismos correspondientes, los cuales solo contendrán los campos imprescindibles para poder prestar el servicio requerido por el Usuario. Los datos de carácter personal serán tratados con el grado de protección adecuado, según el Real Decreto 994/1999 de 11 de junio, tomándose las medidas de seguridad necesarias para evitar su alteración, pérdida, tratamiento o acceso no autorizado por parte de terceros que lo puedan utilizar para finalidades distintas para las que han sido solicitados al Usuario.</p>\n<h3><span style=\"color: #800000;\"><strong>Limitaciones o Exclusiones de Responsabilidad</strong></span></h3>\n<p>Hachis Apaleao no se hace responsable del uso inapropiado del contenido web como la descarga externa por parte del usuario. Hachis Apaleao no se hace responsable, en ningún caso, de los daños y perjuicios de cualquier naturaleza que pudieran ocasionar, a título enunciativo: errores u omisiones en los contenidos, falta de disponibilidad del portal o la transmisión de virus o programas maliciosos o lesivos en los contenidos, a pesar de haber adoptado todas las medidas tecnológicas necesarias para evitarlo.</p>\n<h4 style=\"text-align: center;\"><strong><span style=\"color: #ff0000;\">EL USO DEL SITIO IMPLICA QUE ESTÁ DE ACUERDO CON ESTAS CONDICIONES DE USO;<br/>\nSI NO LO ESTÁ, NO USE ESTE SITIO.</span></strong></h4>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100510043204_aviso-legal_7477fe.html",
+  "ts": "20100510043204",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 9,
+ "captures": [
+  "20100510043204_aviso-legal_7477fe.html",
+  "20100926133356_aviso-legal_7477fe.html",
+  "20101126104434_aviso-legal_7477fe.html",
+  "20110210033521_aviso-legal_7477fe.html",
+  "20110418100255_aviso-legal_7477fe.html",
+  "20110628051723_aviso-legal_7477fe.html",
+  "20110828021308_aviso-legal_7477fe.html",
+  "20111028042206_aviso-legal_7477fe.html",
+  "20111227235827_aviso-legal_7477fe.html"
+ ]
+}

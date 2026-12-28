@@ -1,0 +1,166 @@
+# Hachís Apaleao — recuperado de la Wayback Machine
+
+Reconstrucción del blog WordPress `hachisapaleao.crilax.com` (2006–2012) a partir de las capturas de
+web.archive.org, hecha el 26/12/2026. No existía base de datos ni export XML: todo el texto sale de la Wayback.
+
+## Cómo abrir la web
+
+Abre **`web\index.html`** con doble clic (funciona sin servidor y sin conexión). Desde ahí:
+índice cronológico con filtro por título, páginas por **categoría**, por **etiqueta**, las **páginas** fijas
+(About, Aviso legal, Radios on line, Hachís Apaleao Recs…) y una página por entrada con navegación anterior/siguiente.
+Al pie de cada entrada pone de qué captura de la Wayback sale el texto, con un enlace a ella.
+
+## Qué se ha recuperado
+
+| | |
+|---|---|
+| Entradas | **470** (más 6 páginas fijas) |
+| Rango de fechas | **22/10/2006 → 11/12/2012** |
+| Texto completo | 465 entradas |
+| Solo extracto | 4 (Benji B @ BBC1Xtra, Recomendaciones Spotify, H.A. Classics#1 Jungle Warfare, Aquasella 2012) |
+| Sin texto (solo título) | 1 (IV Jornadas Culturales @ Club Musical Delta, 17/03/2010) |
+| Comentarios | 66, repartidos en 43 entradas |
+| Categorías / etiquetas | 35 / 116 |
+
+Entradas por año: 2006: 8 · 2007: 97 · 2008: 33 · 2009: 86 · 2010: 138 · 2011: 60 · 2012: 48.
+
+"Completo" significa que el texto viene de la página de la propia entrada, de un feed con contenido
+completo, o de un listado o archivo mensual sin marca de corte ("seguir leyendo", `[...]`). Algún texto
+sacado de un listado podría estar cortado sin que se note.
+
+## Qué falta o quedó incompleto
+
+- **Entradas no archivadas.** La Wayback empezó a guardar el sitio en febrero de 2010. Lo anterior sale de
+  los archivos mensuales capturados entonces, pero solo de su primera página. En marzo de 2010 la portada
+  tenía unas 33 páginas (~330 entradas) y hay unas 265 entradas recuperadas hasta esa fecha, o sea
+  **alrededor del 80 %**. De 2008 y principios de 2009 hay pocas (meses con 1–2 entradas o ninguna). Para
+  2011–2012 no hay forma de saber el total. Las cifras bajas pueden deberse a que se publicaba menos o a
+  que faltan capturas.
+- **17 entradas enlazadas pero perdidas.** Otras capturas las enlazan, pero ellas no están archivadas.
+  Están en `datos/entradas_perdidas.json` con la URL y el texto del enlace.
+- **Autor**: 225 entradas no lo tienen, porque el tema de 2007–2009 no lo mostraba en los archivos.
+  Las demás conservan el autor que firmaba (e150, Eseneka, Rapatita y otros).
+- **Imágenes**: hay 497 imágenes o enlaces a imagen.
+  - 139 son del propio blog y se han copiado del backup local (`Web 2013\Back UP\wp-content\uploads`).
+  - 85 se han bajado de la Wayback.
+  - **228 imágenes externas no se han podido recuperar** (Blogspot, Photobucket, Flickr, MySpace,
+    Facebook…). Se ha dejado su URL original: offline salen rotas y online solo se ven si aún existen.
+  - Hay 45 enlaces a imágenes externas que no se tocan.
+- **Reproductores** (ver la sección siguiente): 46 vídeos o audios ya no existen y 22 reproductores Flash
+  de otros servicios (MySpace, Podomatic, Goear, Dailymotion…) ya no funcionan. En su lugar sale un aviso.
+  Los enlaces de descarga (Megaupload, Rapidshare, Mediafire…) se dejan tal cual, aunque casi todos están muertos.
+- Los enlaces internos a cosas no recuperadas (búsquedas, páginas de autor…) apuntan a la Wayback Machine.
+- La entrada del 11/12/2012 (ID 2353) no tiene título: es solo un GIF.
+
+## Reproductores de audio y vídeo (añadido el 27/12/2026)
+
+Casi todos los reproductores originales eran **Flash** (`<object>`/`<embed>`), que ningún navegador actual
+ejecuta. Al generar la web se sustituyen por reproductores actuales, comprobando antes con el servicio
+oficial de cada plataforma (oEmbed) si el vídeo o la pista sigue existiendo:
+
+- **154 reproductores convertidos** (YouTube, SoundCloud, Mixcloud, Vimeo). YouTube se incrusta en modo
+  `youtube-nocookie`.
+- **46 marcados como "ya no disponible"**, con enlace a la dirección original.
+- **22 reproductores Flash de otros servicios** sustituidos por un aviso.
+- **57 reproductores añadidos** en 26 entradas que solo *enlazaban* a un vídeo o mix que sigue online.
+  Van al final de la entrada, en un bloque "Reproductores de los enlaces de esta entrada" marcado como
+  añadido.
+
+De cada plataforma se comprobaron 165 vídeos de YouTube, 87 pistas de SoundCloud, 35 mixes de Mixcloud y
+20 vídeos de Vimeo. El resultado está en `datos/embeds.json`.
+El oEmbed de SoundCloud responde "no existe" también con algunas pistas que siguen vivas. Por eso los
+reproductores de SoundCloud que ya estaban en la entrada se mantienen siempre: si la pista ya no está, es
+el propio reproductor el que lo dice.
+Todo esto se hace al generar la web: `datos/posts.json` y el WXR conservan el HTML original sin tocar.
+Los reproductores necesitan conexión a Internet.
+
+### Resubidas de lo perdido (aplicado el 27/12/2026)
+
+Para los **162 vídeos, audios y reproductores Flash que ya no existen** (incluidos los enlaces a vídeos
+borrados) se han buscado copias subidas por otras personas:
+
+- El título original se sacó de la Wayback Machine en 34 vídeos de YouTube/Vimeo. En el resto se usó la URL
+  (SoundCloud/Mixcloud), el texto del enlace o el título de la entrada, con consultas corregidas a mano
+  en `datos/resubidas_consultas_manual.json`.
+- Se buscó en YouTube y, si era audio, también en Mixcloud (hay candidatos para 157 de 162).
+- **Se han aplicado 99 coincidencias claras** (`datos/resubidas_aprobadas.json`): el título de la copia
+  contiene el artista y el tema buscados, o coincide con el título original. Se repasaron una a una: se
+  descartaron otras canciones del mismo artista, versiones en directo y remixes cuando el original no lo era,
+  y casos en los que solo se conocía el artista o la búsqueda era una suposición.
+  Son 96 en la web, porque en 3 entradas la misma copia servía para el reproductor y para el enlace.
+- Cada copia sustituye al aviso de "ya no disponible", con un pie que dice que es una copia subida por
+  otra persona y enlaza a ella. Las que eran enlaces van al bloque de reproductores del final de la entrada.
+- Varios SweatCast de la cuenta HachisApaleao de Mixcloud están resubidos en la cuenta "Malaria".
+- Quedan 13 vídeos/audios con aviso y 12 reproductores Flash de otros servicios sin sustituto claro.
+
+Aviso: muchos vídeos con música de sello no se reproducen incrustados en algunos navegadores. En ese caso
+YouTube muestra "Este vídeo no está disponible" con un botón "Ver en YouTube", y el pie de la copia también
+enlaza al vídeo. Todas las copias aprobadas se comprobaron con oEmbed.
+
+Para cambiar la selección: `web/revision-resubidas.html` (con el servidor local:
+http://127.0.0.1:8765/revision-resubidas.html) muestra todos los candidatos y parte de la selección actual.
+Marca o desmarca, pulsa «Descargar selección», guarda `resubidas_aprobadas.json` en `datos/` y vuelve a
+ejecutar `04_web.py`.
+
+## Versión pública (GitHub)
+
+Esta carpeta se publica en GitHub y la web (`web/`) en GitHub Pages. Para esa copia pública:
+
+- Las **direcciones de correo de terceros** se han sustituido por `xxxx@xxx.com` (se mantienen las del blog).
+- Los **enlaces de descarga** (Megaupload, Rapidshare, Mediafire y similares, ficheros .mp3/.zip/.rar, o
+  enlaces cuyo texto decía "descarga") se han retirado y aparecen como «[aquí había un enlace de descarga]».
+  Los enlaces a YouTube, SoundCloud, Mixcloud y Vimeo se mantienen.
+- Lo hace `scripts/02c_censura.py`, sobre `datos/posts.json` (y con ello la web y el WXR).
+- `raw/` (las capturas originales y `raw/posts_sin_censura.json`, la copia sin censurar) **no se sube**:
+  solo existe en esta carpeta local. Sin `raw/` no se pueden repetir los pasos 01–02, pero sí todos los demás.
+
+## Estructura
+
+```
+raw/        capturas tal cual de la Wayback (sin barra de Wayback, sufijo id_)
+  cdx/          listado completo de capturas (API CDX): 1.217 capturas, 972 únicas
+  capturas/     972 ficheros HTML/feeds/imágenes; manifest.jsonl = qué es cada uno
+  imagenes/     copia de las imágenes bajadas de la Wayback
+  *.log         registros de descarga
+datos/
+  posts.json              todas las entradas y páginas (título, fecha, autor, categorías, etiquetas,
+                          términos del feed, HTML original, comentarios, captura de origen)
+  entradas/NNNNN.json     lo mismo, un fichero por entrada (NNNNN = ID de WordPress)
+  hachisapaleao-wxr.xml   export WXR 1.2 para importar en WordPress (Herramientas → Importar → WordPress)
+  imagenes.json           URL original de cada imagen → copia local
+  embeds.json             vídeos/audios detectados y si siguen online
+  medios_perdidos.json    vídeos/audios/Flash perdidos con el contexto de su entrada
+  resubidas.json          candidatos a resubida encontrados para cada uno
+  resubidas_consultas_manual.json   consultas de búsqueda corregidas a mano
+  resubidas_aprobadas.json          resubidas aplicadas a la web
+  entradas_perdidas.json  entradas enlazadas pero no archivadas
+  estadisticas.json       recuento por año y mes, etc.
+web/        la web estática (index.html, entradas/, categorias/, etiquetas/, media/)
+scripts/    los scripts que lo generan todo
+```
+
+**Sobre el WXR**: conserva los IDs, slugs, fechas, autores, categorías (con su jerarquía), etiquetas y
+comentarios originales. El contenido lleva las URLs originales (`http://hachisapaleao.crilax.com/wp-content/uploads/...`).
+Como ese dominio ya no existe, para que las imágenes se vean en un WordPress nuevo hay que subir la carpeta
+`uploads` del backup y reemplazar el dominio (por ejemplo con el plugin "Better Search Replace").
+
+## Regenerar
+
+Hace falta Python 3 con `beautifulsoup4` y `lxml` (`pip install beautifulsoup4 lxml`). Desde la carpeta
+`Recuperado Wayback`:
+
+```
+python scripts/01_descargar.py .      # reanudable: solo baja lo que falte (lee raw/manifest.jsonl)
+python scripts/02_extraer.py .        # raw → datos/posts.json
+python scripts/02c_censura.py .       # oculta correos y retira enlaces de descarga (copia pública)
+python scripts/02b_perdidas.py .
+python scripts/03_imagenes.py . "..\Web 2013\Back UP\wp-content\uploads"   # añade --sin-red para no descargar
+python scripts/06_embeds.py .         # comprueba qué vídeos/audios siguen online (reanudable)
+python scripts/07_perdidos.py .       # lista lo perdido con su contexto
+python scripts/08_resubidas.py .      # busca resubidas en YouTube/Mixcloud (reanudable, lento)
+python scripts/04_web.py .            # datos → web/ y WXR (aplica reproductores y resubidas aprobadas)
+python scripts/09_revision.py .       # genera web/revision-resubidas.html
+python scripts/05_estadisticas.py .
+```
+
+No se ha copiado nada del backup salvo las imágenes de `uploads` (en particular, nada de `wp-config.php`).

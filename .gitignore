@@ -1,0 +1,4 @@
+# Capturas en bruto de la Wayback Machine y copia sin censurar: no se publican
+raw/
+__pycache__/
+*.tmp

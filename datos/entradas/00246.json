@@ -1,0 +1,41 @@
+{
+ "id": 246,
+ "type": "post",
+ "title": "The Birthday Party",
+ "slug": "the-birthday-party",
+ "link": "/2009/09/23/the-birthday-party/",
+ "date": "2009-09-23",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/other",
+   "name": "OTROS"
+  },
+  {
+   "url": "/category/other/rock",
+   "name": "Rock"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p>Viejo grupo de Nick Cave<br/>el maxi <a href=\"http://en.wikipedia.org/wiki/Hee_Haw_%28EP%29\">Hee Haw</a>, el disco <a href=\"http://en.wikipedia.org/wiki/Prayers_on_Fire\">Prayers on Fire</a> y un poco de info en <a href=\"http://www.taringa.net/posts/musica/1595337/Birthday-Party---Hee-Haw-_-The-Prayers-on-Fire.html\">Taringa</a><br/>post punk y sonidos que usan los que ahora van de modernosxD</p>\n<p><object height=\"295\" width=\"480\"><param name=\"movie\" value=\"http://www.youtube.com/v/IhdBFQSyQy4&amp;hl=es&amp;fs=1&amp;rel=0\"/><param name=\"allowFullScreen\" value=\"true\"/><param name=\"allowscriptaccess\" value=\"always\"/><embed allowfullscreen=\"true\" allowscriptaccess=\"always\" height=\"295\" src=\"http://www.youtube.com/v/IhdBFQSyQy4&amp;hl=es&amp;fs=1&amp;rel=0\" type=\"application/x-shockwave-flash\" width=\"480\"/></object></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100510043119_2009_09_6a29c8.html",
+  "ts": "20100510043119",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 7,
+ "captures": [
+  "20100510043119_2009_09_6a29c8.html",
+  "20101119080152_2009_09_6a29c8.html",
+  "20110210095628_2009_09_6a29c8.html",
+  "20110420170130_2009_09_6a29c8.html",
+  "20110629152252_2009_09_6a29c8.html",
+  "20110829163520_2009_09_6a29c8.html",
+  "20111224035044_2009_09_6a29c8.html"
+ ]
+}

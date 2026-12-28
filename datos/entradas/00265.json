@@ -1,0 +1,43 @@
+{
+ "id": 265,
+ "type": "post",
+ "title": "Sampleos",
+ "slug": "sampleos",
+ "link": "/2009/11/11/sampleos/",
+ "date": "2009-11-11",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/88",
+   "name": "BREAKS"
+  },
+  {
+   "url": "/category/web",
+   "name": "web"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><a href=\"http://www.honeygingerlemon.com/assets/logos/who_sampled.jpg\" onblur=\"try {parent.deselectBloggerImageGracefully();} catch(e) {}\"><img alt=\"\" border=\"0\" src=\"http://www.honeygingerlemon.com/assets/logos/who_sampled.jpg\" style=\"margin: 0pt 10px 10px 0pt; float: left; cursor: pointer; width: 225px; height: 140px;\"/></a>Un par de webs donde nos muestran de dónde han sacado los sampleos para bastantes canciones, con el original y el tema que contiene el sample<br/>\n<a href=\"http://www.whosampled.com\"><br/>\nWHO SAMPLED</a><br/>\n<a href=\"http://www.ultragraphik.com/blog/\">SAMPLEUR – SAMPLÉ</a></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100305043816_category_web_de6adf.html",
+  "ts": "20100305043816",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 9,
+ "captures": [
+  "20100305043816_category_web_de6adf.html",
+  "20100411231850_category_88_page_3_b00398.html",
+  "20100512091857_category_web_de6adf.html",
+  "20101119080748_category_web_de6adf.html",
+  "20110210095500_category_web_de6adf.html",
+  "20110421004123_category_web_de6adf.html",
+  "20110629152339_category_web_de6adf.html",
+  "20110829163731_category_web_de6adf.html",
+  "20111224034130_category_web_de6adf.html"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": 65,
+ "type": "post",
+ "title": "SLK – Hype Hype",
+ "slug": "slk-hype-hype",
+ "link": "/2007/03/20/slk-hype-hype/",
+ "date": "2007-03-20",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/90",
+   "name": "BASS MUSIC"
+  },
+  {
+   "url": "/category/other",
+   "name": "OTROS"
+  },
+  {
+   "url": "/category/video",
+   "name": "video"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><span style=\"font-size:85%;\"><span style=\"font-family: arial;\">el tema tiene unos años pero esta guapo, ahi uk garage representando</span><br/><span style=\"font-family: arial;\">sale en el Maximum bass de Ministry of sound</span></span></p>\n<p><object height=\"350\" width=\"425\"><param name=\"movie\" value=\"http://www.youtube.com/v/QeTTvY0yRhE\"/><param name=\"wmode\" value=\"transparent\"/><embed height=\"350\" src=\"http://www.youtube.com/v/QeTTvY0yRhE\" type=\"application/x-shockwave-flash\" width=\"425\" wmode=\"transparent\"/></object></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20110210095135_2007_03_9ee44f.html",
+  "ts": "20110210095135",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 5,
+ "captures": [
+  "20110210095135_2007_03_9ee44f.html",
+  "20110421003708_2007_03_9ee44f.html",
+  "20110629151702_2007_03_9ee44f.html",
+  "20110829163252_2007_03_9ee44f.html",
+  "20111224034031_2007_03_9ee44f.html"
+ ]
+}

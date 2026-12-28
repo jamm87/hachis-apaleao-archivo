@@ -1,0 +1,26 @@
+{
+ "id": 25,
+ "type": "post",
+ "title": "xD",
+ "slug": "xd",
+ "link": "/2007/01/24/xd/",
+ "date": "2007-01-24",
+ "datetime": null,
+ "author": null,
+ "categories": [],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><a href=\"http://www.myspace.com/mdema\" title=\"Photo Sharing\"><img alt=\"myspace2\" height=\"337\" src=\"http://farm1.static.flickr.com/175/367394780_657c1b822f.jpg\" width=\"500\"/></a></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100303024629_2007_01_7a5284.html",
+  "ts": "20100303024629",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 1,
+ "captures": [
+  "20100303024629_2007_01_7a5284.html"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": 103,
+ "type": "post",
+ "title": "lo del twitter",
+ "slug": "lo-del-twitter",
+ "link": "/2007/05/22/lo-del-twitter/",
+ "date": "2007-05-22",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/uncategorized",
+   "name": "Sin Categoria"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<div style=\"width:176px;text-align:center\"><embed align=\"middle\" allowscriptaccess=\"always\" flashvars=\"color1=6710886&amp;type=user&amp;id=6185652\" height=\"176\" name=\"twitter_badge\" pluginspage=\"http://www.macromedia.com/go/getflashplayer\" quality=\"high\" src=\"http://twitter.com/flash/twitter_badge.swf\" type=\"application/x-shockwave-flash\" width=\"176\" wmode=\"transparent\"/><br/><a href=\"http://twitter.com/travis_bickle\" style=\"font-size: 10px; color: #666666; text-decoration: none\">follow travis_bickle at http://twitter.com</a></div>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100303024145_2007_05_3e8d3f.html",
+  "ts": "20100303024145",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 8,
+ "captures": [
+  "20100303024145_2007_05_3e8d3f.html",
+  "20100512091808_2007_05_3e8d3f.html",
+  "20101119080452_2007_05_3e8d3f.html",
+  "20110210095531_2007_05_3e8d3f.html",
+  "20110421003718_2007_05_3e8d3f.html",
+  "20110629152108_2007_05_3e8d3f.html",
+  "20110829163257_2007_05_3e8d3f.html",
+  "20111224033833_2007_05_3e8d3f.html"
+ ]
+}

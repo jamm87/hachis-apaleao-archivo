@@ -1,0 +1,37 @@
+{
+ "id": 180,
+ "type": "post",
+ "title": "trivial Xperience!",
+ "slug": "trivial-xperience",
+ "link": "/2008/08/06/trivial-xperience/",
+ "date": "2008-08-06",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/uncategorized",
+   "name": "Sin Categoria"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><img src=\"http://sp6.fotologs.net/photo/6/26/40/rollo_rave/1218022902126_f.jpg\"/><a href=\"http://www.fotolog.com/rollo_rave/30218316\">trivial Xperience! – Fotolog</a></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100303014959_2008_08_a04f51.html",
+  "ts": "20100303014959",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 7,
+ "captures": [
+  "20100303014959_2008_08_a04f51.html",
+  "20100512092311_2008_08_a04f51.html",
+  "20101119080142_2008_08_a04f51.html",
+  "20110210095602_2008_08_a04f51.html",
+  "20110420170110_2008_08_a04f51.html",
+  "20110629152114_2008_08_a04f51.html",
+  "20111224034539_2008_08_a04f51.html"
+ ]
+}

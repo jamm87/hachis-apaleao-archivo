@@ -1,0 +1,34 @@
+{
+ "id": 608,
+ "type": "post",
+ "title": "Sugar Sugart en Flickr",
+ "slug": "sugar-sugart-en-flickr",
+ "link": "/2010/03/13/sugar-sugart-en-flickr/",
+ "date": "2010-03-13",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/cmyk",
+   "name": "CMYK"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<href><img alt=\"\" class=\"aligncenter\" height=\"269\" src=\"http://farm5.static.flickr.com/4070/4425096070_196ded09d8_b.jpg\" title=\"Grotesco Works\" width=\"404\"/>\n<p>Los responsables de la nave <a href=\"http://hachisapaleao.crilax.com/2009/11/10/sugar-sugart-party-vol-1/\">Sugar Sugart</a>, <a href=\"http://www.flickr.com/photos/sugarsugart/\">han creado una cuenta en Flickr</a> para ir colgando los trabajos</p>\n</href>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100512093546_category_cmyk_3764f2.html",
+  "ts": "20100512093546",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 4,
+ "captures": [
+  "20100512093546_category_cmyk_3764f2.html",
+  "20101119080529_category_cmyk_3764f2.html",
+  "20110210095441_category_cmyk_3764f2.html",
+  "20110421004059_category_cmyk_3764f2.html"
+ ]
+}

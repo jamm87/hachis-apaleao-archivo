@@ -1,0 +1,44 @@
+{
+ "id": 1391,
+ "type": "post",
+ "title": "Favela on Blast",
+ "slug": "favela-on-blast",
+ "link": "/2010/08/25/favela-on-blast/",
+ "date": "2010-08-25",
+ "datetime": null,
+ "author": "e150",
+ "categories": [
+  {
+   "url": "/category/uncategorized",
+   "name": "Sin Categoria"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p>Ya ha llegado el mail que confirma que ya está disponible el documental en el que participa Diplo en Brasil, 5$ la descarga, os acordáis del Baile Funk?</p>\n<div class=\"topspin-widget topspin-widget-bundle-widget\">\n<object bgcolor=\"#000000\" data=\"http://cdn.topspin.net/widgets/bundle/swf/TSBundleWidget.swf?timestamp=1282750097\" height=\"425\" id=\"TSWidget33026\" type=\"application/x-shockwave-flash\" width=\"700\"><param name=\"allowScriptAccess\" value=\"always\"/><param name=\"allowfullscreen\" value=\"true\"/><param name=\"quality\" value=\"high\"/><param name=\"movie\" value=\"http://cdn.topspin.net/widgets/bundle/swf/TSBundleWidget.swf?timestamp=1282750097\"/><param name=\"flashvars\" value=\"highlightColor=0xF1046B&amp;borderColor=0x373737&amp;theme=black&amp;squality=HIGH&amp;widget_id=http://app.topspin.net/api/v1/artist/2951/bundle_widget/33026&amp;theme=black\"/><param name=\"wmode\" value=\"transparent\"/></object>\n</div>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20101016063838_2010_08_25_favela-on-blast_2f8dfb.html",
+  "ts": "20101016063838",
+  "kind": "html",
+  "single": true
+ },
+ "comments": [],
+ "n_captures": 14,
+ "captures": [
+  "20100911221535_home_1486fb.html",
+  "20100926133213_2010_08_c9c408.html",
+  "20101016063809_home_1486fb.html",
+  "20101016063838_2010_08_25_favela-on-blast_2f8dfb.html",
+  "20101017082812_2010_08_25_favela-on-blast_2f8dfb.html",
+  "20101017110015_category_uncategorized_bfecbb.html",
+  "20101126104414_2010_08_c9c408.html",
+  "20110210033410_2010_08_c9c408.html",
+  "20110210100708_category_uncategorized_bfecbb.html",
+  "20110418100643_2010_08_c9c408.html",
+  "20110420015334_category_uncategorized_bfecbb.html",
+  "20110629152444_2010_08_c9c408.html",
+  "20110829163551_2010_08_c9c408.html",
+  "20111224035112_2010_08_c9c408.html"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": 1408,
+ "type": "post",
+ "title": "Void Camp … Próximamente",
+ "slug": "void-camp-proximamente",
+ "link": "/2010/10/13/void-camp-proximamente/",
+ "date": "2010-10-13",
+ "datetime": "2010-10-13T12:08:03+00:00",
+ "author": "e150",
+ "categories": [
+  {
+   "url": "/category/90/electro",
+   "name": "electro"
+  },
+  {
+   "url": "/category/eventos/sala",
+   "name": "sala"
+  },
+  {
+   "url": "/category/video",
+   "name": "video"
+  }
+ ],
+ "tags": [
+  {
+   "url": "/tag/charada",
+   "name": "charada"
+  },
+  {
+   "url": "/tag/electro",
+   "name": "electro"
+  },
+  {
+   "url": "/tag/madrid",
+   "name": "Madrid"
+  },
+  {
+   "url": "/tag/poney-club",
+   "name": "poney club"
+  },
+  {
+   "url": "/tag/void-camp",
+   "name": "void camp"
+  }
+ ],
+ "feed_terms": [
+  "Madrid",
+  "charada",
+  "electro",
+  "poney club",
+  "sala",
+  "video",
+  "void camp"
+ ],
+ "content": "<p><object classid=\"clsid:d27cdb6e-ae6d-11cf-96b8-444553540000\" codebase=\"http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0\" height=\"338\" width=\"601\"><param name=\"allowfullscreen\" value=\"true\"/><param name=\"allowscriptaccess\" value=\"always\"/><param name=\"src\" value=\"http://vimeo.com/moogaloop.swf?clip_id=15710145&amp;server=vimeo.com&amp;show_title=0&amp;show_byline=0&amp;show_portrait=0&amp;color=00ADEF&amp;fullscreen=1&amp;autoplay=0&amp;loop=0\"/><embed allowfullscreen=\"true\" allowscriptaccess=\"always\" height=\"338\" src=\"http://vimeo.com/moogaloop.swf?clip_id=15710145&amp;server=vimeo.com&amp;show_title=0&amp;show_byline=0&amp;show_portrait=0&amp;color=00ADEF&amp;fullscreen=1&amp;autoplay=0&amp;loop=0\" type=\"application/x-shockwave-flash\" width=\"601\"/></object></p>\n<p><a href=\"http://vimeo.com/15710145\">VOID CAMP LIVE!</a> from <a href=\"http://vimeo.com/user4928010\">VOID CAMP</a> on <a href=\"http://vimeo.com\">Vimeo</a>.</p>\n<p>lo que se cuece en madrid, por parte de uno de los djs clave de la escena electro/bass madrileña, <a href=\"http://www.facebook.com/event.php?eid=145492212162769#!/kazesavia\" target=\"_blank\">Kaze</a><br/>\nEstarán presentándolo el 18 de noviembre en Poney @ Charada</p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20101024121144_2010_10_13_void-camp-proximamente_de2825.html",
+  "ts": "20101024121144",
+  "kind": "html",
+  "single": true
+ },
+ "comments": [],
+ "n_captures": 23,
+ "captures": [
+  "20101016063809_home_1486fb.html",
+  "20101017105950_2010_10_d7ca8a.html",
+  "20101017110020_category_video_736d60.html",
+  "20101017110126_feed_c8d8f6.html",
+  "20101024121144_2010_10_13_void-camp-proximamente_de2825.html",
+  "20101024121151_category_90_6affb5.html",
+  "20101119080253_feed_atom_8ada70.html",
+  "20101119080352_category_eventos_116af5.html",
+  "20101119192415_home_1486fb.html",
+  "20110101222528_2010_10_d7ca8a.html",
+  "20110210095451_category_eventos_116af5.html",
+  "20110210100713_category_video_736d60.html",
+  "20110303222850_2010_10_d7ca8a.html",
+  "20110420015339_category_video_736d60.html",
+  "20110503232716_2010_10_d7ca8a.html",
+  "20110629152140_category_video_736d60.html",
+  "20110704050638_2010_10_d7ca8a.html",
+  "20110829163438_category_video_736d60.html",
+  "20110903110928_2010_10_d7ca8a.html",
+  "20111219213009_category_video_736d60.html",
+  "20111224034612_2010_10_d7ca8a.html",
+  "20111224034934_category_90_electro_c88574.html",
+  "20120509201609_category_video_736d60.html"
+ ]
+}

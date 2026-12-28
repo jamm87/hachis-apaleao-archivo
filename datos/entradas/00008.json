@@ -1,0 +1,47 @@
+{
+ "id": 8,
+ "type": "post",
+ "title": "Bass Garden",
+ "slug": "bass-garden",
+ "link": "/2006/10/24/bass-garden/",
+ "date": "2006-10-24",
+ "datetime": null,
+ "author": "e150",
+ "categories": [
+  {
+   "url": "/category/90",
+   "name": "BASS MUSIC"
+  },
+  {
+   "url": "/category/90/dnb",
+   "name": "drum and bass"
+  },
+  {
+   "url": "/category/eventos",
+   "name": "EVENTOS"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p><span style=\"font-weight: bold; font-family: arial; font-size: 85%;\"><a href=\"http://www.bassgarden.es\"></a><a href=\"http://hachisapaleao.crilax.com/wp-content/uploads/2006/10/a3_web.jpg\"><img alt=\"\" class=\"aligncenter size-full wp-image-659\" height=\"800\" src=\"http://hachisapaleao.crilax.com/wp-content/uploads/2006/10/a3_web.jpg\" title=\"dj_craze\" width=\"550\"/></a>http://www.bassgarden.es<br/>\n<a href=\"http://www.bassgarden.es\">http://www.myspace.com/bassgarden</a><br/>\n<a href=\"http://www.myspace.com/howtek\">http://www.myspace.com/howtek</a><br/>\n<a href=\"http://www.myspace.com/crazearoni\">http://www.myspace.com/crazearoni </a></span></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100512092250_2006_10_fc94db.html",
+  "ts": "20100512092250",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 9,
+ "captures": [
+  "20100303021706_page_32_e95039.html",
+  "20100303031445_2006_10_fc94db.html",
+  "20100512092250_2006_10_fc94db.html",
+  "20101119080113_2006_10_fc94db.html",
+  "20110210095131_2006_10_fc94db.html",
+  "20110421003702_2006_10_fc94db.html",
+  "20110629152523_2006_10_fc94db.html",
+  "20110829163246_2006_10_fc94db.html",
+  "20111224034240_2006_10_fc94db.html"
+ ]
+}

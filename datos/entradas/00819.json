@@ -1,0 +1,37 @@
+{
+ "id": 819,
+ "type": "post",
+ "title": "Nuevo single de Chemical Brothers",
+ "slug": "nuevo-single-de-chemical-brothers",
+ "link": "/2010/04/07/nuevo-single-de-chemical-brothers/",
+ "date": "2010-04-07",
+ "datetime": null,
+ "author": null,
+ "categories": [
+  {
+   "url": "/category/electronica",
+   "name": "ELECTRÓNICA"
+  },
+  {
+   "url": "/category/video",
+   "name": "video"
+  }
+ ],
+ "tags": [],
+ "feed_terms": [],
+ "content": "<p>Acabo de ver en el twitter de <a href=\"http://www.aquinohaymusica.es/\">Aquinohaymusica </a> que los <a href=\"http://www.myspace.com/thechemicalbrothers\">míticos químicos</a> han publicado un nuevo single, aquí va.<br/>\n<object height=\"340\" width=\"560\"><param name=\"movie\" value=\"http://www.youtube.com/v/6GqRsmffeVI&amp;hl=es_ES&amp;fs=1&amp;rel=0&amp;color1=0x5d1719&amp;color2=0xcd311b\"/><param name=\"allowFullScreen\" value=\"true\"/><param name=\"allowscriptaccess\" value=\"always\"/><embed allowfullscreen=\"true\" allowscriptaccess=\"always\" height=\"340\" src=\"http://www.youtube.com/v/6GqRsmffeVI&amp;hl=es_ES&amp;fs=1&amp;rel=0&amp;color1=0x5d1719&amp;color2=0xcd311b\" type=\"application/x-shockwave-flash\" width=\"560\"/></object></p>",
+ "content_status": "completo",
+ "content_source": {
+  "capture": "20100510043209_category_electronica_c818b7.html",
+  "ts": "20100510043209",
+  "kind": "html",
+  "single": false
+ },
+ "comments": [],
+ "n_captures": 3,
+ "captures": [
+  "20100510043209_category_electronica_c818b7.html",
+  "20100512093630_category_video_736d60.html",
+  "20111224032954_category_electronica_page_6_d03ee4.html"
+ ]
+}
