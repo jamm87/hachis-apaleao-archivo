@@ -93,9 +93,9 @@ borrados) se han buscado copias subidas por otras personas:
 - Varios SweatCast de la cuenta HachisApaleao de Mixcloud están resubidos en la cuenta "Malaria".
 - Quedan 13 vídeos/audios con aviso y 12 reproductores Flash de otros servicios sin sustituto claro.
 
-Aviso: muchos vídeos con música de sello no se reproducen incrustados en algunos navegadores. En ese caso
-YouTube muestra "Este vídeo no está disponible" con un botón "Ver en YouTube", y el pie de la copia también
-enlaza al vídeo. Todas las copias aprobadas se comprobaron con oEmbed.
+Aviso: abierta desde el servidor local (`127.0.0.1`), YouTube no deja reproducir incrustados muchos vídeos
+con música de sello ("Este vídeo no está disponible"). Publicada en GitHub Pages sí se reproducen. En cualquier
+caso, el pie de cada copia enlaza al vídeo.
 
 Para cambiar la selección: `web/revision-resubidas.html` (con el servidor local:
 http://127.0.0.1:8765/revision-resubidas.html) muestra todos los candidatos y parte de la selección actual.
@@ -104,7 +104,9 @@ ejecutar `04_web.py`.
 
 ## Versión pública (GitHub)
 
-Esta carpeta se publica en GitHub y la web (`web/`) en GitHub Pages. Para esa copia pública:
+Repositorio: https://github.com/jamm87/hachis-apaleao-archivo · Web: https://jamm87.github.io/hachis-apaleao-archivo/
+
+La web (`web/`) se publica sola en GitHub Pages con cada push a `main` (`.github/workflows/pages.yml`). Para esa copia pública:
 
 - Las **direcciones de correo de terceros** se han sustituido por `xxxx@xxx.com` (se mantienen las del blog).
 - Los **enlaces de descarga** (Megaupload, Rapidshare, Mediafire y similares, ficheros .mp3/.zip/.rar, o
