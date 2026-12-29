@@ -102,6 +102,13 @@ http://127.0.0.1:8765/revision-resubidas.html) muestra todos los candidatos y pa
 Marca o desmarca, pulsa «Descargar selección», guarda `resubidas_aprobadas.json` en `datos/` y vuelve a
 ejecutar `04_web.py`.
 
+### Página «H.A. Recs.»
+
+La página se ha reconstruido con el catálogo de https://hachisapaleao.bandcamp.com/ (posterior al blog, marcado
+como añadido) y las tres referencias que tenía en 2011. Los dos SWEATcast, que ya no están en Mixcloud, enlazan a
+su entrada del archivo; la portada del #1 no se conserva. `datos/posts.json` y el WXR mantienen la página original.
+Para actualizar el catálogo: `06b_bandcamp.py` y después `04_web.py`.
+
 ## Versión pública (GitHub)
 
 Repositorio: https://github.com/jamm87/hachis-apaleao-archivo · Web: https://jamm87.github.io/hachis-apaleao-archivo/
@@ -131,6 +138,7 @@ datos/
   hachisapaleao-wxr.xml   export WXR 1.2 para importar en WordPress (Herramientas → Importar → WordPress)
   imagenes.json           URL original de cada imagen → copia local
   embeds.json             vídeos/audios detectados y si siguen online
+  bandcamp.json           referencias de hachisapaleao.bandcamp.com (título, artista, fecha, temas, portada)
   medios_perdidos.json    vídeos/audios/Flash perdidos con el contexto de su entrada
   resubidas.json          candidatos a resubida encontrados para cada uno
   resubidas_consultas_manual.json   consultas de búsqueda corregidas a mano
@@ -160,6 +168,7 @@ python scripts/02c_censura.py .       # oculta correos y retira enlaces de desca
 python scripts/02b_perdidas.py .
 python scripts/03_imagenes.py . "..\Web 2013\Back UP\wp-content\uploads"   # añade --sin-red para no descargar
 python scripts/06_embeds.py .         # comprueba qué vídeos/audios siguen online (reanudable)
+python scripts/06b_bandcamp.py .      # catálogo y portadas de Bandcamp para la página «H.A. Recs.»
 python scripts/07_perdidos.py .       # lista lo perdido con su contexto
 python scripts/08_resubidas.py .      # busca resubidas en YouTube/Mixcloud (reanudable, lento)
 python scripts/04_web.py .            # datos → web/ y WXR (aplica reproductores y resubidas aprobadas)

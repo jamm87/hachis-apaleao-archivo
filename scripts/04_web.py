@@ -358,6 +358,37 @@ def n_entradas(n):
     return f'{n} entrada' + ('' if n == 1 else 's')
 
 
+# --- página «H.A. Recs.»: referencias de 2011 + catálogo de Bandcamp (datos/bandcamp.json, ver 06b_bandcamp.py) ---
+RECS = 1721
+bandcamp = None
+if os.path.exists(os.path.join(DATOS, 'bandcamp.json')):
+    bandcamp = json.load(open(os.path.join(DATOS, 'bandcamp.json'), encoding='utf-8'))
+# Las tres referencias de la página original. Los dos SWEATcast ya no están en Mixcloud: van a su entrada del blog.
+RECS_2011 = (('HATP-001 – TP Familia – Demo 2011', 1706, 'media/uploads/2011/04/TP-Familia-front1.jpg'),
+             ('SWEATcast #1 – Bomba Lapa', 1726, None),  # la portada estaba en Mixcloud y no se conserva
+             ('SWEATcast #2 – JMontero', 1745, 'media/uploads/2011/04/SweatCast2.jpg'))
+
+
+def disco(href, titulo, datos, img, tesela=''):
+    port = (f'<img src="../{e(img)}" width="350" height="350" alt="" loading="lazy">' if img
+            else f'<span class="tesela" aria-hidden="true"><span>{e(tesela)}</span></span>')
+    return f'<li><a href="{e(href)}">{port}<strong>{e(titulo)}</strong>' + ''.join(f'<span>{e(d)}</span>' for d in datos) + '</a></li>'
+
+
+def pagina_recs():
+    refs = bandcamp['referencias']
+    bc = ''.join(disco(r['url'], r['titulo'], (r['artista'], f'{fecha_corta(r["fecha"])} · {len(r["temas"])} tema' + ('' if len(r['temas']) == 1 else 's')),
+                       r['portada']) for r in refs)
+    blog = ''.join(disco(by_id[i]['file'], t, (fecha_corta(by_id[i]['date']),), img, '#1') for t, i, img in RECS_2011)
+    return ('<div class="recs"><div class="recs-cab"><img src="../media/uploads/2011/04/Hash-TagPNG600.png" width="600" height="355" alt="Hachís Apaleao Recs.">'
+            f'<a class="boton sombra" href="{e(bandcamp["url"])}"><span>Escuchar en Bandcamp</span></a></div>'
+            f'<h2>En Bandcamp</h2><p class="nota">{len(refs)} referencias, de {refs[-1]["fecha"][:4]} a {refs[0]["fecha"][:4]}. '
+            'Añadidas al recuperar el archivo; no estaban en la página original.</p>'
+            f'<ul class="discos">{bc}</ul><h2>En el blog, 2011</h2><p class="nota">Las referencias de la página original, con fecha del '
+            f'{fecha_larga(by_id[RECS]["date"])}. Los SWEATcast ya no están en Mixcloud y enlazan a su entrada del archivo.</p>'
+            f'<ul class="discos">{blog}</ul></div>')
+
+
 # --- páginas de entrada ---
 for i, p in enumerate(entries + pages):
     cat_links = ', '.join(f'<a href="../categorias/{slugify(s)}.html">{e(cats[s]["name"])}</a>' for s in p['_cats'])
@@ -388,7 +419,10 @@ for i, p in enumerate(entries + pages):
         body.append('<div class="aviso">Solo se ha conservado un extracto de esta entrada (no hay captura de la página completa).</div>')
     if p['content_status'] == 'sin texto':
         body.append('<div class="aviso">No se ha conservado el texto de esta entrada.</div>')
-    body.append(f'<div class="contenido">{rewrite(contenido)}</div></div></div>')
+    if p['id'] == RECS and bandcamp:
+        body[1:] = [pagina_recs()]  # sustituye todo lo que va tras el título
+    else:
+        body.append(f'<div class="contenido">{rewrite(contenido)}</div></div></div>')
     if p['comments']:
         body.append(f'<section class="comentarios"><h2>{len(p["comments"])} comentario{"" if len(p["comments"]) == 1 else "s"}</h2>')
         for c in p['comments']:
