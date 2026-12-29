@@ -70,7 +70,7 @@ Todo el proceso es reproducible con los scripts de [`scripts/`](scripts/) (detal
 6. **Resubidas.** De lo que ya no existe se recuperó el título original (Wayback Machine, URL o texto de la
    entrada) y se buscaron copias en YouTube y Mixcloud. Solo se aplicaron las coincidencias claras (99 de 162),
    y cada una lleva un pie que avisa de que es una copia subida por otra persona.
-7. **Generación.** Una web estática sin dependencias (índice por años y meses, categorías, etiquetas y
+7. **Generación.** Una web estática sin dependencias (gráfica por meses, buscador, entrada al azar, categorías, etiquetas y
    navegación entre entradas) y un **export WXR** para importar el blog en un WordPress nuevo.
 8. **Copia pública.** Antes de publicar se ocultaron los correos de terceros y se retiraron los enlaces de
    descarga.

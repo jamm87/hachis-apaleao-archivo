@@ -39,6 +39,7 @@ page = f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Revisión de resubidas — Hachís Apaleao</title><link rel="stylesheet" href="estilo.css">
 <style>
+:root{{--fg:#1d1d1f;--muted:#6b6b70;--bg:#faf9f6;--card:#fff;--acc:#b3261e;--line:#e4e2dc;color-scheme:light}}
 .item{{background:var(--card);border:1px solid var(--line);padding:16px 20px;margin:16px 0}}
 .item h3{{font:700 16px Helvetica,Arial,sans-serif;margin:0 0 4px}}
 .item .m{{font:12px Helvetica,Arial,sans-serif;color:var(--muted)}}

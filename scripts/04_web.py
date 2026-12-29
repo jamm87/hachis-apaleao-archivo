@@ -24,6 +24,7 @@ HOST = re.compile(r'^https?://(www\.)?hachisapaleao\.crilax\.com(:80)?', re.I)
 MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre',
          'octubre', 'noviembre', 'diciembre']
 e = html.escape
+DESTACADA = 2262  # entrada que sale en la ficha al abrir la portada
 
 
 def slugify(s):
@@ -265,62 +266,28 @@ def rewrite(content, depth='..'):
     return re.sub(r'\b(src|href)=(["\'])(.*?)\2', repl_attr, content or '', flags=re.I | re.S)
 
 
-CSS = """
-:root{--fg:#1d1d1f;--muted:#6b6b70;--bg:#faf9f6;--card:#fff;--acc:#b3261e;--line:#e4e2dc}
-*{box-sizing:border-box}body{margin:0;font:17px/1.6 Georgia,'Times New Roman',serif;color:var(--fg);background:var(--bg)}
-a{color:var(--acc)}header.site{border-bottom:3px solid var(--fg);background:#fff}
-header.site .in,main,footer.site .in{max-width:860px;margin:0 auto;padding:0 20px}
-header.site .in{display:flex;align-items:baseline;gap:24px;flex-wrap:wrap;padding-top:18px;padding-bottom:12px}
-header.site h1{margin:0;font:700 30px/1.1 Helvetica,Arial,sans-serif;letter-spacing:-.5px}
-header.site h1 a{color:var(--fg);text-decoration:none}
-header.site nav a{font:14px Helvetica,Arial,sans-serif;margin-right:14px;color:var(--fg)}
-.tag-archivo{font:12px Helvetica,Arial,sans-serif;color:var(--muted)}
-main{padding-top:24px;padding-bottom:40px}
-h2.mes{font:700 15px Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:28px}
-h2.anyo{font:700 26px Helvetica,Arial,sans-serif;margin:36px 0 0}
-ul.lista{list-style:none;padding:0;margin:0}ul.lista li{padding:5px 0;display:flex;gap:12px}
-ul.lista .f{font:13px Helvetica,Arial,sans-serif;color:var(--muted);min-width:52px;padding-top:3px}
-.badge{font:11px Helvetica,Arial,sans-serif;background:#eee;border-radius:3px;padding:1px 5px;color:#555;margin-left:6px;white-space:nowrap}
-article.post{background:var(--card);border:1px solid var(--line);padding:28px 32px}
-article.post h1{font:700 30px/1.2 Helvetica,Arial,sans-serif;margin:0 0 6px}
-.meta{font:14px Helvetica,Arial,sans-serif;color:var(--muted);margin-bottom:18px}
-.meta a{color:var(--muted)}
-.contenido img{max-width:100%;height:auto}.contenido iframe,.contenido embed,.contenido object{max-width:100%}
-.aviso{font:13px Helvetica,Arial,sans-serif;background:#fff6dd;border:1px solid #ecd9a0;padding:8px 12px;margin:14px 0}
-.fuente{font:12px Helvetica,Arial,sans-serif;color:var(--muted);margin-top:26px;border-top:1px solid var(--line);padding-top:10px}
-.comentarios{margin-top:26px}.comentario{border-left:3px solid var(--line);padding:4px 14px;margin:12px 0}
-.comentario .q{font:13px Helvetica,Arial,sans-serif;color:var(--muted)}
-.navpost{display:flex;justify-content:space-between;gap:20px;font:14px Helvetica,Arial,sans-serif;margin-top:18px}
-#buscar{width:100%;font:16px Helvetica,Arial,sans-serif;padding:9px 12px;border:1px solid var(--line);margin:8px 0 4px}
-.nube a{display:inline-block;margin:3px 10px 3px 0;font:14px Helvetica,Arial,sans-serif}
-.nube .n{color:var(--muted);font-size:12px}
-footer.site{border-top:1px solid var(--line);font:12px Helvetica,Arial,sans-serif;color:var(--muted);padding:18px 0 30px}
-.alignleft{float:left;margin:0 14px 10px 0}.alignright{float:right;margin:0 0 10px 14px}.aligncenter{display:block;margin:0 auto}
-.contenido:after{content:"";display:block;clear:both}
-.embed{margin:16px 0;clear:both}.embed iframe{width:100%;border:0;display:block}
-.embed.video{position:relative;aspect-ratio:16/9;background:#111}.embed.video iframe{position:absolute;inset:0;height:100%}
-.embed-aviso{font:13px Helvetica,Arial,sans-serif;color:var(--muted);background:#f3f2ee;border:1px dashed #cfccc3;padding:10px 12px;margin:14px 0;clear:both}
-.reproductores{margin-top:28px;border-top:1px solid var(--line);padding-top:8px}
-.reproductores h3{font:700 15px Helvetica,Arial,sans-serif;margin:10px 0 2px}
-.reproductores .nota{font:12px Helvetica,Arial,sans-serif;color:var(--muted);margin:0 0 8px}
-.descarga-retirada{font:12px Helvetica,Arial,sans-serif;color:var(--muted);font-style:italic}
-figure.resubida{margin:16px 0}figure.resubida figcaption{font:12px Helvetica,Arial,sans-serif;color:var(--muted);margin-top:4px}
-figure.desde-enlace{margin:14px 0}figure.desde-enlace figcaption{font:12px Helvetica,Arial,sans-serif;color:var(--muted)}
-"""
-open(os.path.join(WEB, 'estilo.css'), 'w', encoding='utf-8').write(CSS)
+# --- plantilla: estilo, script, tipografías y tramas (scripts/plantilla/ -> web/) ---
+PLANTILLA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plantilla')
+shutil.copytree(PLANTILLA, WEB, dirs_exist_ok=True)
+open(os.path.join(WEB, 'entradas.js'), 'w', encoding='utf-8').write(
+    '// Lista de entradas para el botón «Entrada al azar»\nvar ENTRADAS = '
+    + json.dumps([p['file'] for p in entries], separators=(',', ':')) + ';\n')
 
 
-def layout(title, body, depth='..'):
-    nav = (f'<a href="{depth}/index.html">Entradas</a><a href="{depth}/categorias/index.html">Categorías</a>'
-           f'<a href="{depth}/etiquetas/index.html">Etiquetas</a><a href="{depth}/paginas.html">Páginas</a>')
+def layout(title, body, depth='..', actual=''):
+    nav = ''.join(f'<a href="{depth}/{h}"{" aria-current=" + chr(34) + "page" + chr(34) if h == actual else ""}>{t}</a>' for t, h in (
+        ('Entradas', 'index.html'), ('Categorías', 'categorias/index.html'), ('Etiquetas', 'etiquetas/index.html'),
+        ('H.A. Recs.', f'entradas/{by_id[1721]["file"]}'), ('Somos…', f'entradas/{by_id[2]["file"]}')))
     return f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title><link rel="stylesheet" href="{depth}/estilo.css"></head>
-<body><header class="site"><div class="in"><h1><a href="{depth}/index.html">Hachís Apaleao</a></h1>
-<nav>{nav}</nav><span class="tag-archivo">Archivo recuperado de la Wayback Machine · 2006–2012</span></div></header>
+<title>{e(title)}</title><link rel="stylesheet" href="{depth}/estilo.css"><script>document.documentElement.className='js'</script></head>
+<body><div class="campo" aria-hidden="true"><canvas></canvas></div>
+<header class="site"><div class="in"><a class="logo" href="{depth}/index.html"><img src="{depth}/ui/logo.png" width="190" height="125" alt="Hachís Apaleao"></a>
+<div class="menu"><nav>{nav}</nav><button type="button" class="boton sombra" data-azar hidden><span>Entrada al azar</span></button></div></div></header>
 <main>{body}</main>
-<footer class="site"><div class="in">Copia de archivo reconstruida a partir de capturas de web.archive.org de hachisapaleao.crilax.com.
-Los enlaces externos y vídeos embebidos necesitan conexión y muchos ya no existen.</div></footer></body></html>"""
+<footer class="site"><div class="in"><p>Archivo recuperado de la Wayback Machine · 2006–2012. Copia reconstruida a partir de capturas de web.archive.org de hachisapaleao.crilax.com.
+Los enlaces externos y vídeos embebidos necesitan conexión y muchos ya no existen. <a href="{depth}/paginas.html">Páginas del blog</a></p></div></footer>
+<script src="{depth}/entradas.js"></script><script src="{depth}/blog.js"></script></body></html>"""
 
 
 def badge(p):
@@ -331,32 +298,64 @@ def badge(p):
     return ''
 
 
-def lista(ps, depth='..'):
-    out = ['<ul class="lista">']
-    for p in ps:
-        d = p['date'] or ''
-        f = f'{int(d[8:10])} {MESES[int(d[5:7]) - 1][:3]}' if d else '—'
-        out.append(f'<li data-t="{e((p["title"] or "").lower())}"><span class="f">{f}</span>'
-                   f'<span><a href="{depth}/entradas/{p["file"]}">{e(p["title"] or "(sin título)")}</a>{badge(p)}</span></li>')
-    out.append('</ul>')
-    return '\n'.join(out)
+def fecha_corta(d, anyo=True):
+    if not d:
+        return '—'
+    return f'{int(d[8:10])} {MESES[int(d[5:7]) - 1][:3]}' + (f' {d[:4]}' if anyo else '')
 
 
-def agrupado(ps, depth='..'):
-    out, ylast, mlast = [], None, None
-    buf = []
-    def flush():
-        if buf:
-            out.append(lista(buf, depth)); buf.clear()
+IMG_RE = re.compile(r'<img\b[^>]*?\bsrc=(["\'])(.*?)\1[^>]*>', re.I | re.S)
+
+
+def imagen_local(tag_src):
+    return (imgmap.get(html.unescape(tag_src)) or {}).get('path')
+
+
+def imagen(p):
+    """Primera imagen conservada de la entrada (se salta iconos y botones)."""
+    for m in IMG_RE.finditer(p['content'] or ''):
+        lado = re.search(r'\bwidth=["\']?(\d+)', m.group(0))
+        if imagen_local(m.group(2)) and not (lado and int(lado.group(1)) < 100):
+            return imagen_local(m.group(2))
+    return None
+
+
+# Imagen que abre la entrada, sola o con su pie de foto: pasa a la columna izquierda. Si antes hay texto, se queda en su sitio.
+CARTEL_RE = re.compile(r'^((?:\s|&nbsp;|<br\s*/?>|<(?:p|div|span|strong)\b[^>]*>)*?)'
+                       r'(<div\b[^>]*class="[^"]*wp-caption[^>]*>(?:(?!</?div).)*</div>|(?:<a\b[^>]*>\s*)?<img\b[^>]*>(?:\s*</a>)?)', re.I | re.S)
+
+
+def separar_cartel(contenido):
+    m = CARTEL_RE.match(contenido or '')
+    img = IMG_RE.search(m.group(2)) if m else None
+    if not img or not imagen_local(img.group(2)):
+        return '', contenido
+    if m.group(2).lower().startswith('<a') and not m.group(2).lower().endswith('</a>'):
+        return '', contenido  # el enlace abarca algo más que la imagen: no se parte
+    lado = re.search(r'\bwidth=["\']?(\d+)', img.group(0))
+    if lado and int(lado.group(1)) < 180:
+        return '', contenido
+    return m.group(2), contenido[:m.start(2)] + contenido[m.end(2):]
+
+
+def tabla(ps, depth='..', attrs=''):
+    out = [f'<table class="lista con-anyo"{attrs}><thead><tr><th scope="col" class="cf">Fecha</th><th scope="col">Título</th>'
+           '<th scope="col" class="ca">Autor</th><th scope="col" class="cc">Categorías</th></tr></thead><tbody>']
     for p in sorted(ps, key=lambda p: (p['date'] or '0000', p['id']), reverse=True):
-        y, m = (p['date'] or '0000-00')[:4], (p['date'] or '0000-00')[5:7]
-        if y != ylast:
-            flush(); out.append(f'<h2 class="anyo">{y}</h2>'); ylast = y; mlast = None
-        if m != mlast:
-            flush(); out.append(f'<h2 class="mes">{MESES[int(m) - 1] if m != "00" else "sin fecha"} {y}</h2>'); mlast = m
-        buf.append(p)
-    flush()
+        extra = ''
+        if attrs:
+            img = imagen(p)
+            extra = f' data-f="{p["date"] or ""}"' + (f' data-img="{depth}/{e(img)}"' if img else '') + (' data-destacada="1"' if p['id'] == DESTACADA else '')
+        out.append(f'<tr{extra}><td class="cf">{fecha_corta(p["date"])}</td>'
+                   f'<th scope="row"><a href="{depth}/entradas/{p["file"]}">{e(p["title"] or "(sin título)")}{badge(p)}</a></th>'
+                   f'<td class="ca">{e(p["author"] or "—")}</td>'
+                   f'<td class="cc">{e(", ".join(n for n in (cats[s]["name"] for s in p["_cats"]) if n.lower() != "sin categoria") or "—")}</td></tr>')
+    out.append('</tbody></table>')
     return '\n'.join(out)
+
+
+def n_entradas(n):
+    return f'{n} entrada' + ('' if n == 1 else 's')
 
 
 # --- páginas de entrada ---
@@ -368,15 +367,30 @@ for i, p in enumerate(entries + pages):
         meta.append('por ' + e(p['author']))
     if cat_links:
         meta.append('en ' + cat_links)
-    body = [f'<article class="post"><h1>{e(p["title"] or "(sin título)")}</h1><div class="meta">{" · ".join(meta)}'
+    cartel = separar_cartel(p['content'])[0] if p['type'] == 'post' else ''
+    # Los índices de los Flash perdidos dependen de la posición en el HTML original: se transforma entero y luego se separa
+    contenido = transform_media(p['content'], p['id'])
+    if cartel:
+        contenido = contenido.replace(cartel, '', 1)
+    body = [f'<article class="post"><h1 class="titulo">{e(clean_name(p["title"]) or "(sin título)")}</h1>']
+    if p['type'] == 'post':
+        if cartel:
+            cartel = re.sub(r'(<div\b[^>]*?) style="[^"]*"', r'\1', cartel, count=1)
+            cartel = re.sub(r'((?:<a\b[^>]*>\s*)?<img\b[^>]*>(?:\s*</a>)?)', r'<div class="sombra">\1</div>', cartel, count=1, flags=re.I | re.S)
+            body.append(f'<div class="dos"><div class="cartel">{rewrite(cartel)}</div><div class="cuerpo">')
+        else:
+            body.append(f'<div class="dos sin-cartel"><div class="cartel" aria-hidden="true"><div class="tesela"><span>{fecha_corta(p["date"])}</span></div></div><div class="cuerpo">')
+    else:
+        body.append('<div class="una"><div class="cuerpo">')
+    body += [f'<div class="meta">{" · ".join(meta)}'
             + (f'<br>Etiquetas: {tag_links}' if tag_links else '') + '</div>']
     if p['content_status'] == 'extracto':
         body.append('<div class="aviso">Solo se ha conservado un extracto de esta entrada (no hay captura de la página completa).</div>')
     if p['content_status'] == 'sin texto':
         body.append('<div class="aviso">No se ha conservado el texto de esta entrada.</div>')
-    body.append(f'<div class="contenido">{rewrite(transform_media(p["content"], p["id"]))}</div>')
+    body.append(f'<div class="contenido">{rewrite(contenido)}</div></div></div>')
     if p['comments']:
-        body.append(f'<section class="comentarios"><h2>{len(p["comments"])} comentario(s)</h2>')
+        body.append(f'<section class="comentarios"><h2>{len(p["comments"])} comentario{"" if len(p["comments"]) == 1 else "s"}</h2>')
         for c in p['comments']:
             body.append(f'<div class="comentario"><div class="q"><strong>{e(c["author"] or "Anónimo")}</strong>'
                         f'{" · " + e(c["date_text"]) if c["date_text"] else ""}</div>{rewrite(c["html"])}</div>')
@@ -391,42 +405,60 @@ for i, p in enumerate(entries + pages):
         idx = entries.index(p)
         prev_p = entries[idx - 1] if idx > 0 else None
         next_p = entries[idx + 1] if idx + 1 < len(entries) else None
-        body.append('<div class="navpost"><span>' + (f'« <a href="{prev_p["file"]}">{e(prev_p["title"] or "")}</a>' if prev_p else '')
-                    + '</span><span>' + (f'<a href="{next_p["file"]}">{e(next_p["title"] or "")}</a> »' if next_p else '') + '</span></div>')
+        body.append('<div class="navpost"><span>' + (f'<a href="{prev_p["file"]}">← {e(prev_p["title"] or "(sin título)")}</a>' if prev_p else '')
+                    + '</span><span>' + (f'<a href="{next_p["file"]}">{e(next_p["title"] or "(sin título)")} →</a>' if next_p else '') + '</span></div>')
     open(os.path.join(WEB, 'entradas', p['file']), 'w', encoding='utf-8').write(
-        layout(f'{p["title"]} — Hachís Apaleao', '\n'.join(body)))
+        layout(f'{p["title"] or "(sin título)"} — Hachís Apaleao', '\n'.join(body), actual='entradas/' + p['file']))
 
 # --- portada ---
-ds = [p['date'] for p in entries if p['date']]
-intro = (f'<p>{len(entries)} entradas recuperadas ({ds[0][:4] if ds else ""}–{ds[-1][:4] if ds else ""}). '
-         f'Ordenadas de la más reciente a la más antigua.</p>'
-         '<input id="buscar" placeholder="Filtrar por título…" autocomplete="off">')
-script = """<script>document.getElementById('buscar').addEventListener('input',function(){var q=this.value.toLowerCase();
-document.querySelectorAll('ul.lista li').forEach(function(li){li.style.display=li.dataset.t.indexOf(q)>=0?'':'none'});
-document.querySelectorAll('h2.mes,h2.anyo').forEach(function(h){h.style.display=q?'none':''});});</script>"""
-idx_html = layout('Hachís Apaleao — archivo', intro + agrupado(entries, '.') + script, '.')
-open(os.path.join(WEB, 'index.html'), 'w', encoding='utf-8').write(idx_html)
+por_mes = defaultdict(int)
+for p in entries:
+    por_mes[(p['date'] or '')[:7]] += 1
+primero, ultimo = min(k for k in por_mes if k), max(por_mes)
+alto = max(por_mes.values()) * 10
+graf = []
+for y in range(int(primero[:4]), int(ultimo[:4]) + 1):
+    desde = int(primero[5:]) if y == int(primero[:4]) else 1
+    barras = ''
+    for m in range(desde, 13):
+        k, n = f'{y}-{m:02d}', por_mes[f'{y}-{m:02d}']
+        et = f'{MESES[m - 1]} de {y}: {n_entradas(n)}'
+        barras += (f'<button type="button" data-filtro="{k}" aria-label="{et}" title="{et}" style="height:{n * 10}px"'
+                   + ('' if n else ' disabled') + '></button>')
+    graf.append(f'<div class="anyo" style="flex:{13 - desde} 1 0"><div class="meses" style="height:{alto}px">{barras}</div>'
+                f'<button type="button" data-filtro="{y}">{y}</button></div>')
+portada = (f'<div class="grafica"><div class="anyos">{"".join(graf)}</div></div>'
+           '<div class="explorar"><div class="izq"><div class="barra-lista">'
+           f'<h1 id="cabecera" aria-live="polite">{n_entradas(len(entries))}</h1>'
+           f'<input id="buscar" type="search" aria-label="Buscar en las {len(entries)} entradas" placeholder="Buscar en las {len(entries)} entradas" autocomplete="off" hidden></div>'
+           '<div class="ventana">' + tabla(entries, '.', f' id="entradas" data-inicio="{ultimo[:4]}"')
+           + '<p class="vacio" id="vacio" hidden>Ninguna entrada con ese texto.</p></div></div>'
+           '<aside class="ficha" id="ficha" hidden><div class="medio"></div><h2></h2><p></p>'
+           '<a class="boton sombra" href="#"><span>Abrir entrada</span></a></aside></div>')
+open(os.path.join(WEB, 'index.html'), 'w', encoding='utf-8').write(
+    layout('Hachís Apaleao — archivo', portada, '.', 'index.html'))
 
-pag_html = '<h1>Páginas</h1><ul class="lista">' + ''.join(
+pag_html = '<h1 class="titulo">Páginas</h1><ul class="paginas">' + ''.join(
     f'<li><a href="entradas/{pg["file"]}">{e(clean_name(pg["title"]) or pg["slug"] or "")}</a></li>' for pg in pages) + '</ul>'
-open(os.path.join(WEB, 'paginas.html'), 'w', encoding='utf-8').write(layout('Páginas — Hachís Apaleao', pag_html, '.'))
+open(os.path.join(WEB, 'paginas.html'), 'w', encoding='utf-8').write(layout('Páginas — Hachís Apaleao', pag_html, '.', 'paginas.html'))
 
 # --- categorías y etiquetas ---
 def nube(d, carpeta):
-    items = sorted(d.items(), key=lambda kv: kv[1]['name'].lower())
-    return '<div class="nube">' + ''.join(
-        f'<a href="{slugify(s)}.html">{e(v["name"])}</a><span class="n">({len(v["posts"])})</span> ' for s, v in items) + '</div>'
+    items = sorted(d.items(), key=lambda kv: (-len(kv[1]['posts']), kv[1]['name'].lower()))
+    return '<ul class="indice">' + ''.join(
+        f'<li><a href="{slugify(s)}.html"><span>{e(v["name"])}</span><b><i style="--n:{len(v["posts"])}"></i>{len(v["posts"])}</b></a></li>'
+        for s, v in items) + '</ul>'
 
 open(os.path.join(WEB, 'categorias', 'index.html'), 'w', encoding='utf-8').write(
-    layout('Categorías — Hachís Apaleao', '<h1>Categorías</h1>' + nube(cats, 'categorias')))
+    layout('Categorías — Hachís Apaleao', '<h1 class="titulo">Categorías</h1>' + nube(cats, 'categorias'), actual='categorias/index.html'))
 open(os.path.join(WEB, 'etiquetas', 'index.html'), 'w', encoding='utf-8').write(
-    layout('Etiquetas — Hachís Apaleao', '<h1>Etiquetas</h1>' + nube(tags, 'etiquetas')))
+    layout('Etiquetas — Hachís Apaleao', '<h1 class="titulo">Etiquetas</h1>' + nube(tags, 'etiquetas'), actual='etiquetas/index.html'))
 for s, v in cats.items():
     open(os.path.join(WEB, 'categorias', slugify(s) + '.html'), 'w', encoding='utf-8').write(
-        layout(f'{v["name"]} — Hachís Apaleao', f'<h1>Categoría: {e(v["name"])}</h1>' + agrupado(v['posts'])))
+        layout(f'{v["name"]} — Hachís Apaleao', f'<h1 class="titulo">{e(v["name"])}</h1><p class="cuenta">Categoría · {n_entradas(len(v["posts"]))}</p>' + tabla(v['posts'])))
 for s, v in tags.items():
     open(os.path.join(WEB, 'etiquetas', slugify(s) + '.html'), 'w', encoding='utf-8').write(
-        layout(f'{v["name"]} — Hachís Apaleao', f'<h1>Etiqueta: {e(v["name"])}</h1>' + agrupado(v['posts'])))
+        layout(f'{v["name"]} — Hachís Apaleao', f'<h1 class="titulo">{e(v["name"])}</h1><p class="cuenta">Etiqueta · {n_entradas(len(v["posts"]))}</p>' + tabla(v['posts'])))
 os.rmdir(os.path.join(WEB, 'archivo')) if not os.listdir(os.path.join(WEB, 'archivo')) else None
 
 # --- WXR ---

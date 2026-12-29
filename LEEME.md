@@ -139,6 +139,8 @@ datos/
   estadisticas.json       recuento por año y mes, etc.
 web/        la web estática (index.html, entradas/, categorias/, etiquetas/, media/)
 scripts/    los scripts que lo generan todo
+  plantilla/              diseño de la web: estilo.css, blog.js y ui/ (logo, trama y tipografías).
+                          04_web.py lo copia a web/: los cambios de diseño se hacen aquí
 ```
 
 **Sobre el WXR**: conserva los IDs, slugs, fechas, autores, categorías (con su jerarquía), etiquetas y
