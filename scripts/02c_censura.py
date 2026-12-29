@@ -1,5 +1,8 @@
 # Prepara los datos para publicarlos: oculta correos de terceros y retira los enlaces de descarga.
 #  - Correos (salvo los del propio blog) -> xxxx@xxx.com
+#    También los escritos con %40 dentro de una dirección.
+#  - Teléfonos móviles -> xxx xxx xxx
+#  - Entradas con contenido personal (EXCLUIDAS) y calendarios de Google incrustados: se quitan enteros.
 #  - Enlaces de descarga (servicios de ficheros tipo Megaupload/Rapidshare, ficheros .mp3/.zip/.rar…,
 #    o enlaces cuyo texto dice "descarga/download") -> "[aquí había un enlace de descarga]"
 #  - Los enlaces a YouTube/SoundCloud/Mixcloud/Vimeo se dejan (son reproductores, no descargas).
@@ -20,7 +23,11 @@ if not os.path.exists(BACKUP):
     shutil.copyfile(POSTS, BACKUP)
 BLOCK_RE = re.compile(OBJ_RE.pattern + '|' + IFRAME_RE.pattern, re.I | re.S)
 
-EMAIL = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}')
+EXCLUIDAS = {182}  # contenido personal: no se publican
+posts = [p for p in posts if p['id'] not in EXCLUIDAS]
+CALENDARIO = re.compile(r'<iframe\b[^>]*google\.com/calendar[^>]*>.*?</iframe>|<a\b[^>]*google\.com/calendar[^>]*>.*?</a>', re.I | re.S)
+MOVIL = re.compile(r'(?<![\w/.=&%-])(?:\+?34[ .-]?)?[67]\d{2}(?:[ .-]?\d{3}[ .-]?\d{3}|(?:[ .-]?\d{2}){3})(?![\w/%-])')
+EMAIL = re.compile(r'[A-Za-z0-9._%+-]+(?:@|%40)[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}')
 PROPIOS = ('@hachisapaleao.crilax.com', 'hachisapaleao@crilax.com')
 HOSTS = ('megaupload', 'rapidshare', 'mediafire', 'zshare', 'sendspace', 'badongo', 'depositfiles', '4shared',
          'hotfile', 'filefactory', 'easy-share', 'megashares', 'yousendit', 'divshare', 'uploaded.to', 'fileserve',
@@ -30,7 +37,7 @@ FICHERO = re.compile(r'\.(mp3|zip|rar|7z|wav|flac|m4a|ogg|aac|wma)(?:[?#]|$)', r
 TEXTO = re.compile(r'descarg|download|bajar|\bdl\b', re.I)
 A_RE = re.compile(r'<a\b[^>]*?href\s*=\s*(["\'])(.*?)\1[^>]*>(.*?)</a>', re.I | re.S)
 AVISO = '<span class="descarga-retirada">[aquí había un enlace de descarga]</span>'
-n = {'correos': 0, 'descargas': 0}
+n = {'correos': 0, 'descargas': 0, 'moviles': 0}
 
 
 def correo(m):
@@ -39,6 +46,11 @@ def correo(m):
         return s
     n['correos'] += 1
     return 'xxxx@xxx.com'
+
+
+def movil(m):
+    n['moviles'] += 1
+    return 'xxx xxx xxx'
 
 
 def es_descarga(url, texto):
@@ -82,8 +94,10 @@ def fuera_de_etiquetas(h, f):
 def limpia(h):
     if not h:
         return h
+    h = CALENDARIO.sub('', h)
     h = A_RE.sub(enlace, h)
     h = fuera_de_etiquetas(h, lambda t: URL_TEXTO.sub(url_suelta, t))
+    h = fuera_de_etiquetas(h, lambda t: MOVIL.sub(movil, t))
     return EMAIL.sub(correo, h)
 
 

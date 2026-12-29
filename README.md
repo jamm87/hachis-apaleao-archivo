@@ -8,7 +8,7 @@ reconstruye a partir de lo que guardó la [Wayback Machine](https://web.archive.
 
 | | |
 |---|---|
-| Entradas recuperadas | **470** (más 6 páginas), del 22/10/2006 al 11/12/2012 |
+| Entradas recuperadas | **469** (más 6 páginas), del 22/10/2006 al 11/12/2012 |
 | Comentarios | 66, en 43 entradas |
 | Categorías / etiquetas | 35 / 116 |
 | Imágenes | 224 recuperadas (copia de seguridad propia + Wayback) |

@@ -14,15 +14,15 @@ Al pie de cada entrada pone de qué captura de la Wayback sale el texto, con un 
 
 | | |
 |---|---|
-| Entradas | **470** (más 6 páginas fijas) |
+| Entradas | **469** (más 6 páginas fijas) |
 | Rango de fechas | **22/10/2006 → 11/12/2012** |
-| Texto completo | 465 entradas |
+| Texto completo | 464 entradas |
 | Solo extracto | 4 (Benji B @ BBC1Xtra, Recomendaciones Spotify, H.A. Classics#1 Jungle Warfare, Aquasella 2012) |
 | Sin texto (solo título) | 1 (IV Jornadas Culturales @ Club Musical Delta, 17/03/2010) |
 | Comentarios | 66, repartidos en 43 entradas |
 | Categorías / etiquetas | 35 / 116 |
 
-Entradas por año: 2006: 8 · 2007: 97 · 2008: 33 · 2009: 86 · 2010: 138 · 2011: 60 · 2012: 48.
+Entradas por año: 2006: 8 · 2007: 97 · 2008: 32 · 2009: 86 · 2010: 138 · 2011: 60 · 2012: 48.
 
 "Completo" significa que el texto viene de la página de la propia entrada, de un feed con contenido
 completo, o de un listado o archivo mensual sin marca de corte ("seguir leyendo", `[...]`). Algún texto
@@ -38,7 +38,7 @@ sacado de un listado podría estar cortado sin que se note.
   que faltan capturas.
 - **17 entradas enlazadas pero perdidas.** Otras capturas las enlazan, pero ellas no están archivadas.
   Están en `datos/entradas_perdidas.json` con la URL y el texto del enlace.
-- **Autor**: 225 entradas no lo tienen, porque el tema de 2007–2009 no lo mostraba en los archivos.
+- **Autor**: 224 entradas no lo tienen, porque el tema de 2007–2009 no lo mostraba en los archivos.
   Las demás conservan el autor que firmaba (e150, Eseneka, Rapatita y otros).
 - **Imágenes**: hay 497 imágenes o enlaces a imagen.
   - 139 son del propio blog y se han copiado del backup local (`Web 2013\Back UP\wp-content\uploads`).
@@ -116,6 +116,8 @@ Repositorio: https://github.com/jamm87/hachis-apaleao-archivo · Web: https://ja
 La web (`web/`) se publica sola en GitHub Pages con cada push a `main` (`.github/workflows/pages.yml`). Para esa copia pública:
 
 - Las **direcciones de correo de terceros** se han sustituido por `xxxx@xxx.com` (se mantienen las del blog).
+- Los **móviles** que salían en el texto se han sustituido por `xxx xxx xxx`.
+- Se ha retirado una entrada de 2008 con contenido personal.
 - Los **enlaces de descarga** (Megaupload, Rapidshare, Mediafire y similares, ficheros .mp3/.zip/.rar, o
   enlaces cuyo texto decía "descarga") se han retirado y aparecen como «[aquí había un enlace de descarga]».
   Los enlaces a YouTube, SoundCloud, Mixcloud y Vimeo se mantienen.

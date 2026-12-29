@@ -4742,38 +4742,6 @@
   ]
  },
  {
-  "id": 182,
-  "type": "post",
-  "title": "google calendar",
-  "slug": "google-calendar",
-  "link": "/2008/09/29/google-calendar/",
-  "date": "2008-09-29",
-  "datetime": null,
-  "author": null,
-  "categories": [],
-  "tags": [],
-  "feed_terms": [],
-  "content": "<p></p>",
-  "content_status": "completo",
-  "content_source": {
-   "capture": "20100305043750_2008_09_018a5e.html",
-   "ts": "20100305043750",
-   "kind": "html",
-   "single": false
-  },
-  "comments": [],
-  "n_captures": 7,
-  "captures": [
-   "20100305043750_2008_09_018a5e.html",
-   "20100512093513_2008_09_018a5e.html",
-   "20101119080707_2008_09_018a5e.html",
-   "20110210095226_2008_09_018a5e.html",
-   "20110421004118_2008_09_018a5e.html",
-   "20110629151828_2008_09_018a5e.html",
-   "20111224034544_2008_09_018a5e.html"
-  ]
- },
- {
   "id": 183,
   "type": "post",
   "title": "oldies",
