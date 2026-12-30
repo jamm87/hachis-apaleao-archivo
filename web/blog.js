@@ -13,15 +13,16 @@
     });
   });
 
+  var BAY = [[0]];
+  while (BAY.length < 8) {
+    var n = BAY.length, o = [];
+    for (var by = 0; by < n * 2; by++) { o.push([]); for (var bx = 0; bx < n * 2; bx++) o[by].push(4 * BAY[by % n][bx % n] + [[0, 2], [3, 1]][by < n ? 0 : 1][bx < n ? 0 : 1]); }
+    BAY = o;
+  }
+
   // --- Campo tramado: ondas lentas + el puntero, a 1 bit con una matriz de Bayer de 8x8 ---
   var cv = document.querySelector('.campo canvas');
   if (cv) {
-    var BAY = [[0]];
-    while (BAY.length < 8) {
-      var n = BAY.length, o = [];
-      for (var y = 0; y < n * 2; y++) { o.push([]); for (var x = 0; x < n * 2; x++) o[y].push(4 * BAY[y % n][x % n] + [[0, 2], [3, 1]][y < n ? 0 : 1][x < n ? 0 : 1]); }
-      BAY = o;
-    }
     var g = cv.getContext('2d'), quieto = matchMedia('(prefers-reduced-motion: reduce)'), PX = 4, t = 0, id = 0, mx = -99, my = -99, visible = true;
     var pinta = function () {
       var W = Math.ceil(cv.clientWidth / PX), H = Math.ceil(cv.clientHeight / PX);
@@ -46,6 +47,42 @@
     document.addEventListener('pointermove', function (e) {
       if (quieto.matches) return;
       var b = cv.getBoundingClientRect(); mx = (e.clientX - b.left) / PX; my = (e.clientY - b.top) / PX;
+    });
+  }
+
+  // --- H.A. Recs.: el mismo campo, bajo el disco que se señala ---
+  var discos = document.querySelectorAll('.discos a');
+  if (discos.length) {
+    var halo = document.createElement('canvas'), hg = halo.getContext('2d'), calma = matchMedia('(prefers-reduced-motion: reduce)');
+    var ht = 0, reloj = 0, hx = -99, hy = -99;
+    halo.className = 'halo'; halo.setAttribute('aria-hidden', 'true');
+    var trama = function () {
+      var W = Math.ceil(halo.clientWidth / 4), H = Math.ceil(halo.clientHeight / 4);
+      if (!W || !H) return;
+      if (halo.width !== W || halo.height !== H) { halo.width = W; halo.height = H; }
+      var im = hg.createImageData(W, H), d = im.data;
+      for (var y = 0; y < H; y++) for (var x = 0; x < W; x++) {
+        var w = Math.sin(x * 0.09 + ht) + Math.sin(y * 0.11 - ht * 0.7 + Math.sin(x * 0.06 + ht * 0.5) * 2) + Math.sin((x + y) * 0.07 - ht * 0.6);
+        var borde = Math.min(1, Math.min(x, y, W - 1 - x, H - 1 - y) / 12);
+        var k = (0.55 + w * 0.15 + Math.max(0, 1 - Math.hypot(x - hx, y - hy) * 4 / 170) * 0.45) * borde;
+        if (k > (BAY[y % 8][x % 8] + 0.5) / 64) { var i = (y * W + x) * 4; d[i] = 30; d[i + 1] = 78; d[i + 2] = 68; d[i + 3] = 255; }
+      }
+      hg.putImageData(im, 0, 0);
+    };
+    var apaga = function () { clearInterval(reloj); halo.remove(); hx = hy = -99; };
+    var enciende = function (a) {
+      clearInterval(reloj); a.appendChild(halo); trama();
+      if (!calma.matches) reloj = setInterval(function () { ht += 0.09; trama(); }, 80);
+    };
+    discos.forEach(function (a) {
+      a.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') enciende(a); });
+      a.addEventListener('pointermove', function (e) {
+        if (calma.matches || halo.parentNode !== a) return;
+        var b = halo.getBoundingClientRect(); hx = (e.clientX - b.left) / 4; hy = (e.clientY - b.top) / 4;
+      });
+      a.addEventListener('pointerleave', apaga);
+      a.addEventListener('focus', function () { if (a.matches(':focus-visible')) enciende(a); });
+      a.addEventListener('blur', apaga);
     });
   }
 

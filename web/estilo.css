@@ -112,7 +112,9 @@ figure{margin:18px 0}figcaption{margin-top:6px}
 .recs-cab{display:flex;flex-wrap:wrap;align-items:flex-end;gap:32px 56px}.recs-cab img{display:block;max-width:100%;height:auto}
 .recs h2{font-size:34px;margin-top:56px}.recs .nota{margin:8px 0 0}
 .discos{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:36px 28px}
-.discos a{display:block;font-size:13px;line-height:1.5;text-decoration:none}
+.discos{isolation:isolate}
+.discos .halo{position:absolute;z-index:-1;left:-28px;top:-28px;width:calc(100% + 56px);height:calc(100% + 56px);image-rendering:pixelated;pointer-events:none}
+.discos a{position:relative;display:block;font-size:13px;line-height:1.5;text-decoration:none}
 .discos img,.discos .tesela{width:100%;height:auto;aspect-ratio:1;object-fit:cover;margin-bottom:12px}
 .discos img{display:block}
 .discos strong{display:block;font-size:14px;font-weight:600}
