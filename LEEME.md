@@ -97,7 +97,8 @@ borrados) se han buscado copias subidas por otras personas:
 - Cada copia sustituye al aviso de "ya no disponible", con un pie que dice que es una copia subida por
   otra persona y enlaza a ella. Las que eran enlaces van al bloque de reproductores del final de la entrada.
 - Varios SweatCast de la cuenta HachisApaleao de Mixcloud están resubidos en la cuenta "Malaria".
-- Quedan 13 vídeos/audios con aviso y 12 reproductores Flash de otros servicios sin sustituto claro.
+- Quedaban 13 vídeos/audios con aviso y 12 reproductores Flash de otros servicios sin sustituto claro; tras la
+  búsqueda de descargas (siguiente apartado) quedan 10 y 8.
 
 Aviso: abierta desde el servidor local (`127.0.0.1`), YouTube no deja reproducir incrustados muchos vídeos
 con música de sello ("Este vídeo no está disponible"). Publicada en GitHub Pages sí se reproducen. En cualquier
@@ -111,9 +112,27 @@ ejecutar `04_web.py`.
 ### Página «H.A. Recs.»
 
 La página se ha reconstruido con el catálogo de https://hachisapaleao.bandcamp.com/ (posterior al blog, marcado
-como añadido) y las tres referencias que tenía en 2011. Los dos SWEATcast, que ya no están en Mixcloud, enlazan a
-su entrada del archivo; la portada del #1 no se conserva. `datos/posts.json` y el WXR mantienen la página original.
+como añadido) y las tres referencias que tenía en 2011. Los dos SWEATcast enlazan a
+su entrada del archivo, donde se pueden escuchar; la portada del #1 no se conserva. `datos/posts.json` y el WXR mantienen la página original.
 Para actualizar el catálogo: `06b_bandcamp.py` y después `04_web.py`.
+
+### Lo que se enlazaba para descargar (aplicado el 29/12/2026)
+
+Las resubidas solo cubrían reproductores perdidos. Aquí se buscó también lo que había detrás de los enlaces de
+descarga retirados, y esta vez en **SoundCloud, YouTube, Mixcloud y archive.org**:
+
+- `scripts/10_buscar_descargas.py` lanza las consultas de `datos/descargas_consultas.txt` y guarda los candidatos en
+  `datos/descargas_candidatos.json` (caché que no se sube al repositorio). No decide nada: la elección es a mano.
+- Lo elegido está en `datos/descargas_aprobadas.json` (id de entrada → lista): **149 mixes, discos y temas en
+  97 entradas**. `04_web.py` lo pone al final, en el bloque «Para escuchar hoy», y se salta lo que la entrada ya
+  reproduce. Con `nota`, el pie avisa de que no es exactamente lo mismo (26 casos: fragmentos, temas sueltos, dudas).
+  Con `solo_enlace` va sin reproductor, porque no se deja incrustar.
+- Las que sustituyen a un reproductor concreto están en `resubidas_aprobadas.json` (12 más; 109 en la web).
+- Se comprobó que cada enlace existe y se puede incrustar, y que título, autor y fecha encajan con el texto de la
+  entrada. No se han escuchado enteras.
+- Quedan 25 entradas con descarga retirada y sin nada que escuchar.
+
+Para añadir otra, basta una línea con `url` y `titulo` bajo el id de la entrada y volver a ejecutar `04_web.py`.
 
 ## Versión pública (GitHub)
 
@@ -152,6 +171,8 @@ datos/
   resubidas.json          candidatos a resubida encontrados para cada uno
   resubidas_consultas_manual.json   consultas de búsqueda corregidas a mano
   resubidas_aprobadas.json          resubidas aplicadas a la web
+  descargas_consultas.txt           búsquedas de lo que se enlazaba para descargar
+  descargas_aprobadas.json          lo encontrado, por id de entrada, aplicado a la web
   entradas_perdidas.json  entradas enlazadas pero no archivadas
   estadisticas.json       recuento por año y mes, etc.
 web/        la web estática (index.html, entradas/, categorias/, etiquetas/, media/)
@@ -180,6 +201,7 @@ python scripts/06_embeds.py .         # comprueba qué vídeos/audios siguen onl
 python scripts/06b_bandcamp.py .      # catálogo y portadas de Bandcamp para la página «H.A. Recs.»
 python scripts/07_perdidos.py .       # lista lo perdido con su contexto
 python scripts/08_resubidas.py .      # busca resubidas en YouTube/Mixcloud (reanudable, lento)
+python scripts/10_buscar_descargas.py .   # busca lo de las descargas retiradas (reanudable)
 python scripts/04_web.py .            # datos → web/ y WXR (aplica reproductores y resubidas aprobadas)
 python scripts/09_revision.py .       # genera web/revision-resubidas.html
 python scripts/05_estadisticas.py .

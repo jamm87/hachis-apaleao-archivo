@@ -2,3 +2,5 @@
 raw/
 __pycache__/
 *.tmp
+# Caché de búsquedas de 10_buscar_descargas.py: se puede regenerar
+datos/descargas_candidatos.json

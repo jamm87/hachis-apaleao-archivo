@@ -109,14 +109,21 @@ embeds = {}
 if os.path.exists(os.path.join(DATOS, 'embeds.json')):
     embeds = json.load(open(os.path.join(DATOS, 'embeds.json'), encoding='utf-8'))
 NOMBRE = {'youtube': 'YouTube', 'soundcloud': 'SoundCloud', 'mixcloud': 'Mixcloud', 'vimeo': 'Vimeo'}
-media_stats = {'convertidos': 0, 'no_disponibles': 0, 'flash_otros': 0, 'añadidos_por_enlace': 0, 'resubidas': 0}
+media_stats = {'convertidos': 0, 'no_disponibles': 0, 'flash_otros': 0, 'añadidos_por_enlace': 0, 'resubidas': 0, 'descargas': 0}
 # Resubidas aprobadas a mano (ver 08_resubidas.py y web/revision-resubidas.html): clave -> candidato elegido
 aprobadas = {}
 if os.path.exists(os.path.join(DATOS, 'resubidas_aprobadas.json')):
     aprobadas = json.load(open(os.path.join(DATOS, 'resubidas_aprobadas.json'), encoding='utf-8'))
 
 
-def resubida(c, orig=None):
+# Lo que enlazaban las descargas retiradas, localizado en otra parte (ver 10_buscar_descargas.py): id de entrada -> lista
+descargas = {}
+if os.path.exists(os.path.join(DATOS, 'descargas_aprobadas.json')):
+    descargas = json.load(open(os.path.join(DATOS, 'descargas_aprobadas.json'), encoding='utf-8'))
+
+
+def reproductor_copia(c):
+    """iframe para una copia de YouTube, Mixcloud, SoundCloud o archive.org; None si es de otro sitio."""
     url = c['url']
     m = re.search(r'[?&]v=([A-Za-z0-9_-]{11})', url)
     if m:
@@ -126,13 +133,51 @@ def resubida(c, orig=None):
         feed = urllib.parse.quote(urllib.parse.urlparse(url).path, safe='')
         pl = (f'<div class="embed audio"><iframe src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&amp;feed={feed}" '
               f'height="120" title="{e(c.get("titulo") or "")}" loading="lazy" allow="autoplay"></iframe></div>')
+    elif '//soundcloud.com/' in url:
+        pl = (f'<div class="embed audio"><iframe src="https://w.soundcloud.com/player/?url={urllib.parse.quote(url, safe="")}" '
+              f'height="{300 if "/sets/" in url else 166}" title="{e(c.get("titulo") or "")}" loading="lazy" allow="autoplay"></iframe></div>')
+    elif '//archive.org/details/' in url:
+        pl = (f'<div class="embed audio"><iframe src="https://archive.org/embed/{e(url.split("/details/")[1])}" '
+              f'height="30" title="{e(c.get("titulo") or "")}" loading="lazy" allowfullscreen></iframe></div>')
     else:
+        return None
+    return pl
+
+
+def resubida(c, orig=None):
+    url = c['url']
+    pl = reproductor_copia(c)
+    if pl is None:
         return None
     media_stats['resubidas'] += 1
     quien = f' por {e(c["canal"])}' if c.get('canal') else ''
     return (f'<figure class="resubida">{pl}<figcaption>El original ya no existe. Esta es una copia subida{quien}: '
             f'<a href="{e(url)}">{e(c.get("titulo") or url)}</a> (añadida al recuperar el archivo).'
             + (f' <a href="{e(orig)}">Dirección original en SoundCloud</a>.' if orig else '') + '</figcaption></figure>')
+
+
+def bloque_descargas(pid, contenido, ya):
+    """Sección final con lo localizado para una entrada; se salta lo que la entrada ya reproduce."""
+    figs = []
+    for c in descargas.get(str(pid), []):
+        pl = '' if c.get('solo_enlace') else reproductor_copia(c)
+        if c['url'] in ya or (pl and re.search(r'src="([^"]+)"', pl).group(1) in contenido):
+            continue
+        datos = [f'<a href="{e(c["url"])}">{e(c["titulo"])}</a>']
+        if c.get('canal'):
+            datos.append(f'subido por {e(c["canal"])}')
+        if c.get('duracion'):
+            datos.append(e(c['duracion']))
+        if c.get('solo_enlace'):
+            datos.append('solo se puede abrir en su página')
+        nota = f'<br>Ojo: {e(c["nota"])}.' if c.get('nota') else ''
+        figs.append(f'<figure class="resubida">{pl}<figcaption>{" · ".join(datos)}{nota}</figcaption></figure>')
+        media_stats['descargas'] += 1
+    if not figs:
+        return ''
+    return ('<section class="reproductores"><h3>Para escuchar hoy</h3>'
+            '<p class="nota">Localizado y añadido al recuperar el archivo; no estaba en la entrada original. '
+            'Son copias que siguen en línea, no los ficheros que se enlazaban entonces.</p>' + ''.join(figs) + '</section>')
 
 
 def _src_from_oembed(h):
@@ -237,7 +282,7 @@ def transform_media(content, pid=None):
         content += ('<section class="reproductores"><h3>Reproductores de los enlaces de esta entrada</h3>'
                     '<p class="nota">Añadidos al recuperar el archivo; no estaban en la entrada original.</p>'
                     + ''.join(extra) + '</section>')
-    return content
+    return content + bloque_descargas(pid, content, ya)
 
 
 def rewrite(content, depth='..'):
@@ -398,7 +443,7 @@ RECS = 1721
 bandcamp = None
 if os.path.exists(os.path.join(DATOS, 'bandcamp.json')):
     bandcamp = json.load(open(os.path.join(DATOS, 'bandcamp.json'), encoding='utf-8'))
-# Las tres referencias de la página original. Los dos SWEATcast ya no están en Mixcloud: van a su entrada del blog.
+# Las tres referencias de la página original. Los dos SWEATcast van a su entrada del blog, que tiene el reproductor.
 RECS_2011 = (('HATP-001 – TP Familia – Demo 2011', 1706, 'media/uploads/2011/04/TP-Familia-front1.jpg'),
              ('SWEATcast #1 – Bomba Lapa', 1726, None),  # la portada estaba en Mixcloud y no se conserva
              ('SWEATcast #2 – JMontero', 1745, 'media/uploads/2011/04/SweatCast2.jpg'))
@@ -420,7 +465,7 @@ def pagina_recs():
             f'<h2>En Bandcamp</h2><p class="nota">{len(refs)} referencias, de {refs[-1]["fecha"][:4]} a {refs[0]["fecha"][:4]}. '
             'Añadidas al recuperar el archivo; no estaban en la página original.</p>'
             f'<ul class="discos">{bc}</ul><h2>En el blog, 2011</h2><p class="nota">Las referencias de la página original, con fecha del '
-            f'{fecha_larga(by_id[RECS]["date"])}. Los SWEATcast ya no están en Mixcloud y enlazan a su entrada del archivo.</p>'
+            f'{fecha_larga(by_id[RECS]["date"])}. Los SWEATcast enlazan a su entrada del archivo, donde se pueden escuchar.</p>'
             f'<ul class="discos">{blog}</ul></div>')
 
 
