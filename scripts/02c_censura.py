@@ -113,6 +113,8 @@ for p in posts:
         c['html'] = limpia(c['html'])
         c['author'] = EMAIL.sub(correo, c['author'] or '') or c['author']
     p['title'] = EMAIL.sub(correo, p['title'] or '') or p['title']
+    if re.fullmatch(r'\w+ Montero', p['author'] or ''):   # firma con alias, no con el nombre real
+        p['author'] = 'E150 aka Malaria'
 
 json.dump(posts, open(POSTS, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 for f in glob.glob(os.path.join(D, 'entradas', '*.json')):
