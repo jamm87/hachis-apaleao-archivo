@@ -43,8 +43,14 @@ sacado de un listado podría estar cortado sin que se note.
 - **Imágenes**: hay 497 imágenes o enlaces a imagen.
   - 139 son del propio blog y se han copiado del backup local (`Web 2013\Back UP\wp-content\uploads`).
   - 85 se han bajado de la Wayback.
-  - **228 imágenes externas no se han podido recuperar** (Blogspot, Photobucket, Flickr, MySpace,
-    Facebook…). Se ha dejado su URL original: offline salen rotas y online solo se ven si aún existen.
+  - 46 seguían vivas en su dirección original y se copiaron el 30/12/2026 (`source: en-linea-2026-12-30`).
+    Las de Photobucket llevan su marca de agua.
+  - **182 imágenes externas no se han podido recuperar** (Flickr, MySpace, Fotolog, Facebook…). Donde había una
+    relación clara con la entrada se ha puesto un **equivalente** (85 huecos): portada del disco, foto del artista o
+    imagen del propio archivo, con un pie que avisa de que no es la original y enlaza a la fuente. En el resto
+    (fotos personales, carteles de fiestas…) queda el aviso «[aquí había una imagen que no se conserva]».
+    La selección está en `datos/imagenes_equivalentes.json` (clave `ID|URL original`) y la aplica `04_web.py`.
+    `posts.json` y el WXR conservan el HTML original.
   - Hay 45 enlaces a imágenes externas que no se tocan.
 - **Reproductores** (ver la sección siguiente): 46 vídeos o audios ya no existen y 22 reproductores Flash
   de otros servicios (MySpace, Podomatic, Goear, Dailymotion…) ya no funcionan. En su lugar sale un aviso.
@@ -139,6 +145,7 @@ datos/
   entradas/NNNNN.json     lo mismo, un fichero por entrada (NNNNN = ID de WordPress)
   hachisapaleao-wxr.xml   export WXR 1.2 para importar en WordPress (Herramientas → Importar → WordPress)
   imagenes.json           URL original de cada imagen → copia local
+  imagenes_equivalentes.json   sustitutas de las imágenes perdidas, con pie, autoría y fuente
   embeds.json             vídeos/audios detectados y si siguen online
   bandcamp.json           referencias de hachisapaleao.bandcamp.com (título, artista, fecha, temas, portada)
   medios_perdidos.json    vídeos/audios/Flash perdidos con el contexto de su entrada

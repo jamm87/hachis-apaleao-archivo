@@ -96,6 +96,10 @@ table.lista{width:100%;table-layout:fixed;border-collapse:separate;border-spacin
 .reproductores h3{font-size:26px;margin:0 0 8px}
 .nota,.descarga-retirada,figcaption{font-size:12px;color:var(--muted)}
 .descarga-retirada{font-style:normal}
+.img-equivalente{display:block;width:fit-content;max-width:min(100%,460px);margin:18px 0;clear:both;text-align:left}
+.img-equivalente img{display:block}
+.img-equivalente .pie{display:block;font-size:12px;line-height:1.5;color:var(--muted);margin-top:8px;padding-left:10px;border-left:2px solid var(--acc)}
+.img-perdida{font-size:12px;color:var(--muted)}
 figure{margin:18px 0}figcaption{margin-top:6px}
 .comentarios{margin-top:56px;border-top:2px solid var(--fg);padding-top:28px;max-width:860px}
 .comentarios h2{font-size:30px}

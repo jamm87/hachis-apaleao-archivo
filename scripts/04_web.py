@@ -266,6 +266,41 @@ def rewrite(content, depth='..'):
     return re.sub(r'\b(src|href)=(["\'])(.*?)\2', repl_attr, content or '', flags=re.I | re.S)
 
 
+# --- imágenes que no se conservan: equivalente elegido a mano (datos/imagenes_equivalentes.json) o hueco a la vista ---
+equivalentes = {}
+if os.path.exists(os.path.join(DATOS, 'imagenes_equivalentes.json')):
+    equivalentes = json.load(open(os.path.join(DATOS, 'imagenes_equivalentes.json'), encoding='utf-8'))
+IMG_ENLAZADA = re.compile(r'(<a\b[^>]*>\s*)?(<img\b[^>]*?\bsrc=(["\'])(.*?)\3[^>]*>)(\s*</a>)?', re.I | re.S)
+img_stats = {'equivalentes': 0, 'sin_conservar': 0}
+
+
+def sustituir_perdidas(contenido, pid):
+    def repl(m):
+        url = html.unescape(m.group(4))
+        if (imgmap.get(url) or {}).get('path'):
+            return m.group(0)
+        solo = bool(m.group(1)) == bool(m.group(5))  # si no, el enlace abarca algo más que la imagen y no se toca
+        antes, despues = ('', '') if solo else (m.group(1) or '', m.group(5) or '')
+        if '/smilies/' in url:
+            alt = re.search(r'\balt=["\']([^"\']*)', m.group(2))
+            return antes + (alt.group(1) if alt else '') + despues
+        if url.endswith('/spacer.gif'):
+            return antes + despues
+        q = equivalentes.get(f'{pid}|{url}')
+        if not q:
+            img_stats['sin_conservar'] += 1
+            return f'{antes}<span class="img-perdida">[aquí había una imagen que no se conserva]</span>{despues}'
+        img_stats['equivalentes'] += 1
+        enl = (lambda u, t: f'<a href="{e(u)}">{e(t)}</a>') if solo else (lambda u, t: e(t))
+        cred = [('Autoría: ' + e(q['autor'])) if q.get('autor') else '',
+                (enl(q['licencia_url'], q['licencia']) if q.get('licencia_url') else e(q.get('licencia') or '')),
+                'Fuente: ' + (enl(q['url'], q['fuente']) if q.get('url') else e(q['fuente']))]
+        return (f'{antes}<span class="img-equivalente"><img src="../{e(q["path"])}" alt="{e(q["pie"])}" loading="lazy">'
+                f'<span class="pie">No es la imagen original, que no se conserva. En su lugar: {e(q["pie"])}. '
+                f'{" · ".join(c for c in cred if c)}.</span></span>{despues}')
+    return IMG_ENLAZADA.sub(repl, contenido or '')
+
+
 # --- plantilla: estilo, script, tipografías y tramas (scripts/plantilla/ -> web/) ---
 PLANTILLA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plantilla')
 shutil.copytree(PLANTILLA, WEB, dirs_exist_ok=True)
@@ -403,6 +438,7 @@ for i, p in enumerate(entries + pages):
     contenido = transform_media(p['content'], p['id'])
     if cartel:
         contenido = contenido.replace(cartel, '', 1)
+    contenido = sustituir_perdidas(contenido, p['id'])
     body = [f'<article class="post"><h1 class="titulo">{e(clean_name(p["title"]) or "(sin título)")}</h1>']
     if p['type'] == 'post':
         if cartel:
@@ -427,7 +463,7 @@ for i, p in enumerate(entries + pages):
         body.append(f'<section class="comentarios"><h2>{len(p["comments"])} comentario{"" if len(p["comments"]) == 1 else "s"}</h2>')
         for c in p['comments']:
             body.append(f'<div class="comentario"><div class="q"><strong>{e(c["author"] or "Anónimo")}</strong>'
-                        f'{" · " + e(c["date_text"]) if c["date_text"] else ""}</div>{rewrite(c["html"])}</div>')
+                        f'{" · " + e(c["date_text"]) if c["date_text"] else ""}</div>{rewrite(sustituir_perdidas(c["html"], p["id"]))}</div>')
         body.append('</section>')
     src = p['content_source']
     orig = SITE + (p['link'] or '/')
@@ -549,4 +585,5 @@ for p in posts:
 x.append('</channel></rss>')
 open(os.path.join(DATOS, 'hachisapaleao-wxr.xml'), 'w', encoding='utf-8').write('\n'.join(x))
 print('reproductores:', media_stats)
+print('imágenes:', img_stats)
 print('web:', len(entries), 'entradas,', len(pages), 'páginas,', len(cats), 'categorías,', len(tags), 'etiquetas')

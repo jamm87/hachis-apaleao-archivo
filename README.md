@@ -11,7 +11,7 @@ reconstruye a partir de lo que guardó la [Wayback Machine](https://web.archive.
 | Entradas recuperadas | **469** (más 6 páginas), del 22/10/2006 al 11/12/2012 |
 | Comentarios | 66, en 43 entradas |
 | Categorías / etiquetas | 35 / 116 |
-| Imágenes | 224 recuperadas (copia de seguridad propia + Wayback) |
+| Imágenes | 270 recuperadas (copia de seguridad propia, Wayback y direcciones que seguían vivas) y 85 huecos cubiertos con una imagen equivalente, avisado en su pie |
 | Reproductores de audio y vídeo | 135 convertidos a reproductores actuales y 96 sustituidos por copias resubidas |
 
 ---
@@ -79,7 +79,7 @@ Todo el proceso es reproducible con los scripts de [`scripts/`](scripts/) (detal
 
 - Calculo que en torno al **20 % de las entradas anteriores a 2010** no se archivó nunca: hay 17 enlazadas
   desde otras que no tienen captura. De otras 4 solo queda el extracto, y de 1 ni eso.
-- **228 imágenes** alojadas en webs externas no se pudieron recuperar.
+- **182 imágenes** alojadas en webs externas no se pudieron recuperar: 85 huecos llevan un equivalente y el resto, un aviso.
 - 13 vídeos o audios y 12 reproductores Flash de otros servicios no tienen sustituto.
 - Los comentarios solo están donde la captura los recogió.
 
