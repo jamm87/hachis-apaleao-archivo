@@ -112,7 +112,10 @@ ejecutar `04_web.py`.
 ### Página «H.A. Recs.»
 
 La página se ha reconstruido con el catálogo de https://hachisapaleao.bandcamp.com/ (posterior al blog, marcado
-como añadido) y las tres referencias que tenía en 2011. Los dos SWEATcast enlazan a
+como añadido) y las tres referencias que tenía en 2011.
+De cada referencia de Bandcamp salen portada, reproductor incrustado, artista, fecha, notas, créditos y etiquetas. En las
+notas y créditos se ocultan correos y móviles y se retiran los enlaces de descarga, como en el resto de la copia pública.
+Bandcamp solo pone 16 discos en el HTML de `/music`; el resto se lee de su atributo `data-client-items`. Los dos SWEATcast enlazan a
 su entrada del archivo, donde se pueden escuchar; la portada del #1 no se conserva. `datos/posts.json` y el WXR mantienen la página original.
 Para actualizar el catálogo: `06b_bandcamp.py` y después `04_web.py`.
 
@@ -166,7 +169,7 @@ datos/
   imagenes.json           URL original de cada imagen → copia local
   imagenes_equivalentes.json   sustitutas de las imágenes perdidas, con pie, autoría y fuente
   embeds.json             vídeos/audios detectados y si siguen online
-  bandcamp.json           referencias de hachisapaleao.bandcamp.com (título, artista, fecha, temas, portada)
+  bandcamp.json           referencias de hachisapaleao.bandcamp.com (título, artista, fecha, temas, portada, notas, créditos, etiquetas)
   medios_perdidos.json    vídeos/audios/Flash perdidos con el contexto de su entrada
   resubidas.json          candidatos a resubida encontrados para cada uno
   resubidas_consultas_manual.json   consultas de búsqueda corregidas a mano

@@ -3,26 +3,58 @@
  "referencias": [
   {
    "url": "https://hachisapaleao.bandcamp.com/track/4u",
+   "id": 1337902535,
+   "tipo": "track",
    "titulo": "4U",
    "artista": "Calogero TP",
    "fecha": "2021-02-14",
    "temas": [
     "Calogero TP - 4U"
    ],
-   "portada": "media/bandcamp/4u.jpg"
+   "portada": "media/bandcamp/4u.jpg",
+   "notas": "Nuevo single \n@Calogero_tp - 4U /💔\n- \n\nVideo ya dispoible en YOUTBE \n\nProduced @delson_aravena\nRecorded & mixed @chiplabstudio\nDirected by Pablo Gonzalez @Pgkeepit\nPhotography Pablo Gonzalez\nCamera man @LuisGonShots\nEdition @LuisGonShots\nProduction E. Zuazo @lafandanguilla\n.\n@tpfamilia\n@calogero_tp\nA L L T H E T I M E \n2 0 2 0",
+   "creditos": "",
+   "etiquetas": [
+    "electronic",
+    "hip-hop",
+    "rap",
+    "the weeknd",
+    "ambient",
+    "chill",
+    "electronica",
+    "love",
+    "stars",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/track/call-out",
+   "id": 3594153039,
+   "tipo": "track",
    "titulo": "CALL OUT",
    "artista": "Alex Nef & Calogero",
    "fecha": "2020-04-26",
    "temas": [
     "Alex Nef & Calogero - CALL OUT"
    ],
-   "portada": "media/bandcamp/call-out.jpg"
+   "portada": "media/bandcamp/call-out.jpg",
+   "notas": "Call Out - 2020\n.\nLyrics: Alex Nef & Calogero\n.\nProd.: Vaporous Skimo\n.\nVisual: Guillermo Montero\n.\nRecord & Mix: High Gambino\n.\nApartamentos Carter 2020\n.\nMaster: High Gambino",
+   "creditos": "",
+   "etiquetas": [
+    "electronic",
+    "hip-hop",
+    "rap",
+    "bass music",
+    "cloud rap",
+    "dark ambient",
+    "electronica",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/album/4seassons",
+   "id": 85410193,
+   "tipo": "album",
    "titulo": "4SEASSONS",
    "artista": "CALOGERO TP",
    "fecha": "2020-03-17",
@@ -32,20 +64,50 @@
     "SEASSON.3 - Kid Cala Remix",
     "SEASSON.4 - RidgeXraceR Remix"
    ],
-   "portada": "media/bandcamp/4seassons.jpg"
+   "portada": "media/bandcamp/4seassons.jpg",
+   "notas": "4SEASSONS REMIXES\n\nMIXERS:\n@Itay_music\n@Kidcala\n@Ridgeracer\n\n@tpfamilia\n@calogerotp",
+   "creditos": "",
+   "etiquetas": [
+    "4 remixes",
+    "electronic",
+    "hip hop",
+    "rap",
+    "cloud",
+    "electronica",
+    "remix",
+    "samples",
+    "thrill",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/track/de-eso-ft-norte",
+   "id": 1309645852,
+   "tipo": "track",
    "titulo": "DE ESO (Ft. Norte)",
    "artista": "TP*FAM",
    "fecha": "2019-10-25",
    "temas": [
     "TP*FAM - DE ESO (Ft. Norte)"
    ],
-   "portada": "media/bandcamp/de-eso-ft-norte.jpg"
+   "portada": "media/bandcamp/de-eso-ft-norte.jpg",
+   "notas": "Letra por Calogero y KC TP (TP*FAM) & Norte (Eggophonic)\n*\nProducido por Jack Red\n*\nRecord & MIx Chip Lab Studio\n*\nDiseño por @Gumoma (gumoma.com)\n*\n*\nHachís Apaleao Rec. 2019\nA L L T H E T I M E",
+   "creditos": "",
+   "etiquetas": [
+    "electronic",
+    "madrid, spain",
+    "rap",
+    "bass",
+    "cloud rap",
+    "electronica",
+    "future",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/album/isbakk",
+   "id": 2622442444,
+   "tipo": "album",
    "titulo": "ISBAKK",
    "artista": "TP*FAM",
    "fecha": "2019-05-16",
@@ -58,10 +120,24 @@
     "Nunca Caeré (feat. Rico Snchez)",
     "ISBAKK"
    ],
-   "portada": "media/bandcamp/isbakk.jpg"
+   "portada": "media/bandcamp/isbakk.jpg",
+   "notas": "#ISBAKK \n\nTP ALL THE TIME \nTP IS $ THE KIDS",
+   "creditos": "Grabado y mezclado en @Chiplabstudio 2018/2019\nMasterizado en @Camaronbrujomusica por Naku Berneri (BS AS)\nArtwork por Diego Le Fleur\nDiseño por @gumoma.design\n\nTracklist:\n\n01. A.E.O.M. (Prod. Sample Monk)\n02. Todoeldía ft. O.J. Lomas (Prod. Cheap Misuri)\n03. Su foto (Prod. PAblic S.)\n04. Much Love (Prod. Kid Cala)\n05. Sacrificios (Prod. Cheap Misuri)\n06. Nunca Caeré ft. Rico Snchez (Prod. A.Dense)\n07. ISBAKK (Prod. Godie_6991)",
+   "etiquetas": [
+    "electronic",
+    "hip-hop",
+    "rap",
+    "cloud rap",
+    "electronica",
+    "trip hop",
+    "vanguardia",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/album/no-memories",
+   "id": 3217364794,
+   "tipo": "album",
    "titulo": "NO MEMORIES",
    "artista": "TP*FAM",
    "fecha": "2018-12-19",
@@ -71,30 +147,70 @@
     "JOVEN SIDDHARTA",
     "FIFTY CI'EN"
    ],
-   "portada": "media/bandcamp/no-memories.jpg"
+   "portada": "media/bandcamp/no-memories.jpg",
+   "notas": "@KCTP\n@CALOGERO_TP\n@MIGUELGRIMALDO\n\n#isBakk",
+   "creditos": "Diseño: Gumoma (gumoma.com) \n\nHachís Apaleao Rec. 2018\n \nA L L T H E T I M E",
+   "etiquetas": [
+    "electronic",
+    "rap",
+    "synth rap",
+    "cloud rap",
+    "electronica",
+    "trip hop",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/track/nunca-na-prod-cheap-misuri",
+   "id": 1680966864,
+   "tipo": "track",
    "titulo": "Nunca Na´ - (Prod. Cheap Misuri)",
    "artista": "Flaco Baraka & KC",
    "fecha": "2018-06-07",
    "temas": [
     "Flaco Baraka & KC - Nunca Na´ - (Prod. Cheap Misuri)"
    ],
-   "portada": "media/bandcamp/nunca-na-prod-cheap-misuri.jpg"
+   "portada": "media/bandcamp/nunca-na-prod-cheap-misuri.jpg",
+   "notas": "Letra por Flaco Baraka (Lamasba) y KC (TP*FAM).\nProducido por Cheap Misuri (Lamasba / Holographic).\n\nDiseño por gumoma (http://gumoma.com)\n\nHachís Apaleao Rec. 2018\nA L L T H E T I M E",
+   "creditos": "",
+   "etiquetas": [
+    "art nouveau",
+    "electronic",
+    "avant-garde",
+    "electronica",
+    "future",
+    "hiphop",
+    "madrid",
+    "rap"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/track/brain-storm",
+   "id": 3518681427,
+   "tipo": "track",
    "titulo": "BRAIN STORM",
    "artista": "TP*FAM",
    "fecha": "2016-08-30",
    "temas": [
     "TP*FAM - BRAIN STORM"
    ],
-   "portada": "media/bandcamp/brain-storm.jpg"
+   "portada": "media/bandcamp/brain-storm.jpg",
+   "notas": "@tpfamilia\n@hachisapaleao\n@cheapmisuri",
+   "creditos": "Produced & Mastering by Cheap Misuri \nRecorded @ La+Barata \nFoto & Diseño : Guillermo Montero",
+   "etiquetas": [
+    "electronic",
+    "l.i.f.e.",
+    "rap",
+    "chillwave",
+    "electronica",
+    "trance",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/album/tp-fam-x-la-barata",
+   "id": 3542615715,
+   "tipo": "album",
    "titulo": "TP*Fam x La+Barata",
    "artista": "TP*Fam x La+Barata",
    "fecha": "2016-07-11",
@@ -104,10 +220,20 @@
     "Vibes'r Positive",
     "Maybe (Over) Es Por tu Piel"
    ],
-   "portada": "media/bandcamp/tp-fam-x-la-barata.jpg"
+   "portada": "media/bandcamp/tp-fam-x-la-barata.jpg",
+   "notas": "\"TP*Fam X La+Barata\" es la novena referencia de Hachís Apaleao con la que ponemos fin a esta intensa temporada. Volvemos en Septiembre\n\nEl diseño está realizado por Ilustrashit.\n\n@Calogerockz\n@kaceu\nhttps://soundcloud.com/skeurt-barat\nhttps://www.youtube.com/user/TPFamilia",
+   "creditos": "La producción corre a cargo de SKBT, \"Artificial\" y \"Vibes ´r positive\", y Cheap Misuri, \"Gasmask\" y \"Maybe (over) es por tu piel\", ambos de La+Barata.\nEn el apartado vocal encontramos a CE (Calogerockz) y KC por parte de TP*Familia y a SKBT por parte de La+Barata.",
+   "etiquetas": [
+    "electronic",
+    "electronica",
+    "rap",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/album/recuerdos-sint-ticos",
+   "id": 2506307114,
+   "tipo": "album",
    "titulo": "Recuerdos sintéticos",
    "artista": "Cheap Misuri",
    "fecha": "2016-06-03",
@@ -118,10 +244,23 @@
     "Interludio",
     "Reflejo"
    ],
-   "portada": "media/bandcamp/recuerdos-sint-ticos.jpg"
+   "portada": "media/bandcamp/recuerdos-sint-ticos.jpg",
+   "notas": "Cheapmisuri // “Recuerdos sintéticos” \nEl EP está formado por cinco tracks que van desde las influencias hiphop o electrónicas hasta el\nsynthwave y new funk. Los cinco cortes han sido producidos por cheapmisuri, con la\ncolaboración vocal de SKBT en “naturaleza y ruina” y de Jean Felú en “no more”. \n\nGrabado y editado por La Más Barata records. \nPortada por Ilustrashit. \nMáster en Autodatepapa. \nFotografía por RITNES\n\nfacebook.com/hachisapaleao",
+   "creditos": "Letras: SKBT y Jean Felú\nProducción: Cheap Misuri",
+   "etiquetas": [
+    "electronic",
+    "ambient",
+    "cloud rap",
+    "electronica",
+    "rap",
+    "synthwave",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/album/ser-tu-raper-de-moda-o-tu-cartero",
+   "id": 2393310175,
+   "tipo": "album",
    "titulo": "¿Seré tu raper de moda o tu cartero?",
    "artista": "SKBT",
    "fecha": "2016-06-01",
@@ -130,10 +269,24 @@
     "Lady Villalba",
     "¿Seré tu raper de moda o tu cartero?"
    ],
-   "portada": "media/bandcamp/ser-tu-raper-de-moda-o-tu-cartero.jpg"
+   "portada": "media/bandcamp/ser-tu-raper-de-moda-o-tu-cartero.jpg",
+   "notas": "¿Seré tu raper de moda o tu cartero? (HAR007) es la septima referencia del netlabel Hachís Apaleao. El “TRIO “ compuesto por tres tracks, relatan la historia de los amores y desamores de la vida de un cartero en un lugar cualquiera, cada track habla de una mujer distinta en distintas situaciones….\n\nEscrito por Sket Barato. Temas 2 y 3 producidos por Cheapest G.\nIlustración por Alberto Valero Grabado y editado por LamasBarata\n\nhttp://facebook.com/hachisapaleao\nhttps://soundcloud.com/skeurt-barat\nhttps://facebook.com/Sket-Barato-156768181378614",
+   "creditos": "",
+   "etiquetas": [
+    "electronic",
+    "future beats",
+    "hip-hop",
+    "rap",
+    "romance rap",
+    "cloud rap",
+    "electronica",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/album/on-press",
+   "id": 1767037903,
+   "tipo": "album",
    "titulo": "On Press",
    "artista": "KC*TP X Kid Cala",
    "fecha": "2016-04-07",
@@ -147,40 +300,94 @@
     "Walkin' // con CE*TP y SKBT",
     "Kid Spacey"
    ],
-   "portada": "media/bandcamp/on-press.jpg"
+   "portada": "media/bandcamp/on-press.jpg",
+   "notas": "Youtube:: http://bit.ly/OnPress\n“On Press” (HAR006) es la sexta referencia del netlabel Hachís Apaleao. El nuevo trabajo de KC*TP (Artista del grupo de rap TP*Familia y miembro del colectivo Sweat Dealers) y Kid Cala (el joven productor extremeño de dembow y tropical bass, perteneciente a Caballito Netlabel, afincado en Madrid).\n\nToda la música corre a cargo de Kid Cala y las letras a cargo de KC*TP. En el apartado de colaboraciones podemos encontrar a Alex Nef (Nef y DJ Torres) en “Vida” y a CE*TP (Calogero de TP*Familia) y SKBT (La Más Barata) en “Walkin´”.\n\nContacto: xxxx@xxx.com \n\nhttp://facebook.com/tpfamilia \nhttp://facebook.com/hachisapaleao\nhttps://soundcloud.com/g-montero-kaceu-tp-fam\nhttps://soundcloud.com/kidspacey\nhttp://caballito.org",
+   "creditos": "Letras: KC*TP, Alex Nef, CE*TP y SKBT\nProducción: Kid Cala",
+   "etiquetas": [
+    "dembow",
+    "electronic",
+    "future beats",
+    "rap",
+    "trap",
+    "electronica",
+    "tropical bass",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/track/waves",
+   "id": 1887128007,
+   "tipo": "track",
    "titulo": "Waves",
    "artista": "Itay x Calogero",
    "fecha": "2015-11-27",
    "temas": [
     "Itay x Calogero - Waves"
    ],
-   "portada": "media/bandcamp/waves.jpg"
+   "portada": "media/bandcamp/waves.jpg",
+   "notas": "",
+   "creditos": "",
+   "etiquetas": [
+    "electronic",
+    "rap",
+    "electronica",
+    "waves",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/track/tp-isback-tpfamxlab-prod-pedro-ladroga",
+   "id": 248292603,
+   "tipo": "track",
    "titulo": "TP*ISBACK | TPFAMXLAB | PROD. PEDRO LADROGA",
    "artista": "Hachis Apaleao",
    "fecha": "2015-04-30",
    "temas": [
     "TP*ISBACK | TPFAMXLAB | PROD. PEDRO LADROGA"
    ],
-   "portada": "media/bandcamp/tp-isback-tpfamxlab-prod-pedro-ladroga.jpg"
+   "portada": "media/bandcamp/tp-isback-tpfamxlab-prod-pedro-ladroga.jpg",
+   "notas": "TP*ISBACK \nCE STARKS | KC*TP\nPROD. PEDRO LADROGA\n\nHACHIS APALEAO RECORDS 2K15",
+   "creditos": "",
+   "etiquetas": [
+    "electronic",
+    "hip hop",
+    "ladrogalab",
+    "rap",
+    "soul",
+    "tpfamilia",
+    "electronica",
+    "music",
+    "tpfam",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/track/soulfull-ce-starks-x-jotabarato-x-cheap-misuri",
+   "id": 4058571904,
+   "tipo": "track",
    "titulo": "Soulfull | Ce Starks X Jotabarato X Cheap Misuri",
    "artista": "Hachis Apaleao",
    "fecha": "2015-04-16",
    "temas": [
     "Soulfull | Ce Starks X Jotabarato X Cheap Misuri"
    ],
-   "portada": "media/bandcamp/soulfull-ce-starks-x-jotabarato-x-cheap-misuri.jpg"
+   "portada": "media/bandcamp/soulfull-ce-starks-x-jotabarato-x-cheap-misuri.jpg",
+   "notas": "Grabado en AutodatePapa Estudio por Cálido Lehamo\nProducción y Mezcla por Cheap Misuri\nLyrics por Ce Starks y Jotabarato\n\nTP FAMILIA X LAMASBARATA\n\nHACHISAPALEAO RECORDS 2015",
+   "creditos": "",
+   "etiquetas": [
+    "electronic",
+    "hip hop",
+    "rap",
+    "soul",
+    "electronica",
+    "vaporwave",
+    "Madrid"
+   ]
   },
   {
    "url": "https://hachisapaleao.bandcamp.com/album/raz-n-monstruos",
+   "id": 615771031,
+   "tipo": "album",
    "titulo": "Razón / Monstruos",
    "artista": "Unknown Vudú",
    "fecha": "2015-03-03",
@@ -188,7 +395,146 @@
     "Razón",
     "Monstruos"
    ],
-   "portada": "media/bandcamp/raz-n-monstruos.jpg"
+   "portada": "media/bandcamp/raz-n-monstruos.jpg",
+   "notas": "Descarga alternativa https://www.youtube.com/watch?v=a_RBOX9uuNA\n\nTras casi dos años de paréntesis, UNKNOWN presenta UNKNOWN VUDÚ, proyecto formado por A.Ferreira, uno de los vocalistas de UNKNOWN y las producciones de The Voodist (V.Sunday, C.I.A.N.U.R.O.). El título del álbum es Razón & Monstruos, dos canciones que sintetizan más de un año de trabajo y bien podrían desgranarse en un LP de más cortes, pero que conceptualmente ganan sentido en una supuesta dicotomía. Prestan su voz además V.Sunday, Coco Moya (Menhir) y C. Gutiérrez (UNKNOWN).\nHa sido grabado, mezclado y masterizado por The Voodist en Móstoles entre Diciembre de 2014 y Febrero de 2015. El diseño lo firma Downheads estudio audiovisual y es la quinta referencia del sello Hachis Apaleao Rec.",
+   "creditos": "Vocal: A. Ferreira\nArquitectura: The Voodist\nGrabado, mezclado y masterizado: The Voodist\nIntervenciones: V. Sunday, C. Gutiérrez, Coco Moya\nDiseño: Downheads\n\nxxxx@xxx.com\nhachisapaleao.com\nunknownantisexys.bandcamp.com\nsoundcloud.com/unknownantisexys\ntwitter.com/unknownantisexy\nfacebook.com/unknownantisexys\ntwitter.com/downheads\nfacebook.com/downheads-Estudio-Audiovisual\nantonioferreira-arte.tumblr.com",
+   "etiquetas": [
+    "electronic",
+    "future beats",
+    "rap",
+    "electronica",
+    "post-dubstep",
+    "Madrid"
+   ]
+  },
+  {
+   "url": "https://hachisapaleao.bandcamp.com/album/daily-life",
+   "id": 601880997,
+   "tipo": "album",
+   "titulo": "Daily Life",
+   "artista": "Ce Starkx & Jay Smuzz",
+   "fecha": "2014-02-26",
+   "temas": [
+    "Intro / Vida Diaria feat. Razz LaCalle",
+    "World",
+    "Sra. Lane",
+    "Epílogo feat. Kceu",
+    "Stressionismo x Etre Supreme",
+    "Thriller",
+    "Nirvana",
+    "Skit Jay",
+    "Tiempo feat. Quórum",
+    "Outro / Tráeme Paz"
+   ],
+   "portada": "media/bandcamp/daily-life.jpg",
+   "notas": "Realizado entre Collado Villalba (Madrid) y Barcelona\n\n#DailyLife\n\nGrabado / Mezclado / Masterizado en TF Estudio por Krah Belese\nLetras / Voz : Ce Starkx, Quórum, Kceu, Etré Supreme, Razz LaCalle\nInstrumentales: Jay Smuzz\nArtwork: Downheads\n\nHA004",
+   "creditos": "http://www.TFEstudio.com\nhttps://soundcloud.com/tfestudio\n@tfestudio\n\n@calogerockz @quorumbeats @kaceu @RazzLaCalle @Biouengi\n\n@JAYSMUZZ1988\nhttps://soundcloud.com/jaysmooth88/\n\n@downheads\nhttps://www.facebook.com/pages/Downheads-Estudio-Audiovisual/482973865085204",
+   "etiquetas": [
+    "electronic",
+    "hip hop",
+    "madrid",
+    "electronica",
+    "rap"
+   ]
+  },
+  {
+   "url": "https://hachisapaleao.bandcamp.com/track/guerra-paz-2enty-fo",
+   "id": 800063717,
+   "tipo": "track",
+   "titulo": "Guerra / Paz (2enty Fo')",
+   "artista": "Calogero Starkx, Jay Smooth, Sket Barato & Perico Delgado",
+   "fecha": "2013-07-08",
+   "temas": [
+    "Calogero Starkx, Jay Smooth, Sket Barato & Perico Delgado - Guerra / Paz (2enty Fo')"
+   ],
+   "portada": "media/bandcamp/guerra-paz-2enty-fo.jpg",
+   "notas": "DESCARGA ALTERNATIVA (click derecho)\n[aquí había un enlace de descarga]\n\nDAILY LIFE\nCOMIN' SOON...\n\n#GuerraPaz2entyFo\n\nhttps://soundcloud.com/jaysmooth88\n@tpfamilia\n@calogerockz\n@delgadoperico\n@hachisapaleao\n@calidolehamo\n@jaysmuzz1988",
+   "creditos": "Produced by Jay Smooth aka J Smuzz @ BCN\nRecorded @ Purple Room x LaMÁSbarata Studio\nMastering Calido Lehamo (MCP) @ AutoDate Papa (Madrid)\nFoto : Giorgo Moutafis http://www.giorgos-moutafis.com/\nDiseño: Jota http://cargocollective.com/jotagrafia",
+   "etiquetas": [
+    "electronic",
+    "trap",
+    "bass",
+    "electronica",
+    "rap",
+    "Madrid"
+   ]
+  },
+  {
+   "url": "https://hachisapaleao.bandcamp.com/album/deceptive-trap",
+   "id": 3626547383,
+   "tipo": "album",
+   "titulo": "Deceptive Trap",
+   "artista": "Kid Cala",
+   "fecha": "2013-03-08",
+   "temas": [
+    "Deceptive Trap",
+    "Four Legs",
+    "Assault",
+    "Clouds of Fire",
+    "Adios - Part II"
+   ],
+   "portada": "media/bandcamp/deceptive-trap.jpg",
+   "notas": "MEDIAFIRE DOWNLOAD @ [aquí había un enlace de descarga]\n\nDeceptive Trap is a trick made by our new recruit, the Extremaduran Kid Cala, who is the author of \"Música Pa' Bellakial (Caballito Netlabel, 2012)\". Kid Cala joins Hachís Apaleao's emporium and presents an EP of \"fake\" trap. It's been influenced by tropical rythms, such as: dembow, reggaeton, the purple atmospheres of the new batch of stellar electronic music and, of course, heaps of trap.\n------------------------------------------------------\nDeceptive Trap es un engaño realizado por nuestro nuevo fichaje, el extremeño, Kid Cala, creador de “Música Pa’ Bellakial (Caballito Netlabel, 2012)”. Kid Cala se une al emporio Hachís Apaleo presentando un EP de “falso” trap con influencias de estilos tropicales como el dembow o el reggaetón, las atmósferas moradas de la nueva hornada de electrónica estelar y por supuesto, mucho trap",
+   "creditos": "Twitter: @KidCala @hachisapaleao @sweatdealers\n\tFacebook: Kid Cala , HachisApaleao , SweatDealers\nhttp://hachisapaleaorecords.com\nhttps://soundcloud.com/kidcala",
+   "etiquetas": [
+    "electronic",
+    "trap music",
+    "electronica",
+    "rap",
+    "trap",
+    "Madrid"
+   ]
+  },
+  {
+   "url": "https://hachisapaleao.bandcamp.com/album/plasticine",
+   "id": 3318015341,
+   "tipo": "album",
+   "titulo": "Plasticine",
+   "artista": "Kceu & QuórumBeats",
+   "fecha": "2013-02-14",
+   "temas": [
+    "Rock You",
+    "No Creemos Na feat. Calogero",
+    "Motion",
+    "Triángulos Negros",
+    "Dirty"
+   ],
+   "portada": "media/bandcamp/plasticine.jpg",
+   "notas": "Descarga directa\n[aquí había un enlace de descarga]",
+   "creditos": "Grabado en LaMásBarata por Keny Martínez\nExcepto Dirty, en Lejanos Estudios por Quórum\nMezclado y Masterizado por Quórum\nLetras por Kceu, Calogero en No Creemos Na\nMúsica por QuórumBeats\nArtwork & fotografía por Downheads\nTPALLTHETIME // SweatDealers\n2012 - 2013\nPaz para los que se han ido",
+   "etiquetas": [
+    "electronic",
+    "madrid",
+    "rap",
+    "electronica"
+   ]
+  },
+  {
+   "url": "https://hachisapaleao.bandcamp.com/album/tp-familia-demo-2011",
+   "id": 882932732,
+   "tipo": "album",
+   "titulo": "TP Familia - Demo 2011",
+   "artista": "TP Familia",
+   "fecha": "2011-04-20",
+   "temas": [
+    "TP Familia - Intro",
+    "TP Familia - Smooth Piano",
+    "TP Familia - Coco Party",
+    "TP Familia - Unamor",
+    "TP Familia - Se Jodan",
+    "TP Familia - Nada Cambia"
+   ],
+   "portada": "media/bandcamp/tp-familia-demo-2011.jpg",
+   "notas": "",
+   "creditos": "Letras: Calogero y Kaceu\nProducción: Quorum",
+   "etiquetas": [
+    "electronic",
+    "electronica",
+    "rap",
+    "spain",
+    "spanish",
+    "Madrid"
+   ]
   }
  ]
 }
