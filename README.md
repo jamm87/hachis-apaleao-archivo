@@ -12,7 +12,7 @@ reconstruye a partir de lo que guardó la [Wayback Machine](https://web.archive.
 | Comentarios | 66, en 43 entradas |
 | Categorías / etiquetas | 35 / 116 |
 | Imágenes | 270 recuperadas (copia de seguridad propia, Wayback y direcciones que seguían vivas) y 85 huecos cubiertos con una imagen equivalente, avisado en su pie |
-| Reproductores de audio y vídeo | 133 convertidos a reproductores actuales, 109 sustituidos por copias resubidas y 359 añadidos por lo que se enlazaba para descargar |
+| Reproductores de audio y vídeo | 133 convertidos a reproductores actuales, 109 sustituidos por copias resubidas y 374 añadidos por lo que se enlazaba para descargar |
 
 ---
 
@@ -71,7 +71,7 @@ Todo el proceso es reproducible con los scripts de [`scripts/`](scripts/) (detal
    entrada) y se buscaron copias en YouTube y Mixcloud. Solo se aplicaron las coincidencias claras (99 de 162),
    y cada una lleva un pie que avisa de que es una copia subida por otra persona.
 7. **Lo que se enlazaba para descargar.** Se buscó en SoundCloud, YouTube, Mixcloud y archive.org lo que había tras
-   los enlaces de descarga retirados y se añadieron 359 mixes, discos y temas a 123 entradas: cada uno
+   los enlaces de descarga retirados y se añadieron 374 mixes, discos y temas a 134 entradas: cada uno
    justo debajo de la línea a la que le falta el enlace o, si no corresponde a ninguna, al final, en «Para escuchar
    hoy». Si la copia no es exactamente lo mismo (un fragmento, un tema suelto…), el pie lo avisa.
 8. **Generación.** Una web estática sin dependencias (gráfica por meses, buscador, entrada al azar, categorías, etiquetas y

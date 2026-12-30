@@ -127,11 +127,11 @@ descarga retirados, y esta vez en **SoundCloud, YouTube, Mixcloud y archive.org*
 
 - `scripts/10_buscar_descargas.py` lanza las consultas de `datos/descargas_consultas.txt` y guarda los candidatos en
   `datos/descargas_candidatos.json` (caché que no se sube al repositorio). No decide nada: la elección es a mano.
-- Lo elegido está en `datos/descargas_aprobadas.json` (id de entrada → lista): **359 mixes, discos y temas en
-  123 entradas**. `04_web.py` se salta lo que la entrada ya reproduce.
+- Lo elegido está en `datos/descargas_aprobadas.json` (id de entrada → lista): **374 mixes, discos y temas en
+  134 entradas**. `04_web.py` se salta lo que la entrada ya reproduce.
   Con `hueco` (número de «[aquí había un enlace de descarga]» dentro de la entrada, desde 0) el reproductor va justo
   debajo de esa línea; con más de 8 en una entrada, van plegados. Sin `hueco`, al final, en «Para escuchar hoy».
-  Con `nota`, el pie avisa de que no es exactamente lo mismo (62 casos: temas sueltos de un disco, otra sesión del
+  Con `nota`, el pie avisa de que no es exactamente lo mismo (74 casos: temas sueltos de un disco, otra sesión del
   mismo artista, dudas).
   Con `solo_enlace` va sin reproductor, porque no se deja incrustar.
 - Las que sustituyen a un reproductor concreto están en `resubidas_aprobadas.json` (12 más; 109 en la web).
@@ -139,8 +139,10 @@ descarga retirados, y esta vez en **SoundCloud, YouTube, Mixcloud y archive.org*
   entrada. No se han escuchado enteras.
 - Los 133 temas de T-FREE (entrada 200) salen del archivo que el propio sello, Tilt-Recordings, subió a
   [archive.org](https://archive.org/details/T-FREE).
-- De los 442 huecos, 288 tienen ya reproductor en su línea. Quedan 13 entradas con descarga retirada y sin nada que
-  escuchar: 66, 133, 170, 212, 215, 231, 232, 277, 297, 441, 488, 866 y 1468.
+- De los 442 huecos, 299 tienen ya reproductor en su línea. Quedan 2 entradas con descarga retirada y sin nada que
+  escuchar: 66 (mdema – demo 0.1, sin rastro en línea) y 231 («cosas», que no dice qué se descargaba).
+- La 1468 usa el reproductor de RTVE. Su servidor liga cada audio a la IP que lo pide: desde una red que cambia de IP
+  en cada petición (este contenedor, por ejemplo) puede dar 410 aunque el audio exista.
 
 Para añadir otra, basta una línea con `url` y `titulo` bajo el id de la entrada y volver a ejecutar `04_web.py`.
 

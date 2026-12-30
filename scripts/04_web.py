@@ -123,7 +123,7 @@ if os.path.exists(os.path.join(DATOS, 'descargas_aprobadas.json')):
 
 
 def reproductor_copia(c):
-    """iframe para una copia de YouTube, Mixcloud, SoundCloud o archive.org; None si es de otro sitio."""
+    """iframe para una copia de YouTube, Mixcloud, SoundCloud, archive.org o RTVE; None si es de otro sitio."""
     url = c['url']
     m = re.search(r'[?&]v=([A-Za-z0-9_-]{11})', url)
     if m:
@@ -139,6 +139,9 @@ def reproductor_copia(c):
     elif '//archive.org/details/' in url:
         pl = (f'<div class="embed audio"><iframe src="https://archive.org/embed/{e(url.split("/details/")[1])}" '
               f'height="30" title="{e(c.get("titulo") or "")}" loading="lazy" allowfullscreen></iframe></div>')
+    elif re.search(r'//www\.rtve\.es/play/audios/.*/(\d+)/$', url):
+        pl = (f'<div class="embed audio"><iframe src="https://secure-embed.rtve.es/drmn/embed/audio/{url.split("/")[-2]}/" '
+              f'height="250" title="{e(c.get("titulo") or "")}" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>')
     else:
         return None
     return pl
@@ -191,7 +194,7 @@ def poner_descargas(pid, contenido, ya):
             bloque = f'<span class="en-hueco">{pl}<span class="pie">Añadido al recuperar el archivo: {pie}</span></span>'
         fin = FIN_LINEA.search(contenido, huecos[c['hueco']])
         en_linea.append((fin.start() if fin else len(contenido), c['hueco'], bloque))
-    for pos, _, bloque in sorted(en_linea, key=lambda x: x[:2], reverse=True):
+    for pos, _, bloque in reversed(sorted(en_linea, key=lambda x: x[:2])):
         contenido = contenido[:pos] + bloque + contenido[pos:]
     if figs:
         contenido += ('<section class="reproductores"><h3>Para escuchar hoy</h3>'
