@@ -502,6 +502,28 @@ def pagina_recs():
             f'<ul class="discos">{blog}</ul></div>')
 
 
+# --- página «somos…»: lista de miembros actualizada; el contacto y lo que sigue salen del original ---
+ABOUT = 2
+
+
+def enlace(url, texto):
+    return f'<a href="{e(url)}" target="_blank">{e(texto)}</a>'
+
+
+MIEMBROS = (
+    '<p>Hachís Apaleao está formado por:</p><ul>'
+    '<li>E150 aka Malaria - Admin y redacción<br>'
+    f'Twitter: @{enlace("http://twitter.com/BombaLapa", "BombaLapa")}<br>Myspace: /{enlace("http://myspace.com/mdema", "Mdema")}</li>'
+    '<li>Raytrax - Desarrollo web (Aunque el front que él construyó, murió al cerrar el blog, era el Crisona de Wordpress '
+    f'tuneado por Raytrax), todo hosteado en su servidor {enlace("http://www.crilax.com/", "Crilax")}<br>'
+    f'Twitter: @{enlace("http://twitter.com/raytrax", "raytrax")}</li>'
+    '<li>Colaboradores especiales:<ul>'
+    '<li>Rapatita aka Savannah</li>'
+    f'<li>Eseneka<br>Twitter: {enlace("http://twitter.com/eseneka", "@Eseneka")}<br>'
+    f'Facebook: {enlace("http://www.facebook.com/#!/profile.php?id=1556514120", "Jose")}</li>'
+    '<li>Yapo</li></ul></li></ul>')
+
+
 # --- páginas de entrada ---
 for i, p in enumerate(entries + pages):
     cat_links = ', '.join(f'<a href="../categorias/{slugify(s)}.html">{e(cats[s]["name"])}</a>' for s in p['_cats'])
@@ -517,6 +539,8 @@ for i, p in enumerate(entries + pages):
     if cartel:
         contenido = contenido.replace(cartel, '', 1)
     contenido = sustituir_perdidas(contenido, p['id'])
+    if p['id'] == ABOUT:
+        contenido = MIEMBROS + contenido[contenido.index('<p>Contacto:</p>'):]
     body = [f'<article class="post"><h1 class="titulo">{e(clean_name(p["title"]) or "(sin título)")}</h1>']
     if p['type'] == 'post':
         if cartel:
@@ -548,7 +572,9 @@ for i, p in enumerate(entries + pages):
     body.append(f'<div class="fuente">URL original: {e(orig)} · Texto tomado de la captura '
                 f'<a href="https://web.archive.org/web/{src["ts"]}/{e(orig)}">{src["ts"]}</a>'
                 f' ({"feed RSS" if src["kind"] == "feed" else ("página de la entrada" if src["single"] else "página de listado/archivo")}).'
-                f' ID WordPress: {p["id"]}.</div></article>')
+                f' ID WordPress: {p["id"]}.'
+                + (' La lista de miembros se ha actualizado al recuperar el archivo.' if p['id'] == ABOUT else '')
+                + '</div></article>')
     if p['type'] == 'post':
         idx = entries.index(p)
         prev_p = entries[idx - 1] if idx > 0 else None
