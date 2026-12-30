@@ -13,7 +13,7 @@ imgmap = {}
 if os.path.exists(os.path.join(DATOS, 'imagenes.json')):
     imgmap = json.load(open(os.path.join(DATOS, 'imagenes.json'), encoding='utf-8'))
 
-for d in ('entradas', 'categorias', 'etiquetas', 'archivo'):
+for d in ('entradas', 'categorias', 'etiquetas', 'archivo', 'discos'):
     p = os.path.join(WEB, d)
     if os.path.isdir(p):
         shutil.rmtree(p)
@@ -464,33 +464,40 @@ def texto_bc(t):
                    for b in re.split(r'\n\s*\n', t) if b.strip())
 
 
-def ficha_bc(r):
+def fichero_bc(r):
+    return r['url'].rstrip('/').split('/')[-1] + '.html'
+
+
+def pagina_disco(r, anterior, siguiente):
+    """Una referencia de Bandcamp maquetada como una entrada: portada a un lado, reproductor e información al otro."""
     album = r['tipo'] == 'album'
     n = len(r['temas'])
     src = (f'https://bandcamp.com/EmbeddedPlayer/{r["tipo"]}={r["id"]}/size=large/bgcol=333333/linkcol=ff7f5c/'
            f'artwork=none/tracklist={"true" if album else "false"}/transparent=true/')
-    alto = 130 + 33 * n if album else 120
-    return (f'<li class="ref"><div class="ref-oir"><a href="{e(r["url"])}"><img src="../{e(r["portada"])}" width="350" height="350" '
-            f'alt="Portada de {e(r["titulo"])}" loading="lazy"></a>'
-            f'<iframe src="{e(src)}" height="{alto}" title="{e(r["titulo"])} — {e(r["artista"])}" loading="lazy"></iframe></div>'
-            f'<div class="ref-info"><h3><a href="{e(r["url"])}">{e(r["titulo"])}</a></h3>'
-            f'<p class="ref-art">{e(r["artista"])}</p>'
-            f'<p class="nota">{fecha_larga(r["fecha"])} · {n} tema{"" if n == 1 else "s"}</p>'
+    alto = 142 + 33 * n if album else 120
+    nav = lambda x, t: f'<a href="{fichero_bc(x)}">{t.format(e(x["titulo"]))}</a>' if x else ''
+    return (f'<article class="post"><h1 class="titulo">{e(r["titulo"])}</h1><div class="dos">'
+            f'<div class="cartel"><div class="sombra"><img src="../{e(r["portada"])}" width="350" height="350" alt="Portada de {e(r["titulo"])}"></div></div>'
+            f'<div class="cuerpo"><div class="meta">{e(r["artista"])} · {fecha_larga(r["fecha"])} · {n} tema{"" if n == 1 else "s"}'
+            + (f'<br>Etiquetas: {e(", ".join(r["etiquetas"]))}' if r['etiquetas'] else '') + '</div>'
+            f'<div class="contenido disco"><iframe src="{e(src)}" height="{alto}" title="{e(r["titulo"])} — {e(r["artista"])}"></iframe>'
             + texto_bc(r['notas'])
-            + (f'<h4>Créditos</h4>{texto_bc(r["creditos"])}' if r['creditos'] else '')
-            + (f'<p class="nota">Etiquetas: {e(", ".join(r["etiquetas"]))}</p>' if r['etiquetas'] else '')
-            + '</div></li>')
+            + (f'<h2>Créditos</h2>{texto_bc(r["creditos"])}' if r['creditos'] else '')
+            + f'<a class="boton sombra" href="{e(r["url"])}"><span>Ver en Bandcamp</span></a></div></div></div>'
+            f'<div class="fuente">Añadido al recuperar el archivo, con la información de <a href="{e(r["url"])}">{e(r["url"])}</a>.</div></article>'
+            f'<div class="navpost"><span>{nav(anterior, "← {}")}</span><span>{nav(siguiente, "{} →")}</span></div>')
 
 
 def pagina_recs():
     refs = bandcamp['referencias']
-    bc = ''.join(ficha_bc(r) for r in refs)
+    bc = ''.join(disco(f'../discos/{fichero_bc(r)}', r['titulo'], (r['artista'], f'{fecha_corta(r["fecha"])} · {len(r["temas"])} tema' + ('' if len(r['temas']) == 1 else 's')),
+                       r['portada']) for r in refs)
     blog = ''.join(disco(by_id[i]['file'], t, (fecha_corta(by_id[i]['date']),), img, '#1') for t, i, img in RECS_2011)
     return ('<div class="recs"><div class="recs-cab"><img src="../media/uploads/2011/04/Hash-TagPNG600.png" width="600" height="355" alt="Hachís Apaleao Recs.">'
             f'<a class="boton sombra" href="{e(bandcamp["url"])}"><span>Escuchar en Bandcamp</span></a></div>'
             f'<h2>En Bandcamp</h2><p class="nota">{len(refs)} referencias, de {refs[-1]["fecha"][:4]} a {refs[0]["fecha"][:4]}. '
             'Añadidas al recuperar el archivo; no estaban en la página original.</p>'
-            f'<ul class="refs">{bc}</ul><h2>En el blog, 2011</h2><p class="nota">Las referencias de la página original, con fecha del '
+            f'<ul class="discos">{bc}</ul><h2>En el blog, 2011</h2><p class="nota">Las referencias de la página original, con fecha del '
             f'{fecha_larga(by_id[RECS]["date"])}. Los SWEATcast enlazan a su entrada del archivo, donde se pueden escuchar.</p>'
             f'<ul class="discos">{blog}</ul></div>')
 
@@ -550,6 +557,13 @@ for i, p in enumerate(entries + pages):
                     + '</span><span>' + (f'<a href="{next_p["file"]}">{e(next_p["title"] or "(sin título)")} →</a>' if next_p else '') + '</span></div>')
     open(os.path.join(WEB, 'entradas', p['file']), 'w', encoding='utf-8').write(
         layout(f'{p["title"] or "(sin título)"} — Hachís Apaleao', '\n'.join(body), actual='entradas/' + p['file']))
+
+# --- una página por referencia de Bandcamp (van de la más nueva a la más antigua) ---
+refs = bandcamp['referencias'] if bandcamp else []
+for i, r in enumerate(refs):
+    cuerpo = pagina_disco(r, refs[i + 1] if i + 1 < len(refs) else None, refs[i - 1] if i else None)
+    open(os.path.join(WEB, 'discos', fichero_bc(r)), 'w', encoding='utf-8').write(
+        layout(f'{r["titulo"]} — {r["artista"]} — Hachís Apaleao', cuerpo, actual=f'entradas/{by_id[RECS]["file"]}'))
 
 # --- portada ---
 por_mes = defaultdict(int)

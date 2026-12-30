@@ -113,7 +113,8 @@ ejecutar `04_web.py`.
 
 La página se ha reconstruido con el catálogo de https://hachisapaleao.bandcamp.com/ (posterior al blog, marcado
 como añadido) y las tres referencias que tenía en 2011.
-De cada referencia de Bandcamp salen portada, reproductor incrustado, artista, fecha, notas, créditos y etiquetas. En las
+La lista es una rejilla de portadas y cada referencia tiene su página en `web/discos/`, con portada, reproductor
+incrustado, artista, fecha, notas, créditos y etiquetas. En las
 notas y créditos se ocultan correos y móviles y se retiran los enlaces de descarga, como en el resto de la copia pública.
 Bandcamp solo pone 16 discos en el HTML de `/music`; el resto se lee de su atributo `data-client-items`. Los dos SWEATcast enlazan a
 su entrada del archivo, donde se pueden escuchar; la portada del #1 no se conserva. `datos/posts.json` y el WXR mantienen la página original.
