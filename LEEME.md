@@ -120,21 +120,27 @@ Bandcamp solo pone 16 discos en el HTML de `/music`; el resto se lee de su atrib
 su entrada del archivo, donde se pueden escuchar; la portada del #1 no se conserva. `datos/posts.json` y el WXR mantienen la página original.
 Para actualizar el catálogo: `06b_bandcamp.py` y después `04_web.py`.
 
-### Lo que se enlazaba para descargar (aplicado el 29/12/2026)
+### Lo que se enlazaba para descargar (aplicado el 29 y el 30/12/2026)
 
 Las resubidas solo cubrían reproductores perdidos. Aquí se buscó también lo que había detrás de los enlaces de
 descarga retirados, y esta vez en **SoundCloud, YouTube, Mixcloud y archive.org**:
 
 - `scripts/10_buscar_descargas.py` lanza las consultas de `datos/descargas_consultas.txt` y guarda los candidatos en
   `datos/descargas_candidatos.json` (caché que no se sube al repositorio). No decide nada: la elección es a mano.
-- Lo elegido está en `datos/descargas_aprobadas.json` (id de entrada → lista): **149 mixes, discos y temas en
-  97 entradas**. `04_web.py` lo pone al final, en el bloque «Para escuchar hoy», y se salta lo que la entrada ya
-  reproduce. Con `nota`, el pie avisa de que no es exactamente lo mismo (26 casos: fragmentos, temas sueltos, dudas).
+- Lo elegido está en `datos/descargas_aprobadas.json` (id de entrada → lista): **359 mixes, discos y temas en
+  123 entradas**. `04_web.py` se salta lo que la entrada ya reproduce.
+  Con `hueco` (número de «[aquí había un enlace de descarga]» dentro de la entrada, desde 0) el reproductor va justo
+  debajo de esa línea; con más de 8 en una entrada, van plegados. Sin `hueco`, al final, en «Para escuchar hoy».
+  Con `nota`, el pie avisa de que no es exactamente lo mismo (62 casos: temas sueltos de un disco, otra sesión del
+  mismo artista, dudas).
   Con `solo_enlace` va sin reproductor, porque no se deja incrustar.
 - Las que sustituyen a un reproductor concreto están en `resubidas_aprobadas.json` (12 más; 109 en la web).
 - Se comprobó que cada enlace existe y se puede incrustar, y que título, autor y fecha encajan con el texto de la
   entrada. No se han escuchado enteras.
-- Quedan 25 entradas con descarga retirada y sin nada que escuchar.
+- Los 133 temas de T-FREE (entrada 200) salen del archivo que el propio sello, Tilt-Recordings, subió a
+  [archive.org](https://archive.org/details/T-FREE).
+- De los 442 huecos, 288 tienen ya reproductor en su línea. Quedan 13 entradas con descarga retirada y sin nada que
+  escuchar: 66, 133, 170, 212, 215, 231, 232, 277, 297, 441, 488, 866 y 1468.
 
 Para añadir otra, basta una línea con `url` y `titulo` bajo el id de la entrada y volver a ejecutar `04_web.py`.
 

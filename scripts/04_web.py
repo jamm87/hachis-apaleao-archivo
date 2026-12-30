@@ -156,13 +156,20 @@ def resubida(c, orig=None):
             + (f' <a href="{e(orig)}">Dirección original en SoundCloud</a>.' if orig else '') + '</figcaption></figure>')
 
 
-def bloque_descargas(pid, contenido, ya):
-    """Sección final con lo localizado para una entrada; se salta lo que la entrada ya reproduce."""
-    figs = []
+HUECO = '<span class="descarga-retirada">[aquí había un enlace de descarga]</span>'
+FIN_LINEA = re.compile(r'<br\b|</?(?:p|div|li|ul|ol|h[1-6]|blockquote|table|tr|td)\b', re.I)
+
+
+def poner_descargas(pid, contenido, ya):
+    """Lo localizado para una entrada. Con «hueco» (nº de enlace retirado, desde 0) va bajo su línea; el resto, al final."""
+    en_linea, figs, vistos = [], [], set(ya)
+    huecos = [m.end() for m in re.finditer(re.escape(HUECO), contenido)]
+    varios = sum('hueco' in c for c in descargas.get(str(pid), [])) > 8  # listas largas: plegados
     for c in descargas.get(str(pid), []):
         pl = '' if c.get('solo_enlace') else reproductor_copia(c)
-        if c['url'] in ya or (pl and re.search(r'src="([^"]+)"', pl).group(1) in contenido):
+        if c['url'] in vistos or (pl and re.search(r'src="([^"]+)"', pl).group(1) in contenido):
             continue
+        vistos.add(c['url'])
         datos = [f'<a href="{e(c["url"])}">{e(c["titulo"])}</a>']
         if c.get('canal'):
             datos.append(f'subido por {e(c["canal"])}')
@@ -170,14 +177,27 @@ def bloque_descargas(pid, contenido, ya):
             datos.append(e(c['duracion']))
         if c.get('solo_enlace'):
             datos.append('solo se puede abrir en su página')
-        nota = f'<br>Ojo: {e(c["nota"])}.' if c.get('nota') else ''
-        figs.append(f'<figure class="resubida">{pl}<figcaption>{" · ".join(datos)}{nota}</figcaption></figure>')
+        pie = ' · '.join(datos) + (f'<br>Ojo: {e(c["nota"])}.' if c.get('nota') else '')
         media_stats['descargas'] += 1
-    if not figs:
-        return ''
-    return ('<section class="reproductores"><h3>Para escuchar hoy</h3>'
-            '<p class="nota">Localizado y añadido al recuperar el archivo; no estaba en la entrada original. '
-            'Son copias que siguen en línea, no los ficheros que se enlazaban entonces.</p>' + ''.join(figs) + '</section>')
+        if 'hueco' not in c:
+            figs.append(f'<figure class="resubida">{pl}<figcaption>{pie}</figcaption></figure>')
+            continue
+        # <span> y no <figure>: la línea suele estar dentro de un <p>
+        pl = pl.replace('<div', '<span').replace('</div>', '</span>')
+        if varios:
+            bloque = (f'<details class="en-hueco"><summary>Escuchar: {e(c["titulo"])}</summary>{pl}'
+                      f'<span class="pie">Añadido: {pie}</span></details>')
+        else:
+            bloque = f'<span class="en-hueco">{pl}<span class="pie">Añadido al recuperar el archivo: {pie}</span></span>'
+        fin = FIN_LINEA.search(contenido, huecos[c['hueco']])
+        en_linea.append((fin.start() if fin else len(contenido), c['hueco'], bloque))
+    for pos, _, bloque in sorted(en_linea, key=lambda x: x[:2], reverse=True):
+        contenido = contenido[:pos] + bloque + contenido[pos:]
+    if figs:
+        contenido += ('<section class="reproductores"><h3>Para escuchar hoy</h3>'
+                      '<p class="nota">Localizado y añadido al recuperar el archivo; no estaba en la entrada original. '
+                      'Son copias que siguen en línea, no los ficheros que se enlazaban entonces.</p>' + ''.join(figs) + '</section>')
+    return contenido
 
 
 def _src_from_oembed(h):
@@ -282,7 +302,7 @@ def transform_media(content, pid=None):
         content += ('<section class="reproductores"><h3>Reproductores de los enlaces de esta entrada</h3>'
                     '<p class="nota">Añadidos al recuperar el archivo; no estaban en la entrada original.</p>'
                     + ''.join(extra) + '</section>')
-    return content + bloque_descargas(pid, content, ya)
+    return poner_descargas(pid, content, ya)
 
 
 def rewrite(content, depth='..'):

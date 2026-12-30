@@ -1,11 +1,22 @@
 {
+ "4": [
+  {
+   "url": "https://www.youtube.com/watch?v=lj1TpZjZEZE",
+   "titulo": "Chinatown - Alma Rota",
+   "canal": "kike cRowL",
+   "duracion": "3:35",
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
  "5": [
   {
    "url": "https://www.youtube.com/watch?v=0GrMCtt1BpE",
    "titulo": "Vitalic vs Dizzee Rascal - I love Poneys",
    "canal": "Thijs De Smet",
    "duracion": "5:39",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "6": [
@@ -14,7 +25,8 @@
    "titulo": "Dj Z-Trip - Live on Power 106, Los Angeles",
    "canal": "DJ Z-Trip",
    "duracion": "32:58",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "7": [
@@ -23,7 +35,8 @@
    "titulo": "Pendulum - Tarantula (Pendulum vs Fresh ft Spyda & Tenor Fly) [HD]",
    "canal": "Patrick Föll",
    "duracion": "5:34",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   },
   {
    "url": "https://www.youtube.com/watch?v=b5AywnO8fCY",
@@ -31,6 +44,22 @@
    "canal": "Classic DJ Sets",
    "duracion": "1:59:14",
    "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XQEBzauVIlA",
+   "titulo": "The Prodigy - Voodoo People (Pendulum Remix)",
+   "canal": "The Prodigy",
+   "duracion": "3:16",
+   "comprobado": "ok",
+   "hueco": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GM5Uxn5CcSw",
+   "titulo": "Counterstrike Live at Therapy Sessions (10-18-2006)",
+   "canal": "Leandro Pelozo",
+   "duracion": "59:47",
+   "comprobado": "ok",
+   "hueco": 3
   }
  ],
  "10": [
@@ -39,21 +68,24 @@
    "titulo": "M.I.A. - Galang",
    "canal": "MIAVEVO",
    "duracion": "3:32",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://www.youtube.com/watch?v=zv-mmuV2MTY",
    "titulo": "Nadie es mi problema-Stoned Atmosphere",
    "canal": "nestor1489",
    "duracion": "6:16",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   },
   {
    "url": "https://www.youtube.com/watch?v=oz9u6U6hOlw",
    "titulo": "Hermanos Herméticos - Vamos otra vez (2005) | Videoclip HD",
    "canal": "DIGGEO SUREÑO",
    "duracion": "4:00",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 2
   }
  ],
  "13": [
@@ -62,7 +94,18 @@
    "titulo": "Talib Kweli & Madlib - Liberation (FULL ALBUM)",
    "canal": "Hip-Hop Central",
    "duracion": "30:19",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
+  }
+ ],
+ "23": [
+  {
+   "url": "https://www.youtube.com/watch?v=6KOS4t5uI1k",
+   "titulo": "Pienso en alto",
+   "canal": "Ábaco",
+   "duracion": "4:01",
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "32": [
@@ -72,7 +115,8 @@
    "canal": "Gorinesky",
    "duracion": "21:59",
    "nota": "es un Concierto de Radio 3 suyo, sin confirmar que sea el de la presentación de «Camaleón»",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "60": [
@@ -81,7 +125,68 @@
    "titulo": "15 07 2006 - Fatboy Slim Live @ Summercase, Boadilla del Monte, Madrid, Radio RN3, Spain",
    "canal": "FBSO",
    "duracion": "1:29:14",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "70": [
+  {
+   "url": "https://www.youtube.com/watch?v=xM_nSVX22tI",
+   "titulo": "Optical Illusion - Amber MC (prod. Infinite Potential)",
+   "canal": "AMBA Tarboosh Records",
+   "duracion": "4:05",
+   "comprobado": "ok",
+   "hueco": 3
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=9F9VtPfnIjQ",
+   "titulo": "DILLINGER - Cokane In My Brain 1976",
+   "canal": "dubbys75",
+   "duracion": "3:43",
+   "comprobado": "ok",
+   "hueco": 4
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=uozhx1xeTDg",
+   "titulo": "Under Mi Sensi",
+   "canal": "Barrington Levy",
+   "duracion": "4:12",
+   "comprobado": "ok",
+   "hueco": 6
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ZxlSbt83DKo",
+   "titulo": "Devin The Dude - Doobie Ashtray (Official Visualiser)",
+   "canal": "Rap-A-Lot Records",
+   "duracion": "5:18",
+   "comprobado": "ok",
+   "hueco": 7
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=sHzzGJb_ZR8",
+   "titulo": "Danger Mouse, Jemini the Gifted One - Don't Do Drugs (OFFICIAL AUDIO)",
+   "canal": "Danger Mouse",
+   "duracion": "3:24",
+   "comprobado": "ok",
+   "hueco": 9
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5ja-mHeYAKM",
+   "titulo": "Eminem - Drug Ballad [lyrics]",
+   "canal": "EminemLyricsVEVO",
+   "duracion": "5:04",
+   "nota": "el tema de Eminem se titula «Drug Ballad»; «Drugs Got a Hold of Me» es como lo llamaba la lista del mix",
+   "comprobado": "ok",
+   "hueco": 10
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=mVNtsKLrIvI",
+   "titulo": "Mary Jane",
+   "canal": "Rick James",
+   "duracion": "4:56",
+   "nota": "es el original de Rick James, sin la parte de Dave Chappelle que citaba el mix",
+   "comprobado": "ok",
+   "hueco": 11
   }
  ],
  "71": [
@@ -91,7 +196,17 @@
    "canal": "Stephen Hogarth",
    "duracion": "1:19:57",
    "nota": "solo el primero de los dos CD",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nfJoiRWQjQo",
+   "titulo": "DJ Shadow - Diminishing Returns - 2003 (2CD)",
+   "canal": "Sergio",
+   "duracion": "2:06:14",
+   "nota": "el vídeo reúne las dos partes seguidas",
+   "comprobado": "ok",
+   "hueco": 1
   }
  ],
  "72": [
@@ -100,7 +215,18 @@
    "titulo": "GND - Goma 2 (completo) [2003]",
    "canal": "ElprotegidoSergio2",
    "duracion": "37:11",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "84": [
+  {
+   "url": "https://www.mixcloud.com/djUVE/dj-uve-dj-tress-off-the-pot-2006/",
+   "titulo": "Dj Uve & Dj Tres: Off The Pot (2006)",
+   "canal": "Dj Uve",
+   "duracion": "58:45",
+   "comprobado": "ok",
+   "hueco": 1
   }
  ],
  "106": [
@@ -109,7 +235,8 @@
    "titulo": "GARAGEM 11 YRS ANNIVERSARY > DJ HYPE FEAT. MC DADDY EARL LIVE MIX",
    "canal": "Garagem",
    "duracion": "49:20",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 2
   }
  ],
  "117": [
@@ -144,7 +271,8 @@
    "canal": "Los Chichos - Topic",
    "duracion": "3:01",
    "nota": "es la canción original, no la reedición de DJ Delamuerte",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "183": [
@@ -153,21 +281,24 @@
    "titulo": "Sven Väth - Live @ Babylon - 28.04.1995 (90's Remember Techno / Acid Music Mix)",
    "canal": "Tenir909",
    "duracion": "1:34:57",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 2
   },
   {
    "url": "https://www.mixcloud.com/TechnoClassicsLive/carl-cox-dave-seaman-mixmag-live-vol-1-1992/",
    "titulo": "Carl Cox & Dave Seaman - Mixmag Live Vol 1 - 1992",
    "canal": "Techno Classics (Live)",
    "duracion": "54:35",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 3
   },
   {
    "url": "https://www.mixcloud.com/Maestro75/laberinto-dj-pepo-torrejon-de-ardoz-1993/",
    "titulo": "LABERINTO @ Dj Pepo, Torrejon de Ardoz, 1993",
    "canal": "Jose Miguel Martin Maestro",
    "duracion": "45:00",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "186": [
@@ -185,14 +316,16 @@
    "titulo": "Buraka Som Sistema - From Buraka to the world",
    "canal": "ΣVΣЯYƬΉIПG & ПӨƬΉIПG",
    "duracion": "30:05",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://www.youtube.com/watch?v=0P1cMpfk2M0",
    "titulo": "Buraka Som Sistema - Black diamond",
    "canal": "ΣVΣЯYƬΉIПG & ПӨƬΉIПG",
    "duracion": "45:22",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   }
  ],
  "191": [
@@ -223,6 +356,40 @@
    "canal": "!K7 Records",
    "duracion": "4:38",
    "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Eic5RhKluGY",
+   "titulo": "Awful Game - MIlosh",
+   "canal": "PlugResearch",
+   "duracion": "4:31",
+   "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=R-7N2WGn900",
+   "titulo": "BOMB THE BASS (feat Paul Conboy) - 05 So Special",
+   "canal": "DIG IT! World Wired",
+   "duracion": "5:56",
+   "comprobado": "ok"
+  },
+  {
+   "url": "https://soundcloud.com/the-matthew-herbert-big-band/the-story",
+   "titulo": "The Story",
+   "canal": "The Matthew Herbert Big Band",
+   "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RHjiqm_aQUY",
+   "titulo": "Circlesquare - Dancers",
+   "canal": "!K7 Records",
+   "duracion": "3:57",
+   "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7Q_61ck7fUA",
+   "titulo": "Boozoo Bajou - Flickers",
+   "canal": "!K7 Records",
+   "duracion": "4:14",
+   "comprobado": "ok"
   }
  ],
  "198": [
@@ -240,28 +407,32 @@
    "titulo": "Omar Souleyman - Dabke 2020 (Folk And Pop Sounds Of Syria) (Full Album) 2009",
    "canal": "Antonio Torres",
    "duracion": "40:19",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://www.youtube.com/watch?v=AU2IlaL9OCo",
    "titulo": "Sublime Frequencies: Omar Souleyman: Highway To Hassake (Folk And Pop Sounds Of Syria)",
    "canal": "Sound Dealer",
    "duracion": "2:29:38",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   },
   {
    "url": "https://www.youtube.com/watch?v=PtvMAnYdt3E",
    "titulo": "Min Binat Omum - Group Doueh [Treeg Salaam] Musique Sahraoui Marocaine | Moroccan Sahrawi Music",
    "canal": "Amrruk",
    "duracion": "5:58",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 5
   },
   {
    "url": "https://www.youtube.com/watch?v=aAsR4E0MFxU",
    "titulo": "T.P. Poly-Rythmo Of The Peoples Republic Of Benin ‎– Special Festac 77 In Nigeria Soul/Funk Music LP",
    "canal": "afrosunny",
    "duracion": "35:12",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 6
   }
  ],
  "200": [
@@ -272,6 +443,1080 @@
    "duracion": "1:17:48",
    "nota": "mezcla con temas del sello T-FREE, no la colección completa",
    "comprobado": "ok"
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE053__Proktah_-Labyrinth.mp3",
+   "titulo": "Proktah - Labyrinth",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:22",
+   "comprobado": "ok",
+   "hueco": 0
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE052__Valevo_-Frag.mp3",
+   "titulo": "Valevo - Frag",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:46",
+   "comprobado": "ok",
+   "hueco": 1
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE051__ADAM_Power_-Isolation.mp3",
+   "titulo": "ADAM Power - Isolation",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:03",
+   "comprobado": "ok",
+   "hueco": 2
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE050__Zardonic_-Relentless_Beating.mp3",
+   "titulo": "Zardonic - Relentless Beating",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:13",
+   "comprobado": "ok",
+   "hueco": 3
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE049__LSD_-Uziel.mp3",
+   "titulo": "LSD - Uziel",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:13",
+   "comprobado": "ok",
+   "hueco": 4
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE048__Gravity_Zero_-Where_Is_Here.mp3",
+   "titulo": "Gravity Zero - Where Is Here",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:12",
+   "comprobado": "ok",
+   "hueco": 5
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE047__SFS_-Techno_B.mp3",
+   "titulo": "SFS - Techno B",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:37",
+   "comprobado": "ok",
+   "hueco": 6
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE046__Destination_Unknown_-Killing_Fields.mp3",
+   "titulo": "Destination Unknown - Killing Fields",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:56",
+   "comprobado": "ok",
+   "hueco": 7
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE045__Asphexia_-Predeath.mp3",
+   "titulo": "Asphexia - Predeath",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:51",
+   "comprobado": "ok",
+   "hueco": 8
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE044__kr4y_-Jerk.mp3",
+   "titulo": "kr4y - Jerk",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:04",
+   "comprobado": "ok",
+   "hueco": 9
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE043__Stereotype_-Victory_Or_Death.mp3",
+   "titulo": "Stereotype - Victory Or Death",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:52",
+   "comprobado": "ok",
+   "hueco": 10
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE042__Violentbreakz_-Exekutive.mp3",
+   "titulo": "Violentbreakz - Exekutive",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:02",
+   "comprobado": "ok",
+   "hueco": 11
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE041__Kaiza_feat_amex_-PsyKo.mp3",
+   "titulo": "Kaiza feat. amex - PsyKo",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:37",
+   "comprobado": "ok",
+   "hueco": 12
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE040__Isotop_and_Shots_-Burning_Identity.mp3",
+   "titulo": "Isotop + Shots - Burning Identity",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:55",
+   "comprobado": "ok",
+   "hueco": 13
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE039__Phony_and_Lean_-Militant_Mutants.mp3",
+   "titulo": "Phony + Lean - Militant Mutants",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:45",
+   "comprobado": "ok",
+   "hueco": 14
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE038__Phony_-Gravity.mp3",
+   "titulo": "Phony - Gravity",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:04",
+   "comprobado": "ok",
+   "hueco": 15
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE037__Histibe_-Microcosmos.mp3",
+   "titulo": "Histibe - Microcosmos",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:26",
+   "comprobado": "ok",
+   "hueco": 16
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE036__Tenebra_-Dominatrix.mp3",
+   "titulo": "Tenebra - Dominatrix",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:21",
+   "comprobado": "ok",
+   "hueco": 17
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE035__CJ_Weaver_-Steel.mp3",
+   "titulo": "CJ Weaver - Steel",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:22",
+   "comprobado": "ok",
+   "hueco": 18
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE034__Maztek_-Technologic.mp3",
+   "titulo": "Maztek - Technologic",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:46",
+   "comprobado": "ok",
+   "hueco": 19
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE033__NeuralNoise_-The_Room.mp3",
+   "titulo": "NeuralNoise - The Room",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:08",
+   "comprobado": "ok",
+   "hueco": 20
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE032__Tamas_and_Violent_Skillz_-Internal_Fear.mp3",
+   "titulo": "Tamas + Violent Skillz - Internal Fear",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:25",
+   "comprobado": "ok",
+   "hueco": 21
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE030__Matt_Domino_-Wound_Circus.mp3",
+   "titulo": "Matt Domino - Wound Circus",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:06",
+   "comprobado": "ok",
+   "hueco": 22
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE029__Pylon_feat_Yabol_and_Structural_-Machinery_Crossing.mp3",
+   "titulo": "Pylon feat Yabol + Structural - Machinery Crossing",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "8:23",
+   "comprobado": "ok",
+   "hueco": 23
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE028__Dementia_and_NME_Click_-Appendix.mp3",
+   "titulo": "Dementia + NME Click - Appendix",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:22",
+   "comprobado": "ok",
+   "hueco": 24
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE027__Spinor_-Combustion.mp3",
+   "titulo": "Spinor - Combustion",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:08",
+   "comprobado": "ok",
+   "hueco": 25
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE026__Mocks_-Cycle23.mp3",
+   "titulo": "Mocks - Cycle23",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:43",
+   "comprobado": "ok",
+   "hueco": 26
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE025__Walder_-Thalleo.mp3",
+   "titulo": "Walder - Thalleo",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "8:00",
+   "comprobado": "ok",
+   "hueco": 27
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE024__Matt_Domino_-The_Internal.mp3",
+   "titulo": "Matt Domino - The Internal",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:19",
+   "comprobado": "ok",
+   "hueco": 28
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE023__Bowser_-Zerhirner.mp3",
+   "titulo": "Bowser - Zerhirner",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:45",
+   "comprobado": "ok",
+   "hueco": 29
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE022__Atom_-Medetina.mp3",
+   "titulo": "Atom - Medetina",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:32",
+   "comprobado": "ok",
+   "hueco": 30
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE021__amex_and_Kaiza_-Team.mp3",
+   "titulo": "amex + Kaiza - Team",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:27",
+   "comprobado": "ok",
+   "hueco": 31
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE020__Soccom_-Supernatural.mp3",
+   "titulo": "Soccom - Supernatural",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:02",
+   "comprobado": "ok",
+   "hueco": 32
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE019__Zardonic_-Driveburner.mp3",
+   "titulo": "Zardonic - Driveburner",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:33",
+   "comprobado": "ok",
+   "hueco": 33
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE018__Subrai_-Deranged.mp3",
+   "titulo": "Subrai - Deranged",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:20",
+   "comprobado": "ok",
+   "hueco": 34
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE017__Spherix_and_Bantom_-Past_Tense.mp3",
+   "titulo": "Spherix + Bantom - Past Tense",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:26",
+   "comprobado": "ok",
+   "hueco": 35
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE016__WaveCut_-No_War.mp3",
+   "titulo": "WaveCut - No War",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:53",
+   "comprobado": "ok",
+   "hueco": 36
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE015__Pbasiq_-Hesitate.mp3",
+   "titulo": "Pbasiq - Hesitate",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:10",
+   "comprobado": "ok",
+   "hueco": 37
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE014__Malsum_-Silk.mp3",
+   "titulo": "Malsum - Silk",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:54",
+   "comprobado": "ok",
+   "hueco": 38
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE013__Salamandra_-Australian__Fading_Suns_RMX.mp3",
+   "titulo": "Salamandra - Australian (Fading Suns RMX)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:27",
+   "comprobado": "ok",
+   "hueco": 39
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE012__Budoka_-Invisible_Killer.mp3",
+   "titulo": "Budoka - Invisible Killer",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:34",
+   "comprobado": "ok",
+   "hueco": 40
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE011__amex_and_Kaiza_-Schlontz__Der_General.mp3",
+   "titulo": "amex + Kaiza - Schlontz (Der General)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:20",
+   "comprobado": "ok",
+   "hueco": 41
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE010__Azrael_-Breach.mp3",
+   "titulo": "Azrael - Breach",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:20",
+   "comprobado": "ok",
+   "hueco": 42
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE009__D-Struct_-Out_Patient.mp3",
+   "titulo": "D-Struct - Out Patient",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:42",
+   "comprobado": "ok",
+   "hueco": 43
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE008__Mind_and_Xeno_and_Error_-Abandon.mp3",
+   "titulo": "Mind + Xeno + Error - Abandon",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:40",
+   "comprobado": "ok",
+   "hueco": 44
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE007__Flame_-Toys_On_The_Moon.mp3",
+   "titulo": "Flame - Toys On The Moon",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:35",
+   "comprobado": "ok",
+   "hueco": 45
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE006__Destination_Unknown_and_Implex_-Mechanical_Heroes.mp3",
+   "titulo": "Destination Unknown + Implex - Mechanical Heroes",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:27",
+   "comprobado": "ok",
+   "hueco": 46
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE005__Budoka_-Morphball.mp3",
+   "titulo": "Budoka - Morphball",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:14",
+   "comprobado": "ok",
+   "hueco": 47
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE004__amex_-Egoschwein__amex_and_Kaiza_RMX.mp3",
+   "titulo": "amex - Egoschwein (amex + Kaiza RMX)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:39",
+   "comprobado": "ok",
+   "hueco": 48
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE003__Sniper_-Kisum.mp3",
+   "titulo": "Sniper - Kisum",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:35",
+   "comprobado": "ok",
+   "hueco": 49
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE002__amex_and_Sniper_-Electrohorse.mp3",
+   "titulo": "amex + Sniper - Electrohorse",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:24",
+   "comprobado": "ok",
+   "hueco": 50
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE001__amex_-Egoschwein.mp3",
+   "titulo": "amex - Egoschwein",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:06",
+   "comprobado": "ok",
+   "hueco": 51
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP027_1__Syneptic_-Blood.mp3",
+   "titulo": "Syneptic - Blood",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:54",
+   "comprobado": "ok",
+   "hueco": 52
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP027_2__Syneptic_-Violeria.mp3",
+   "titulo": "Syneptic - Violeria",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:41",
+   "comprobado": "ok",
+   "hueco": 53
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP027_3__Syneptic_-Black_Hole.mp3",
+   "titulo": "Syneptic - Black Hole",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:38",
+   "comprobado": "ok",
+   "hueco": 54
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP026_1__Acid_Lab_and_Scale_-Fade_Away.mp3",
+   "titulo": "Acid_Lab + Scale - Fade Away",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:47",
+   "comprobado": "ok",
+   "hueco": 55
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP026_2__Acid_Lab_-Dominator.mp3",
+   "titulo": "Acid_Lab - Dominator",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:06",
+   "comprobado": "ok",
+   "hueco": 56
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP026_3__Acid_Lab_-Hardwired.mp3",
+   "titulo": "Acid_Lab - Hardwired",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:20",
+   "comprobado": "ok",
+   "hueco": 57
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP025_1__Cyclone_-Lets_Get_Ill.mp3",
+   "titulo": "Cyclone - Let's Get Ill",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:59",
+   "comprobado": "ok",
+   "hueco": 58
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP025_2__Cyclone_-Turning_Science.mp3",
+   "titulo": "Cyclone - Turning Science",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:58",
+   "comprobado": "ok",
+   "hueco": 59
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP025_3__Cyclone_-Arcanoid.mp3",
+   "titulo": "Cyclone - Arcanoid",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:15",
+   "comprobado": "ok",
+   "hueco": 60
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP024_1__Zardonic_-Braindrainer.mp3",
+   "titulo": "Zardonic - Braindrainer",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:15",
+   "comprobado": "ok",
+   "hueco": 61
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP024_2__Zardonic_-Reliquia.mp3",
+   "titulo": "Zardonic - Reliquia",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:41",
+   "comprobado": "ok",
+   "hueco": 62
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP024_3__Zardonic_-Acid_Industries.mp3",
+   "titulo": "Zardonic - Acid Industries",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:55",
+   "comprobado": "ok",
+   "hueco": 63
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP023_1__Budoka_-On_The_Run.mp3",
+   "titulo": "Budoka - On The Run",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:03",
+   "comprobado": "ok",
+   "hueco": 64
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP023_2__Budoka_-Soular.mp3",
+   "titulo": "Budoka - Soular",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:02",
+   "comprobado": "ok",
+   "hueco": 65
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP023_3__Budoka_-Broken_Arrow.mp3",
+   "titulo": "Budoka - Broken Arrow",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:47",
+   "comprobado": "ok",
+   "hueco": 66
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP022_1__Budoka_-Sick_Boy.mp3",
+   "titulo": "Budoka - Sick Boy",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:08",
+   "comprobado": "ok",
+   "hueco": 67
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP022_2__Budoka_-Odyssee_10000.mp3",
+   "titulo": "Budoka - Odyssee",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:45",
+   "comprobado": "ok",
+   "hueco": 68
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP022_3__Budoka_-Renegade_Guitarz.mp3",
+   "titulo": "Budoka - Renegade Guitarz",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:28",
+   "comprobado": "ok",
+   "hueco": 69
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP021_1__Budoka_-The_Unseen.mp3",
+   "titulo": "Budoka - The Unseen",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:23",
+   "comprobado": "ok",
+   "hueco": 70
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP021_2__Budoka_-Whiplash.mp3",
+   "titulo": "Budoka - Whiplash",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:05",
+   "comprobado": "ok",
+   "hueco": 71
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP021_3__Budoka_-Budo_Fist_Style.mp3",
+   "titulo": "Budoka - Budo Fist Style",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:49",
+   "comprobado": "ok",
+   "hueco": 72
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP020_1__kRoNe_-Cosmik_Life.mp3",
+   "titulo": "kRoNe - Cosmik Life",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:46",
+   "comprobado": "ok",
+   "hueco": 73
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP020_2__kRoNe_-Red_Moon.mp3",
+   "titulo": "kRoNe - Red Moon",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:07",
+   "comprobado": "ok",
+   "hueco": 74
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP020_3__kRoNe_-Electrical_Storm.mp3",
+   "titulo": "kRoNe - Electrical Storm",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:33",
+   "comprobado": "ok",
+   "hueco": 75
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP019_1__Insecticide_-Ladehemmungen.mp3",
+   "titulo": "Insecticide - Ladehemmungen",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:24",
+   "comprobado": "ok",
+   "hueco": 76
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP019_2__Insecticide_and_Cut_-End_Of_Stalker.mp3",
+   "titulo": "Insecticide + Cut - End Of Stalker",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:22",
+   "comprobado": "ok",
+   "hueco": 77
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP019_3__Destination_Unknown_and_Insecticide_-Boulderdash.mp3",
+   "titulo": "Destination Unknown + Insecticide - Boulderdash",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:54",
+   "comprobado": "ok",
+   "hueco": 78
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP018_1__Tenebra_aka_Flame_and_Lex_-Phantoms.mp3",
+   "titulo": "Tenebra aka Flame + Lex - Phantoms",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:17",
+   "comprobado": "ok",
+   "hueco": 79
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP018_2__Flame_and_XZ32_and_Atom_-Breakbone__Flame_VIP.mp3",
+   "titulo": "Flame + XZ32 + Atom - Breakbone (Flame VIP)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:25",
+   "comprobado": "ok",
+   "hueco": 80
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP018_3__Flame_and_XZ32_-The_Shield.mp3",
+   "titulo": "Flame + XZ32 - The Shield",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:03",
+   "comprobado": "ok",
+   "hueco": 81
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP017_1__amex_and_Kaiza_-Shrinz__Typecell_RMX.mp3",
+   "titulo": "amex + Kaiza - Shrinz (Typecell RMX)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "4:18",
+   "comprobado": "ok",
+   "hueco": 82
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP017_2__amex_and_Kaiza_-Shrinz__Johannes_Ahlberg_RMX_1.mp3",
+   "titulo": "amex + Kaiza - Shrinz (Johannes Ahlberg RMX 1)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:49",
+   "comprobado": "ok",
+   "hueco": 83
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP017_3__amex_and_Kaiza_-Shrinz__Johannes_Ahlberg_RMX_2.mp3",
+   "titulo": "amex + Kaiza - Shrinz (Johannes Ahlberg RMX 2)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:39",
+   "comprobado": "ok",
+   "hueco": 84
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP016_1__amex_and_Kaiza_-Shrinz__D-Struct_RMX.mp3",
+   "titulo": "amex + Kaiza - Shrinz (D-Struct RMX)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:22",
+   "comprobado": "ok",
+   "hueco": 85
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP016_2__amex_and_Kaiza_-Shrinz__Hi-Lar_RMX.mp3",
+   "titulo": "amex + Kaiza - Shrinz (Hi-Lar RMX)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:04",
+   "comprobado": "ok",
+   "hueco": 86
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP016_3__amex_and_Kaiza_-Shrinz__Zardonic_RMX.mp3",
+   "titulo": "amex + Kaiza - Shrinz (Zardonic RMX)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:35",
+   "comprobado": "ok",
+   "hueco": 87
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP015_1__amex_and_Kaiza_-Shrinz__Testone_RMX.mp3",
+   "titulo": "amex + Kaiza - Shrinz (Testone RMX)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:55",
+   "comprobado": "ok",
+   "hueco": 88
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP015_2__amex_and_Kaiza_-Shrinz__Malsum_RMX.mp3",
+   "titulo": "amex + Kaiza - Shrinz (Malsum RMX)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:35",
+   "comprobado": "ok",
+   "hueco": 89
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP015_3__amex_and_Kaiza_-Shrinz__Flame_RMX.mp3",
+   "titulo": "amex + Kaiza - Shrinz (Flame RMX)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:16",
+   "comprobado": "ok",
+   "hueco": 90
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP014_1__Azrael_-I_Sul.mp3",
+   "titulo": "Azrael - I Sul",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:31",
+   "comprobado": "ok",
+   "hueco": 91
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP014_2__Azrael_-Suolile.mp3",
+   "titulo": "Azrael - Suolille",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:18",
+   "comprobado": "ok",
+   "hueco": 92
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP014_3__Azrael_-Fission_2006.mp3",
+   "titulo": "Azrael - Fission 2006",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:43",
+   "comprobado": "ok",
+   "hueco": 93
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP013_1__Pyro_-Cyborg_Assasin.mp3",
+   "titulo": "Pyro - Cyborg Assasin",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:25",
+   "comprobado": "ok",
+   "hueco": 94
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP013_2__Pyro_-Elektrik.mp3",
+   "titulo": "Pyro - Elektrik",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:54",
+   "comprobado": "ok",
+   "hueco": 95
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP013_3__Pyro_-Energy.mp3",
+   "titulo": "Pyro - Energy",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:22",
+   "comprobado": "ok",
+   "hueco": 96
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP012_1__Pyro_-Transcendence.mp3",
+   "titulo": "Pyro - Transcendence",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "10:52",
+   "comprobado": "ok",
+   "hueco": 97
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP012_2__Pyro_-4_Corners.mp3",
+   "titulo": "Pyro - 4 Corners",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:38",
+   "comprobado": "ok",
+   "hueco": 98
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP012_3__Pyro_-Photon_Storm.mp3",
+   "titulo": "Pyro - Photon Storm",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:35",
+   "comprobado": "ok",
+   "hueco": 99
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP011_1__Pyro_-Crossworld.mp3",
+   "titulo": "Pyro - Crossworld",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:40",
+   "comprobado": "ok",
+   "hueco": 100
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP011_2__Pyro_-Antimatter.mp3",
+   "titulo": "Pyro - Antimatter",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "8:34",
+   "comprobado": "ok",
+   "hueco": 101
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP011_3__Pyro_-The_Outer_Rings.mp3",
+   "titulo": "Pyro - The Outer Rings",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:53",
+   "comprobado": "ok",
+   "hueco": 102
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP010_1__Hidden_Lab_-Waypoint.mp3",
+   "titulo": "Hidden Lab aka Tectonic - Waypoint",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:43",
+   "comprobado": "ok",
+   "hueco": 103
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP010_2__Hidden_Lab_-Leaving.mp3",
+   "titulo": "Hidden Lab aka Tectonic - Leaving",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:30",
+   "comprobado": "ok",
+   "hueco": 104
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP010_3__Materia_-Cordless.mp3",
+   "titulo": "Materia aka Tectonic - Cordless",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:50",
+   "comprobado": "ok",
+   "hueco": 105
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP009__MRX_-Tune1.mp3",
+   "titulo": "MRX - Tune1",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:28",
+   "comprobado": "ok",
+   "hueco": 106
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP009__MRX_-Tune2.mp3",
+   "titulo": "MRX - Tune2",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:18",
+   "comprobado": "ok",
+   "hueco": 107
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP009__MRX_-Tune3.mp3",
+   "titulo": "MRX - Tune3",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:24",
+   "comprobado": "ok",
+   "hueco": 108
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP008_1__Typecell_-Materials.mp3",
+   "titulo": "Typecell - Materials",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:02",
+   "comprobado": "ok",
+   "hueco": 109
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP008_2__Typecell_-Consequence.mp3",
+   "titulo": "Typecell - Consequence",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:29",
+   "comprobado": "ok",
+   "hueco": 110
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP008_3__Typecell_feat_Kaerry_-Intensity.mp3",
+   "titulo": "Typecell feat. Kaerry - Intensity",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:02",
+   "comprobado": "ok",
+   "hueco": 111
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP007__Paranoise_Optimal_-Narcoleptic.mp3",
+   "titulo": "Paranoise Optimal - Narcoleptic",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "8:02",
+   "comprobado": "ok",
+   "hueco": 112
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP007__Paranoise_Optimal_-Porn_Heat.mp3",
+   "titulo": "Paranoise Optimal - Porn Heat",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:28",
+   "comprobado": "ok",
+   "hueco": 113
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP007__Paranoise_Optimal_-Subway.mp3",
+   "titulo": "Paranoise Optimal - Subway",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:16",
+   "comprobado": "ok",
+   "hueco": 114
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP006_1__Destination_Unknown_-Coordinates.mp3",
+   "titulo": "Destination Unknown - Coordinates",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:24",
+   "comprobado": "ok",
+   "hueco": 115
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP006_2__Destination_Unknown_-No_Escape__VIP.mp3",
+   "titulo": "Destination Unknown - No Escape VIP",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:11",
+   "comprobado": "ok",
+   "hueco": 116
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP006_3__Destination_Unknown_-Never_Forget.mp3",
+   "titulo": "Destination Unknown - Never Forget",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:35",
+   "comprobado": "ok",
+   "hueco": 117
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP005__Azrael_-Fission.mp3",
+   "titulo": "Azrael - Fission",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:43",
+   "comprobado": "ok",
+   "hueco": 118
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP005__Azrael_-Projection.mp3",
+   "titulo": "Azrael - Projection",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:43",
+   "comprobado": "ok",
+   "hueco": 119
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP005__Azrael_-Viral.mp3",
+   "titulo": "Azrael - Viral",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:31",
+   "comprobado": "ok",
+   "hueco": 120
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP004_1__Hi-Lar_-Prod_056__Thundergrowl.mp3",
+   "titulo": "Hi-Lar - Prod 056 [ Thundergrowl",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:19",
+   "comprobado": "ok",
+   "hueco": 121
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP004_2__Hi-Lar_-Next_Wave.mp3",
+   "titulo": "Hi-Lar - Next Wave",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "5:32",
+   "comprobado": "ok",
+   "hueco": 122
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP004_3__Hi-Lar_-Prod_089__Killswitch.mp3",
+   "titulo": "Hi-Lar - Prod 089 [ Killswitch",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "3:46",
+   "comprobado": "ok",
+   "hueco": 123
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP003__amex_-Clavinov.mp3",
+   "titulo": "amex - Clavinov",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:39",
+   "comprobado": "ok",
+   "hueco": 124
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP003__amex_-Good_Guy.mp3",
+   "titulo": "amex - Good Guy",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:42",
+   "comprobado": "ok",
+   "hueco": 125
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP003__shyzomax_-Urlust.mp3",
+   "titulo": "shyzomax - Urlust",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:18",
+   "comprobado": "ok",
+   "hueco": 126
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP002__amex_-Dystopia.mp3",
+   "titulo": "amex - Dystopia",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:56",
+   "comprobado": "ok",
+   "hueco": 127
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP002__amex_-Highhead__RMX.mp3",
+   "titulo": "amex - Highhead (RMX)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:23",
+   "comprobado": "ok",
+   "hueco": 128
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP002__amex_-Phraser__DNB-Mix.mp3",
+   "titulo": "amex - Phraser (DNB-Mix)",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:00",
+   "comprobado": "ok",
+   "hueco": 129
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP001__amex_-Highhead.mp3",
+   "titulo": "amex - Highhead",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "7:29",
+   "comprobado": "ok",
+   "hueco": 130
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP001__amex_-Laufband.mp3",
+   "titulo": "amex - Laufband",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "4:46",
+   "comprobado": "ok",
+   "hueco": 131
+  },
+  {
+   "url": "https://archive.org/details/T-FREE/T-FREE-3EP001__amex_-Sein.mp3",
+   "titulo": "amex - Sein",
+   "canal": "Tilt-Recordings (el propio sello)",
+   "duracion": "6:18",
+   "comprobado": "ok",
+   "hueco": 132
+  }
+ ],
+ "201": [
+  {
+   "url": "https://soundcloud.com/njordplay/hazardously-wasted-black-hoe-recordings-toolbar-freebies-006",
+   "titulo": "Hazardously Wasted [Black Hoe Recordings / Toolbar Freebies 006]",
+   "canal": "NJORD DUBSTEP",
+   "nota": "es una referencia suelta del sello; la entrada no conserva qué se descargaba",
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "202": [
@@ -289,14 +1534,23 @@
    "titulo": "SuBuRbASs - Le Retour Des Machines - 2000 [FREE DOWNLO4D]",
    "canal": "SuBuRbASs",
    "duracion": "1:14:35",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   },
   {
    "url": "https://soundcloud.com/suburbass/suburbass-live-czechtek-2001",
    "titulo": "SuBuRbASs - Live Czechtek 2001 - Doksy",
    "canal": "SuBuRbASs",
    "duracion": "1:15:04",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 2
+  },
+  {
+   "url": "https://soundcloud.com/suburbass/suburbass-fuckin-ave-it",
+   "titulo": "SuBuRbASs - FuCkiN' Ave It Liveset - Glenfarg / Scotland _27.11.2004",
+   "canal": "SuBuRbASs",
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "204": [
@@ -306,7 +1560,8 @@
    "canal": "buymixtapes",
    "duracion": "18:39",
    "nota": "avance de 18 minutos, no la mixtape entera",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   }
  ],
  "206": [
@@ -315,7 +1570,19 @@
    "titulo": "DJ Yoda – The Amazing Adventures Of DJ Yoda (2006)",
    "canal": "The Timeless History of Hip-Hop",
    "duracion": "1:00:54",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "216": [
+  {
+   "url": "https://www.mixcloud.com/Putangclan/xol-dirty-basstard-pu-chronicles-vol1/",
+   "titulo": "Xol Dirty Basstard - Pu Chronicles Vol.1",
+   "canal": "Pu-Tang Clan",
+   "duracion": "62:59",
+   "nota": "es otra sesión, de Xol, compañero de colectivo; la de William Cutting no ha aparecido",
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "218": [
@@ -334,7 +1601,8 @@
    "titulo": "Fabriclive 45 - A-Trak (2009) Full Mix Album",
    "canal": "Underground Music Full Albums",
    "duracion": "1:09:58",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "224": [
@@ -344,7 +1612,8 @@
    "canal": "Underground Music Full Albums",
    "duracion": "1:06:50",
    "nota": "es el disco FabricLive 39, no el «radio mix» de la entrada",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "226": [
@@ -353,21 +1622,24 @@
    "titulo": "Lukas + Fernanda Martins 4decks @ Monegros Festival 2009 SPAIN",
    "canal": "Lukas",
    "duracion": "2:04:44",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://www.youtube.com/watch?v=42T8GV2dhCk",
    "titulo": "Pet Duo - Monegros Festival (Spain) - 2009-07-18",
    "canal": "Classic DJ Sets",
    "duracion": "2:01:21",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 2
   },
   {
    "url": "https://www.youtube.com/watch?v=eUfcQJknRqE",
    "titulo": "DJ Murphy @ Monegros (2009.07.18)",
    "canal": "GabWeinTechno",
    "duracion": "1:35:00",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 3
   },
   {
    "url": "https://www.youtube.com/watch?v=1eyP1NaAfqM",
@@ -375,7 +1647,8 @@
    "canal": "MallorcaTechno",
    "duracion": "2:56",
    "nota": "fragmento de la sesión",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   }
  ],
  "227": [
@@ -394,28 +1667,32 @@
    "titulo": "Keep Watch Vol. X: Major Lazer!",
    "canal": "Mishka NYC",
    "duracion": "40:11",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 4
   },
   {
    "url": "https://www.mixcloud.com/OldMixtapes/major-lazer-essential-mix-25-07-2009/",
    "titulo": "Major Lazer - Essential mix 25-07-2009",
    "canal": "OldMixtapes",
    "duracion": "1:59:26",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 5
   },
   {
    "url": "https://www.youtube.com/watch?v=QwMDMOxZKUs",
    "titulo": "Dirtyphonics - Breakbeat co uk Podcast - 29.07.2009",
    "canal": "F3shiDanos",
    "duracion": "1:26:46",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 6
   },
   {
    "url": "https://www.youtube.com/watch?v=kIw9snKTExQ",
    "titulo": "Borgore - Ice Cream Mixtape (2009-07-13)",
    "canal": "Haebing Drwo - Borgore Archivist",
    "duracion": "44:33",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 7
   },
   {
    "url": "https://www.youtube.com/watch?v=B1dIRiU-htg",
@@ -423,7 +1700,16 @@
    "canal": "ferasmo",
    "duracion": "9:54",
    "nota": "fragmento de la sesión",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  },
+  {
+   "url": "https://archive.org/details/xpansul-dj-set-february-2008",
+   "titulo": "Xpansul Dj Set February 2008",
+   "canal": "",
+   "nota": "es otra sesión de Xpansul, de febrero de 2008",
+   "comprobado": "ok",
+   "hueco": 1
   }
  ],
  "233": [
@@ -432,7 +1718,8 @@
    "titulo": "Knights Of The Turntables - Fresh Mess ( Jam...Your Radio ) ( JDC 1984 )",
    "canal": "Radiotron Hip Hop Electro",
    "duracion": "4:40",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://www.mixcloud.com/TechnopodMan/dave-clarke-electro-boogie-2/",
@@ -466,14 +1753,16 @@
    "titulo": "GIULIO LIVE! 2009 - URBAN SESSION (Electrazo)",
    "canal": "ELEKTRODELIA SESIONES",
    "duracion": "1:05:31",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 5
   },
   {
    "url": "https://www.mixcloud.com/ELEKTRODELIa/giulio-saturation-live-hardteknotribe/",
    "titulo": "Giulio - Saturation (Live! 2009 Hardtekno/Tribe)",
    "canal": "Elektrodelia Krew",
    "duracion": "32:45",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 4
   }
  ],
  "245": [
@@ -496,14 +1785,25 @@
    "titulo": "Fake Blood - BBC Essential Mix 2009",
    "canal": "orial",
    "duracion": "1:59:22",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 2
   },
   {
    "url": "https://www.youtube.com/watch?v=uxK2heTMCCY",
    "titulo": "Flying Lotus - Essential Mix - 2008-11-29",
    "canal": "Classic DJ Sets",
    "duracion": "2:00:00",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 4
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HxAr2GeAWjg",
+   "titulo": "Beat Torrent - Live Set 2008",
+   "canal": "Zibong",
+   "duracion": "1:01:29",
+   "nota": "directo de 2008; no consta que sea el mismo que se enlazaba",
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "246": [
@@ -521,28 +1821,32 @@
    "titulo": "DIPLO & LOWBUDGET are HOLLERTRONIX NEVER SCARED",
    "canal": "Driving Music",
    "duracion": "1:19:53",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 3
   },
   {
    "url": "https://www.mixcloud.com/oldschooltapes/hollertronix-and-milkcrate-records-present-bmore-gutter-music/",
    "titulo": "Hollertronix And Milkcrate Records Present Bmore Gutter Music",
    "canal": "Old School Tapes",
    "duracion": "1:12:17",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 7
   },
   {
    "url": "https://soundcloud.com/doom-decibel-audio/leo-unreal-dda-004",
    "titulo": "Leo- Unreal (DDA-004)",
    "canal": "Doom Decibel Audio",
    "duracion": "5:56",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 5
   },
   {
    "url": "https://soundcloud.com/mattyshigh/diplo-vs-dj-shadow",
    "titulo": "Diplo vs DJ Shadow",
    "canal": "MATTYSHIGH",
    "duracion": "42:56",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 4
   }
  ],
  "248": [
@@ -551,7 +1855,8 @@
    "titulo": "Diplo vs DJ Shadow",
    "canal": "MATTYSHIGH",
    "duracion": "42:56",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "252": [
@@ -560,14 +1865,16 @@
    "titulo": "TERMINAL 11 Live in Dimension Kaktus",
    "canal": "",
    "duracion": "27:14",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://archive.org/details/DimensionKaktus15oct2009",
    "titulo": "Dimension Kaktus 15oct2009",
    "canal": "",
    "duracion": "60:00",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   }
  ],
  "254": [
@@ -585,6 +1892,66 @@
    "titulo": "Podcast 44: DJ Magneto",
    "canal": "XLR8R",
    "duracion": "49:41",
+   "comprobado": "ok",
+   "hueco": 0
+  },
+  {
+   "url": "https://www.mixcloud.com/KikoDeGallo/shaking-the-beats/",
+   "titulo": "Shaking The Beats",
+   "canal": "Kiko De Gallo",
+   "duracion": "59:16",
+   "comprobado": "ok",
+   "hueco": 1
+  }
+ ],
+ "266": [
+  {
+   "url": "https://www.youtube.com/watch?v=COxJpVW9P3Q",
+   "titulo": "Something to Do",
+   "canal": "Depeche Mode",
+   "duracion": "3:48",
+   "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=oZoBAr8cGHM",
+   "titulo": "Sweetest Perfection",
+   "canal": "Depeche Mode",
+   "duracion": "4:44",
+   "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=iEH4eqtK8SU",
+   "titulo": "Depeche Mode - Halo (Official Video)",
+   "canal": "DepecheModeVEVO",
+   "duracion": "4:30",
+   "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=o3EAzf5fDpY",
+   "titulo": "Depeche Mode - Blasphemous Rumours (Official Video)",
+   "canal": "DepecheModeVEVO",
+   "duracion": "5:11",
+   "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=LkmzmqCCIaM",
+   "titulo": "Lie To Me",
+   "canal": "Depeche Mode",
+   "duracion": "5:04",
+   "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=x3Tl1kACfj8",
+   "titulo": "DEPECHE MODE -Nothing (Filmed Record) Vinyl LP Album Version 1987 Music For The Masses 2006 Remaster",
+   "canal": "B. G.",
+   "duracion": "5:01",
+   "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=snILjFUkk_A",
+   "titulo": "Depeche Mode - Never Let Me Down Again (Remastered)",
+   "canal": "DepecheModeVEVO",
+   "duracion": "4:26",
    "comprobado": "ok"
   }
  ],
@@ -604,7 +1971,8 @@
    "titulo": "The Clash - Rat Patrol from Fort Bragg 1981 (STU/SBD)",
    "canal": "MojoPaw",
    "duracion": "1:21:21",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "278": [
@@ -627,7 +1995,8 @@
    "titulo": "Borgore - Ice Cream Mixtape (2009-07-13)",
    "canal": "Haebing Drwo - Borgore Archivist",
    "duracion": "44:33",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "281": [
@@ -636,7 +2005,56 @@
    "titulo": "Fabriclive 49 - Buraka Som Sistema (2009) Full Mix Album",
    "canal": "Underground Music Full Albums",
    "duracion": "1:11:39",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "283": [
+  {
+   "url": "https://www.youtube.com/watch?v=e4uCvr5xPr4",
+   "titulo": "Them Crooked Vultures - Them Crooked Vultures (Full Album, 2009)",
+   "canal": "Gig Tube",
+   "duracion": "1:06:44",
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "284": [
+  {
+   "url": "https://www.youtube.com/watch?v=qfGyBjxk37o",
+   "titulo": "Black Sabbath - Black Sabbath (full album) 1970",
+   "canal": "Xtreme Underrated Music  (Ignat Stamaton)",
+   "duracion": "43:00",
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "286": [
+  {
+   "url": "https://www.youtube.com/watch?v=WkCPimlsToE",
+   "titulo": "Nine Inch Nails 2002 MTV2 Special - \"And All That Could Have Been\" Fragility 2.0 Tour",
+   "canal": "Rob Sheridan",
+   "duracion": "42:26",
+   "nota": "es el especial de MTV2 sobre la gira y el directo, no el disco entero",
+   "comprobado": "ok",
+   "hueco": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=So0uFQSeDUk",
+   "titulo": "Nine Inch Nails - The Becoming [Still] (2002)",
+   "canal": "charly charz",
+   "duracion": "4:36",
+   "nota": "es un tema de «Still», no el disco entero",
+   "comprobado": "ok",
+   "hueco": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ayPTD_o4BXE",
+   "titulo": "Nine Inch Nails - Ghosts I-IV (2008) [full album]",
+   "canal": "Jake From State Farm",
+   "duracion": "1:57:34",
+   "comprobado": "ok",
+   "hueco": 2
   }
  ],
  "287": [
@@ -645,7 +2063,8 @@
    "titulo": "SOULWAX.MOST OF THE REMIXES",
    "canal": "Gustavo Perez fsx",
    "duracion": "2:10:28",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "288": [
@@ -683,13 +2102,32 @@
    "comprobado": "ok"
   }
  ],
+ "294": [
+  {
+   "url": "https://www.youtube.com/watch?v=3gwpdL8-3rE",
+   "titulo": "The Sword - Age of Winters (Full Album Stream)",
+   "canal": "KemadoRecords",
+   "duracion": "43:01",
+   "comprobado": "ok",
+   "hueco": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=X4LLP8EqpYM",
+   "titulo": "The Sword - Gods of the Earth (Full Album Stream)",
+   "canal": "KemadoRecords",
+   "duracion": "48:07",
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
  "295": [
   {
    "url": "https://www.mixcloud.com/mondayjazz/mj118_insane_plane_2_spane_by_dj2d2/",
    "titulo": "Mj118_insane_plane_2_spane_by_dj2d2",
    "canal": "Mondayjazz",
    "duracion": "1:07:18",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "296": [
@@ -716,14 +2154,16 @@
    "titulo": "Best of 2009 Part 1 - Deviation with Benji B on 1xtra",
    "canal": "Benji B",
    "duracion": "3:00:02",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://soundcloud.com/benji-b/best-of-2009-part-2-deviation",
    "titulo": "Best of 2009 Part 2 - Deviation with Benji B on 1xtra",
    "canal": "Benji B",
    "duracion": "3:00:03",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 2
   }
  ],
  "344": [
@@ -732,14 +2172,16 @@
    "titulo": "Motor City Drum Ensemble Live Goa Madrid 15.3.2009",
    "canal": "Cello & Ciccio",
    "duracion": "1:04:25",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://www.mixcloud.com/xlr8r/podcast-119-motor-city-drum-ensemble/",
    "titulo": "Podcast 119: Motor City Drum Ensemble",
    "canal": "XLR8R",
    "duracion": "44:18",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   }
  ],
  "369": [
@@ -748,7 +2190,18 @@
    "titulo": "Cut Run Remixes Mixed Vol. 1 By Technics2000",
    "canal": "Łukasz Sowiński",
    "duracion": "1:18:33",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "416": [
+  {
+   "url": "https://soundcloud.com/user3714201/kiki-bpitch-control-live-at",
+   "titulo": "Kiki (BPitch Control) - Live at Micron [08-04-2011]",
+   "canal": "user3714201",
+   "nota": "es otra sesión de Kiki, de abril de 2011",
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "437": [
@@ -757,7 +2210,8 @@
    "titulo": "Dj Soak - Live in Sónar",
    "canal": "Dj Soak",
    "duracion": "57:50",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://soundcloud.com/madzoo/madzoo-do-not-feed-the-animals-snippet",
@@ -766,6 +2220,26 @@
    "duracion": "2:50",
    "nota": "adelanto oficial de 3 minutos, no el EP entero",
    "comprobado": "ok"
+  }
+ ],
+ "448": [
+  {
+   "url": "https://www.youtube.com/watch?v=mh-36uYfrT0",
+   "titulo": "MAESTRO FRESH-WES - SYMPHONY IN EFFECT (FULL ALBUM) (1989)",
+   "canal": "THE URBAN EMPORIUM",
+   "duracion": "53:12",
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "457": [
+  {
+   "url": "https://www.youtube.com/watch?v=AzCMrkIToro",
+   "titulo": "The Stone Roses - The Stone Roses Full Album 1989",
+   "canal": "GoJ. N",
+   "duracion": "48:57",
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "481": [
@@ -783,7 +2257,8 @@
    "titulo": "DJ Eclipse & DJ Skizz The Halftime Show (Best Of '89 - '90 Vol.1）",
    "canal": "thethcman2",
    "duracion": "2:04:43",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "510": [
@@ -792,7 +2267,26 @@
    "titulo": "Keep Watch Vol. XVI Craze",
    "canal": "Mishka NYC",
    "duracion": "49:03",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "563": [
+  {
+   "url": "https://www.youtube.com/watch?v=6hUkyKBsGtQ",
+   "titulo": "Paradise Circus",
+   "canal": "Massive Attack",
+   "duracion": "4:58",
+   "nota": "es un tema de «Heligoland», no el disco entero",
+   "comprobado": "ok",
+   "hueco": 0
+  },
+  {
+   "url": "https://soundcloud.com/user-49450410/massive-attack-collected-cd-1-2-full-album",
+   "titulo": "Massive Attack - Collected CD 1 2 (Full Album)",
+   "canal": "profe",
+   "comprobado": "ok",
+   "hueco": 1
   }
  ],
  "574": [
@@ -812,6 +2306,101 @@
    "duracion": "44:59",
    "nota": "mismo trío y mismo año, pero sin confirmar que sea la sesión de la fiesta Bloc",
    "comprobado": "ok"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=vsoHfmk-DeM",
+   "titulo": "Boy Better Know @ Rinse FM 16th Bday, Fabric 10.09.2010",
+   "canal": "Davey Boy Smith",
+   "duracion": "5:47",
+   "nota": "vídeo de otra fiesta de Rinse FM, del 10 de septiembre de 2010",
+   "comprobado": "ok",
+   "hueco": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=M1scZYWaVwI",
+   "titulo": "DJ N-Type & Dynamite MC @ FWD + Rinse FM, 30th April 2010",
+   "canal": "Marc P",
+   "duracion": "43:03",
+   "nota": "es la sesión de abril de 2010, no la de enero",
+   "comprobado": "ok",
+   "hueco": 3
+  }
+ ],
+ "795": [
+  {
+   "url": "https://soundcloud.com/kct/sonidero-cordobestia-yo-me-llamo-cumbia",
+   "titulo": "Sonidero Cordobestia - Yo me llamo cumbia",
+   "canal": "Kct",
+   "nota": "es un tema del disco, no el disco entero",
+   "comprobado": "ok",
+   "hueco": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wcY_JQnXOl8",
+   "titulo": "SCUBA VS ALEXIS Y FIDO - VILLA DIAMANTE [EMPACHO DIGITAL]",
+   "canal": "rasciprianomc",
+   "duracion": "8:08",
+   "nota": "es un tema del disco, no el disco entero",
+   "comprobado": "ok",
+   "hueco": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=sACk_ZfrKv4",
+   "titulo": "WATAGATAPITUSBERRY (Toy Selectah Mex-More Remix)",
+   "canal": "RealMexMore",
+   "duracion": "4:49",
+   "nota": "es un tema de la serie Mex-More, no el disco entero",
+   "comprobado": "ok",
+   "hueco": 3
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=W94pF3TQB_4",
+   "titulo": "Pega La Gilada Super Guachin",
+   "canal": "Mr_Leches",
+   "duracion": "3:53",
+   "nota": "es un tema del disco, no el disco entero",
+   "comprobado": "ok",
+   "hueco": 6
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1rr34UN-t_U",
+   "titulo": "DJ /rupture - K-K-Kumbia (2008)",
+   "canal": "C S",
+   "duracion": "54:22",
+   "comprobado": "ok",
+   "hueco": 8
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=KrCMKnEcCpc",
+   "titulo": "The Rough Guide To Cumbia (Full Album)",
+   "canal": "Rock In The Choya",
+   "duracion": "1:04:42",
+   "comprobado": "ok",
+   "hueco": 10
+  },
+  {
+   "url": "https://soundcloud.com/remixpornollorar/agrupacion-mamanis-himno-al-cucumelo-luisao-remix-ft-princesa",
+   "titulo": "Agrupación Mamanis - Himno al Cucumelo (Luisao remix) Lucas Luisao ft. Princesa",
+   "canal": "remixpornollorar",
+   "comprobado": "ok",
+   "hueco": 16,
+   "nota": "es un tema del recopilatorio, no el disco entero"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8pHROj--IvM",
+   "titulo": "[Álbum] The Roots Of Chicha (Psychedelic Cumbias From Peru) (2007)",
+   "canal": "Rodrigo dos Santos",
+   "duracion": "57:32",
+   "comprobado": "ok",
+   "hueco": 13
+  },
+  {
+   "url": "https://soundcloud.com/barriobeat/cumbia-ruff-rude-mix",
+   "titulo": "CUMBIA RUFF RUDE MIX",
+   "canal": "barriobeat",
+   "nota": "por el título parece el mismo mix, pero no está comprobado",
+   "comprobado": "ok",
+   "hueco": 14
   }
  ],
  "876": [
@@ -829,6 +2418,52 @@
    "duracion": "1:02:49",
    "solo_enlace": true,
    "comprobado": "ok"
+  }
+ ],
+ "886": [
+  {
+   "url": "https://soundcloud.com/platform/ceephax-acid-crew",
+   "titulo": "Ceephax Acid Crew Boiler Room Manchester Live Set",
+   "canal": "Boiler Room",
+   "nota": "es otra sesión de Ceephax Acid Crew",
+   "comprobado": "ok",
+   "hueco": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=PvYsVqnAE8w",
+   "titulo": "Guigoo (Narkotek) Live @ TEKNIVAL DAMAGE 2009",
+   "canal": "Riko Teklicit",
+   "duracion": "10:39",
+   "nota": "es otro directo, de 2009",
+   "comprobado": "ok",
+   "hueco": 1
+  },
+  {
+   "url": "https://www.mixcloud.com/colecciondeemociones/cde20-az-rotator-live-4labels4you-2010/",
+   "titulo": "Cde#20: Az-Rotator Live @ 4labels4you 2010",
+   "canal": "Colección De Emociones",
+   "duracion": "52:28",
+   "nota": "es otro directo, de 2010",
+   "comprobado": "ok",
+   "hueco": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xI2b2p7kpDU",
+   "titulo": "Dave the drummer @ hydraulix party - october 2009",
+   "canal": "MarcinWu",
+   "duracion": "2:04:37",
+   "nota": "es otra sesión, de octubre de 2009",
+   "comprobado": "ok",
+   "hueco": 7
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XY0NS95g3PQ",
+   "titulo": "Radium @ Masters of Hardcore 2009 Desing the Future",
+   "canal": "BAD 22 SIN",
+   "duracion": "52:35",
+   "nota": "es otra sesión, de 2009",
+   "comprobado": "ok",
+   "hueco": 8
   }
  ],
  "903": [
@@ -849,13 +2484,60 @@
    "comprobado": "ok"
   }
  ],
+ "922": [
+  {
+   "url": "https://www.youtube.com/watch?v=YPsaZxuOxmI",
+   "titulo": "Sensational & Spectre - The Boom (2009)",
+   "canal": "t",
+   "duracion": "2:05",
+   "nota": "es un tema suyo, no el que se enlazaba",
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "944": [
+  {
+   "url": "https://www.youtube.com/watch?v=iatjMEp3bxw",
+   "titulo": "Cypress Hill featuring Tom Morello - Rise Up",
+   "canal": "CypressHillVEVO",
+   "duracion": "4:12",
+   "nota": "es el tema que da título al disco, no el disco entero",
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
  "962": [
   {
    "url": "https://soundcloud.com/will-danner/gang-starr-no-more-mr-nice-guy",
    "titulo": "Gang Starr - No More Mr. Nice Guy 1989",
    "canal": "Will Danner",
    "duracion": "56:14",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=u9UZvelCY4E",
+   "titulo": "Guru – Jazzmatazz Vol. 1 (1993) (Full Album)",
+   "canal": "Konstantine",
+   "duracion": "44:17",
+   "comprobado": "ok",
+   "hueco": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=iGLNcjzgfLA",
+   "titulo": "Jazzmatazz Vol 2: The New Reality (1995)",
+   "canal": "Sailor",
+   "duracion": "1:13:15",
+   "comprobado": "ok",
+   "hueco": 2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WdaJUtEqUpM",
+   "titulo": "Guru's Jazzmatazz, Vol. 3: Streetsoul (FULL ALBUM)",
+   "canal": "Fallout Lab",
+   "duracion": "1:02:21",
+   "comprobado": "ok",
+   "hueco": 3
   }
  ],
  "1001": [
@@ -864,14 +2546,51 @@
    "titulo": "Derrick May - Sensation White Madrid (22 - 11 - 2008)",
    "canal": "Rastei",
    "duracion": "1:07:30",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   },
   {
    "url": "https://www.mixcloud.com/mrdoris/beats-pieces-live-mix/",
    "titulo": "Beats & Pieces Live Mix",
    "canal": "Mr Doris",
    "duracion": "1:18:31",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 5
+  },
+  {
+   "url": "https://soundcloud.com/transmat/01-derrick-may-hi-tek-soul-mix",
+   "titulo": "01 DERRICK MAY HI-TEK-SOUL MIX LIVE TOKYO",
+   "canal": "transmat",
+   "nota": "no consta que sea la misma sesión de Tokio",
+   "comprobado": "ok",
+   "hueco": 2
+  },
+  {
+   "url": "https://www.mixcloud.com/TEKstile/justice-and-dj-mehdi-and-busy-p-in-the-mix-02-29-2008/",
+   "titulo": "Justice And Dj Mehdi And Busy P - In The Mix (02-29-2008)",
+   "canal": "Maksym Chumak",
+   "duracion": "109:27",
+   "nota": "es una sesión de 2008 a medias con Justice y Busy P",
+   "comprobado": "ok",
+   "hueco": 3
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YiEN2fjeSKI",
+   "titulo": "Streetlife DJs - Essential Mix, BBC Radio 1 Broadcast Dec 15, 2007",
+   "canal": "Only dancing No standing",
+   "duracion": "2:00:23",
+   "nota": "es otra sesión, de diciembre de 2007",
+   "comprobado": "ok",
+   "hueco": 7
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BWOrMQ33-jc",
+   "titulo": "Abe Duque in Japan 2009 part 1 Nagoya",
+   "canal": "Abe Duque",
+   "duracion": "9:26",
+   "nota": "es un vídeo de una actuación de 2009 en Japón, no la sesión que se enlazaba",
+   "comprobado": "ok",
+   "hueco": 9
   }
  ],
  "1020": [
@@ -880,7 +2599,8 @@
    "titulo": "Pon Di Floor (The Streets Remix) - Major Lazer",
    "canal": "MarceNobre",
    "duracion": "2:44",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1091": [
@@ -907,7 +2627,8 @@
    "titulo": "Focus - Hocus Pocus (Official Audio)",
    "canal": "Red Bullet",
    "duracion": "6:43",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1157": [
@@ -935,14 +2656,45 @@
    "titulo": "The Rub - Hip-Hop History Volume 1: 1979",
    "canal": "Steve Tha Goat",
    "duracion": "45:54",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://www.youtube.com/watch?v=MqeVhu6qNDY",
    "titulo": "The Rub - Hip-Hop History Volume 2: 1980",
    "canal": "Steve Tha Goat",
    "duracion": "30:35",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=INZq2UjVrBk",
+   "titulo": "The Rub - Hip-Hop History Volume 3: 1981",
+   "canal": "Steve Tha Goat",
+   "duracion": "1:07:14",
+   "comprobado": "ok",
+   "hueco": 2
+  }
+ ],
+ "1221": [
+  {
+   "url": "https://www.youtube.com/watch?v=Q_QIgQwFc1Q",
+   "titulo": "DRCHI - Try it yourself",
+   "canal": "Patryk Orłowski",
+   "duracion": "2:10",
+   "nota": "dura dos minutos; no consta que sea el disco entero",
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "1255": [
+  {
+   "url": "https://www.youtube.com/watch?v=noJNveOyPkE",
+   "titulo": "American Graffiti 👉🏽 Soundtrack",
+   "canal": "Rockin'Blues",
+   "duracion": "1:32:19",
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1293": [
@@ -979,7 +2731,8 @@
    "titulo": "[HD] Laurent Garnier - The Man With The Red Face",
    "canal": "Alex Kondusov",
    "duracion": "9:09",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://www.mixcloud.com/classic_house_mixes/laurent-garnier-essential-mix-2000-01-30-radio-1/",
@@ -989,13 +2742,25 @@
    "comprobado": "ok"
   }
  ],
+ "1331": [
+  {
+   "url": "https://www.mixcloud.com/TheRansomNote/mathias-modica-the-teutonik-disaster-2018-ransom-note-mix/",
+   "titulo": "Mathias Modica: The 'Teutonik Disaster 2018' Ransom Note Mix",
+   "canal": "Ransom Note",
+   "duracion": "66:16",
+   "nota": "es una mezcla de 2018 sobre la misma serie, no los discos",
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
  "1333": [
   {
    "url": "https://soundcloud.com/getdownordie-part-2/get-sinners-or-die-mix-by-sweet-sinners",
    "titulo": "GET 'SINNERS' OR DIE Mix by Sweet Sinners!",
    "canal": "GETDOWNORDIE Part 2",
    "duracion": "53:29",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1338": [
@@ -1004,7 +2769,8 @@
    "titulo": "Podcast 152: Chancha Vía Circuito",
    "canal": "XLR8R",
    "duracion": "44:02",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   },
   {
    "url": "https://soundcloud.com/culturacumbia-1/su-majestad-la-cumbia",
@@ -1012,6 +2778,14 @@
    "canal": "CulturaCumbia",
    "duracion": "58:01",
    "comprobado": "ok"
+  },
+  {
+   "url": "https://soundcloud.com/juampeh/historia-su-majestad-la-cumbia",
+   "titulo": "HISTORIA - SU MAJESTAD LA CUMBIA ( ORIGENES COLOMBIA )",
+   "canal": "Jp -",
+   "nota": "por el título parece el mismo programa, pero no está comprobado",
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1345": [
@@ -1020,7 +2794,8 @@
    "titulo": "D-LA aka Big Mo' Calos - LA RAZA (MAXI 1998)",
    "canal": "estrellasporelcielo",
    "duracion": "11:16",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1350": [
@@ -1037,7 +2812,19 @@
    "titulo": "Modest Mouse - Good News for People Who Love Bad News (Full Album)",
    "canal": "Gal Godonut",
    "duracion": "48:52",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "1401": [
+  {
+   "url": "https://www.mixcloud.com/MixesByOtherDJs/alexander-barck-jazzanova-live-la-paillote-cagliari-italy-june-25-2010/",
+   "titulo": "Alexander Barck (Jazzanova) - Live @ La Paillote, Cagliari, Italy (June 25, 2010)",
+   "canal": "Mixes By Other Djs",
+   "duracion": "79:46",
+   "nota": "es otra sesión del mismo año",
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1424": [
@@ -1046,7 +2833,8 @@
    "titulo": "Elesbaan presenta Bizarre Nights / set original emitido en Radio 3 / 2003",
    "canal": "Elesbaan",
    "duracion": "1:15:02",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1438": [
@@ -1055,7 +2843,8 @@
    "titulo": "Jairomendez Puta Rumba EP",
    "canal": "cocobassrecs",
    "solo_enlace": true,
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1460": [
@@ -1068,20 +2857,33 @@
    "comprobado": "ok"
   }
  ],
+ "1464": [
+  {
+   "url": "https://www.youtube.com/watch?v=4k8ICZoMIJ0",
+   "titulo": "UNDROP - Train",
+   "canal": "Subterfuge Records",
+   "duracion": "3:32",
+   "nota": "es el primer tema del disco, no el disco entero",
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
  "1480": [
   {
    "url": "https://www.youtube.com/watch?v=h_sGFUBdOMI",
    "titulo": "The Offspring - Ignition (Full album)",
    "canal": "Punk Drunk",
    "duracion": "37:32",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://www.youtube.com/watch?v=xm3fB9GHH-s",
    "titulo": "Punk-O-Rama Vol.1 [1994]",
    "canal": "Ox Ax Vx Cx",
    "duracion": "42:50",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 1
   }
  ],
  "1503": [
@@ -1090,7 +2892,8 @@
    "titulo": "Deadmau5 - Live at @ Earl's Court (18-12-2010) (Full Album)",
    "canal": "LeLionDrum",
    "duracion": "1:57:42",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1536": [
@@ -1099,42 +2902,48 @@
    "titulo": "29 08 2010 - Fatboy Slim Live @ SW4 Festival, Clapham Common, London, UK",
    "canal": "FBSO",
    "duracion": "56:07",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   },
   {
    "url": "https://www.mixcloud.com/Francisnotdead/09-07-2010-fatboy-slim-live-at-oxegen-festival-ireland/",
    "titulo": "09 07 2010 - Fatboy Slim Live at Oxegen Festival, Ireland",
    "canal": "FBSO",
    "duracion": "1:53:05",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 2
   },
   {
    "url": "https://www.youtube.com/watch?v=cDh41apNAuU",
    "titulo": "Fatboy Slim - Dance Bitch",
    "canal": "Michal Frano",
    "duracion": "1:15:45",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 3
   },
   {
    "url": "https://www.mixcloud.com/Francisnotdead/mixmag-fatboy-slim-the-legend-returns-2010/",
    "titulo": "Mixmag: Fatboy Slim - The Legend Returns (2010)",
    "canal": "FBSO",
    "duracion": "50:59",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 6
   },
   {
    "url": "https://soundcloud.com/znuffy/fatboy-slim-october-2010-mix",
    "titulo": "Fatboy Slim - October 2010 Mix",
    "canal": "Znuff",
    "duracion": "30:43",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 9
   },
   {
    "url": "https://www.mixcloud.com/bigbeatmixes/fatboy-slim-live-on-brighton-beach/",
    "titulo": "Fatboy Slim - Live On Brighton Beach",
    "canal": "bigbeatmixes",
    "duracion": "1:12:04",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 5
   }
  ],
  "1549": [
@@ -1144,7 +2953,17 @@
    "canal": "Almost TheHEALTHY",
    "duracion": "11:30",
    "nota": "puede no ser la misma cinta que se enlazaba",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "1555": [
+  {
+   "url": "https://soundcloud.com/magneto/fiesta-safari",
+   "titulo": "FIESTA SAFARI",
+   "canal": "o.g. dj magneto",
+   "comprobado": "ok",
+   "hueco": 1
   }
  ],
  "1629": [
@@ -1196,7 +3015,8 @@
    "canal": "Cabeza!",
    "duracion": "6:03",
    "nota": "solo un tema del EP",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1767": [
@@ -1205,7 +3025,8 @@
    "titulo": "Alter Echo & ERS-1 - ...The Matters of Dub...",
    "canal": "wada",
    "duracion": "1:08:29",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1818": [
@@ -1223,7 +3044,8 @@
    "canal": "My Tracklist (by JuanPe K)",
    "duracion": "2:01:21",
    "nota": "puede no ser el mismo set que se enlazaba",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1846": [
@@ -1232,7 +3054,19 @@
    "titulo": "Podcast 198: Virgo Four",
    "canal": "XLR8R",
    "duracion": "54:42",
-   "comprobado": "ok"
+   "comprobado": "ok",
+   "hueco": 0
+  }
+ ],
+ "1859": [
+  {
+   "url": "https://www.youtube.com/watch?v=IaSv5OEvmls",
+   "titulo": "Julio Bashmore - Essential Mix - 2011-09-24",
+   "canal": "Classic DJ Sets",
+   "duracion": "1:59:26",
+   "nota": "es su Essential Mix, emitido dos semanas después de la entrada; no es el que se enlazaba",
+   "comprobado": "ok",
+   "hueco": 0
   }
  ],
  "1947": [
