@@ -359,3 +359,308 @@
 2089 | Anstam Dispel Dances | Roly Porter Akheron Fall
 2224 | Daedelus mix 2012 | Yohei Oki
 2266 | Error382 382
+
+# Tercera pasada: «id:hueco | consulta», una por cada enlace de descarga retirado que nombra algo concreto
+4:0 | Chinatown Alma Rota | Chinatown Alma Rota rap 2003
+7:2 | The Prodigy Voodoo People Pendulum remix
+7:3 | Counterstrike Therapy Sessions 2006 | Counterstrike live at Therapy Sessions
+23:0 | Abaco Pienso en alto | Abaco Pienso en alto rap 2007
+66:0 | mdema beats demo | mdema instrumental hip hop
+70:3 | Dillinger Cocaine In My Brain
+70:5 | Barrington Levy Under Mi Sensi
+70:6 | Devin the Dude Doobie Ashtray
+70:8 | Danger Mouse Jemini Don't Do Drugs
+70:9 | Eminem Drug Ballad | Eminem Drugs Got a Hold of Me
+70:10 | Rick James Mary Jane
+70:2 | Infinite Potential Amber MC Optical Illusion
+71:1 | DJ Shadow Diminishing Returns Part 2
+84:0 | Silicon Boogie Dangerous Mixtape | Silicon Boogie dj mix
+84:1 | DJ Uve vs DJ Tres Off The Pot | DJ Uve DJ Tres
+106:0 | Xol Pyloric Antrum
+106:1 | Blastto Bassjam Show 52
+133:0 | The Funky Strike Footworks Oskr1 | Oskr1 mixtape funk
+191:0 | Milosh Awful Game
+191:0 | Bomb The Bass So Special
+191:0 | Matthew Herbert Big Band The Story
+191:0 | Circlesquare Dancers
+191:0 | Boozoo Bajou Flickers
+203:0 | Suburbass Glenfarg Scotland 2004 | Suburbass 6TM
+212:0 | Generation Bass Tropicaliente mix | Dancing Cheetah Tropicaliente
+212:1 | Blastto Homenaje Michael Jackson mix
+215:0 | Antichristus Antichrist LP Podcast | Antichristus Independenza dnb
+216:0 | Xol Dirty Basstard | William Cutting mix Putang Clan
+223:0 | Buraka Som Sistema Blood Diamond Mixtape | Buraka Som Sistema mixtape 2009 Mad Decent
+230:1 | Xpansul Aún no me he repuesto Radio 3 | Xpansul dj set 2008
+230:2 | John Acquaviva Aún no me he repuesto Radio 3 | John Acquaviva dj set 2009
+230:3 | DJ Rupture Aún no me he repuesto Radio 3 | DJ Rupture mix 2009
+230:8 | Dilated Peoples 9:30 Club live
+231:0 | Release the Beats blog mix 2009
+243:0 | Dr Piyayo Breakin Dex | Dr Piyayo breakbeat Electrodelia
+243:1 | Teto Junglistreets ragga jungle
+243:2 | Vergara Junglistreets drum and bass Electrodelia
+243:3 | Giulio Perinello K hardtek
+245:0 | Beat Torrent live at Belle Vilaine | Beat Torrent live
+247:0 | Hollertronix Vol 4
+247:1 | Hollertronix Vol 7
+247:2 | Hollertronix Vol 8
+247:6 | HavocNdeeD Dub Fi Dub
+256:1 | Kiko De Gallo Shaking the Beats
+256:2 | DJ Rideon Heater
+273:0 | Especial Siglo XXI Radio 3 Kevin Saunderson | Sonia Briz Siglo XXI Radio 3
+283:0 | Them Crooked Vultures full album
+284:0 | Black Sabbath Black Sabbath 1970 full album
+285:0 | Florence and the Machine Lungs full album | Florence and the Machine Girl with One Eye Bayou Percussion Version
+286:0 | Nine Inch Nails And All That Could Have Been live
+286:1 | Nine Inch Nails Still 2002 | Nine Inch Nails Still The Fragile piano
+286:2 | Nine Inch Nails Ghosts I-IV
+294:0 | The Sword Gods of the Earth full album | The Sword Age of Winters full album
+297:1 | Robert Crumb Heroes of the Blues | Robert Crumb Pioneers of Country Music
+437:1 | DJ Soak live at The Mill
+441:0 | Paul Devro Loop Zombies Mexico
+448:0 | Maestro Fresh Wes Symphony in Effect full album | The Mohawks The Champ full album
+457:0 | The Stone Roses The Stone Roses full album 1989
+488:0 | Rinse FM A Plus Yellow | A+ Yellow uk funky mix
+563:0 | Massive Attack Heligoland full album
+563:1 | Massive Attack Collected full album
+629:1 | Boy Better Know Rinse FM 2010 | Boy Better Know Bloc 2010
+629:2 | Zinc Rinse FM 2010 | DJ Zinc Bloc 2010 set
+629:4 | N-Type Rinse FM January 2010
+795:1 | Sonidero Cordobestia Cumbias Momificadas | Sonido Cordobestia Yo me llamo cumbia
+795:2 | Villa Diamante Empacho Digital
+795:3 | Toy Selectah Mex More | Toy Selectah Half Colombian Half Mexican Bandit
+795:4 | Toy Selectah NRMAL podcast
+795:5 | Toy Selectah Raverton
+795:6 | Super Guachin Bass de la Villa | Super Guachin Ayoba
+795:7 | Sonido del Principe Cumbia Healing | Sonido del Principe Shake that strange fruit
+795:8 | DJ Rupture K K Kumbia | DJ Rupture cumbia mix
+795:10 | The Rough Guide to Cumbia
+795:11 | Mexican Dubwiser Sonidos de Hoy y Siempre | Mexican Dubwiser mixtape
+795:13 | The Roots of Chicha Psychedelic Cumbias from Peru
+795:14 | Cumbia Chango Rude Barriobeat | Rude Barriobeat cumbia mix
+795:15 | Sonido del Principe Nueva Cumbia Mix
+795:16 | Agrupacion Mamanis remix por no llorar | Himno al cucumelo remix
+866:4 | Oskr1 Cucumba mix
+866:6 | Oskr1 Flowriders n G's
+866:0 | Oskr1 DJ Noan Con limón sabe mejor
+876:0 | Sweet Sinners LaBoite Florida 135
+886:0 | Ceephax Acid Crew Impersonal Strikes | Ceephax Acid Crew live 2008
+886:1 | Guigoo Narkotek live 2008
+886:2 | AZ-Rotator live
+886:4 | TR-OODON 909 ghettotech
+886:5 | Duran Duran Duran live breakcore 2008
+886:6 | Radiometric Madbot82
+886:7 | DAVE The Drummer live 2009
+886:8 | Radium frenchcore live 2009
+922:0 | Sensational Spectre Acid & Bass
+944:0 | Cypress Hill Rise Up full album
+962:0 | Gang Starr No More Mr Nice Guy album
+962:1 | Guru Jazzmatazz Volume 1 full album
+962:2 | Guru Jazzmatazz Volume 2 The New Reality full album
+962:3 | Guru Jazzmatazz Streetsoul full album
+1001:2 | Derrick May live in Tokyo
+1001:3 | DJ Mehdi mix 2008
+1001:4 | Fucks n Kisses mix 2008
+1001:6 | Nu Northern Soul July 2009 mix
+1001:7 | Streetlife DJs mix 2008
+1001:8 | Zombie Nation dj mix 2009
+1001:9 | Abe Duque dj set 2009
+1221:0 | Dr Chi Try It Yourself | Chikungunya breakcore netlabel
+1255:0 | American Graffiti soundtrack full album
+1293:0 | Mix Master Mike Napalm Rockets | Napalm Rockets mixtape
+1219:2 | The Rub Hip Hop History 1981
+1324:0 | Machinedrum Freedumb mixtape | Machinedrum FREEdumb
+1331:0 | Teutonik Disaster | Gomma Teutonik Disaster Mythen in Tüten
+1331:1 | Teutonik Disaster 2
+1338:0 | Su Majestad La Cumbia programa 1 origenes Colombia
+1345:0 | D-La Evolución instrumental
+1401:0 | Alexander Barck mix | Alexander Barck Jazzanova dj set
+1464:0 | Undrop The Train | Generation Next Pepsi recopilatorio 1998
+1468:0 | Rock Reaktor Radio 3 | Rock Reaktor Navidad
+1468:1 | El Sótano Radio 3 Navidad 2010
+1533:0 | Waya Waya Nómada | Waya Waya cumbia
+1555:1 | DJ Magneto Fiesta Safari
+1669:0 | Guano Apes Bel Air full album
+1813:0 | Limewax Therapy Sessions 2011 | Limewax dj set 2010
+1813:1 | The Sect dj set 2011 | The Sect Therapy Sessions
+1859:0 | Chrissy Murderbot mix 2011 | Julio Bashmore mix 2011
+2014:0 | Death Grips Lost Boys
+2266:0 | ERROR382 382
+200:0 | Proktah Labyrinth
+200:1 | Valevo Frag
+200:2 | ADAM Power Isolation
+200:3 | Zardonic Relentless Beating
+200:4 | LSD Uziel
+200:5 | Gravity Zero Where Is Here
+200:6 | SFS Techno B
+200:7 | Destination Unknown Killing Fields
+200:8 | Asphexia Predeath
+200:9 | kr4y Jerk
+200:10 | Stereotype Victory Or Death
+200:11 | Violentbreakz Exekutive
+200:12 | Kaiza feat. amex PsyKo
+200:13 | Isotop Shots Burning Identity
+200:14 | Phony Lean Militant Mutants
+200:15 | Phony Gravity
+200:16 | Histibe Microcosmos
+200:17 | Tenebra Dominatrix
+200:18 | CJ Weaver Steel
+200:19 | Maztek Technologic
+200:20 | NeuralNoise The Room
+200:21 | Tamas Violent Skillz Internal Fear
+200:22 | Matt Domino Wound Circus
+200:23 | Pylon feat. Yabol Structural Machinery Crossing
+200:24 | Dementia NME Click Appendix
+200:25 | Spinor Combustion
+200:26 | Mocks Cycle23
+200:27 | Walder Thalleo
+200:28 | Matt Domino The Infernal
+200:29 | Bowser Zerhirner
+200:30 | Atom Medetina
+200:31 | amex Kaiza Team
+200:32 | Soccom Supernatural
+200:33 | Zardonic Driveburner
+200:34 | Subrai Deranged
+200:35 | Spherix Bantom Past Tense
+200:36 | WaveCut No War
+200:37 | Pbasiq Hesitate
+200:38 | Malsum Silk
+200:39 | Salamandra Australian Fading Suns RMX
+200:40 | Budoka Invisible Killer
+200:41 | amex Kaiza Schlontz Der General
+200:42 | Azrael Breach
+200:43 | D-Struct Out Patient
+200:44 | Mind Xeno Error Abandon
+200:45 | Flame Toys On The Moon
+200:46 | Destination Unknown Implex Mechanical Heroes
+200:47 | Budoka Morphball
+200:48 | amex Egoschwein amex Kaiza RMX
+200:49 | Sniper Kisum
+200:50 | amex Sniper Electrohorse
+200:51 | amex Egoschwein
+200:52 | Syneptic Blood
+200:53 | Syneptic Violera
+200:54 | Syneptic Black Hole
+200:55 | Acid_Lab Scale Fade Away
+200:56 | Acid_Lab Dominator
+200:57 | Acid_Lab Hardwired
+200:58 | Cyclone Let’s Get Ill
+200:59 | Cyclone Turning Science
+200:60 | Cyclone Arcanoid
+200:61 | Zardonic Braindrainer
+200:62 | Zardonic Reliquia
+200:63 | Zardonic Acid Industries
+200:64 | Budoka On The Run
+200:65 | Budoka Soular
+200:66 | Budoka Broken Arrow
+200:67 | Budoka Sick Boy
+200:68 | Budoka Odyssee 10000
+200:69 | Budoka Renegade Guitarz
+200:70 | Budoka The Unseen
+200:71 | Budoka Whiplash
+200:72 | Budoka Budo Fist Style
+200:73 | kRoNe Cosmik Life
+200:74 | kRoNe Red Moon
+200:75 | kRoNe Electrical Storm
+200:76 | Insecticide Ladehemmungen
+200:77 | Insecticide Cut End Of Stalker
+200:78 | Destination Unknown Insecticide Boulderdash
+200:79 | Tenebra aka Flame Lex Phantoms
+200:80 | Flame XZ32 Atom Breakbone Flame VIP
+200:81 | Flame XZ32 The Shield
+200:82 | amex Kaiza Shrinz Typecell RMX
+200:83 | amex Kaiza Shrinz Johannes Ahlberg RMX 1
+200:84 | amex Kaiza Shrinz RMX 2
+200:85 | amex Kaiza Shrinz D-Struct RMX
+200:86 | amex Kaiza Shrinz Hi-Lar RMX
+200:87 | amex Kaiza Shrinz Zardonic RMX
+200:88 | amex Kaiza Shrinz Testone RMX
+200:89 | amex Kaiza Shrinz Malsum RMX
+200:90 | amex Kaiza Shrinz Flame RMX
+200:91 | Azrael I Sul
+200:92 | Azrael Suolile
+200:93 | Azrael Fission 2006
+200:94 | Pyro Cyborg Assasin
+200:95 | Pyro Elektrik
+200:96 | Pyro Energy
+200:97 | Pyro Transcendence
+200:98 | Pyro 4 Corners
+200:99 | Pyro Photon Storm
+200:100 | Pyro Crossworld
+200:101 | Pyro Antimatter
+200:102 | Pyro The Outer Rings
+200:103 | Hidden Lab Waypoint
+200:104 | Hidden Lab Leaving
+200:105 | Materia Cordless
+200:106 | MRX Tune1
+200:107 | MRX Tune2
+200:108 | MRX Tune3
+200:109 | Typecell Marterials
+200:110 | Typecell Consequence
+200:111 | Typecell feat. Kaerry Intensity
+200:112 | Paranoise Optimal Narcoleptic
+200:113 | Paranoise Optimal Porn Heat
+200:114 | Paranoise Optimal Subway
+200:115 | Destination Unknown Coordinates
+200:116 | Destination Unknown No Escape VIP
+200:117 | Destination Unknown Never Forget
+200:118 | Azrael Fission
+200:119 | Azrael Projection
+200:120 | Azrael Viral
+200:121 | Hi-Lar Prod 056
+200:122 | Hi-Lar Next Wave
+200:123 | Hi-Lar Prod 089
+200:124 | amex Clavinov
+200:125 | amex Good Guy
+200:126 | shyzomax Urlust
+200:127 | amex Dystopia
+200:128 | amex Highhead RMX
+200:129 | amex Phraser DNB-Mix
+200:130 | amex Highhead
+200:131 | amex Laufband
+200:132 | amex Sein
+266 | Depeche Mode Something to do
+266 | Depeche Mode Sweetest Perfection
+266 | Depeche Mode Halo
+266 | Depeche Mode Blasphemous Rumours
+266 | Depeche Mode Lie to me
+266 | Depeche Mode Nothing Music for the Masses
+266 | Depeche Mode Never let me down again
+7:2 | Prodigy Voodoo People Pendulum Remix official video
+70:3 | Dillinger Cocaine In My Brain 1976
+70:5 | Barrington Levy Under Mi Sensi official
+70:6 | Devin the Dude Doobie Ashtray official audio
+70:9 | Eminem Drug Ballad official audio
+70:10 | Rick James Mary Jane official
+71:1 | DJ Shadow Diminishing Returns Part 2 2003 Radio 1
+191 | Matthew Herbert Big Band The Story feat Eska
+191 | Circlesquare Dancers official video
+286:0 | Nine Inch Nails And All That Could Have Been full concert Fragility 2002
+286:1 | Nine Inch Nails Still full album
+286:2 | Nine Inch Nails Ghosts I-IV full album
+563:0 | Massive Attack Heligoland album completo | Massive Attack Paradise Circus
+944:0 | Cypress Hill Rise Up 2010 album
+1331 | Gomma Teutonik Disaster compilation German Funk New Wave
+795:12 | Cumbia Beat Vol 1 Vampisoul
+201 | Black Hoe netlabel dubstep | Black Hoe free netlabel breakcore
+232:0 | El Chavo en Desparrame Despamix | Despamix#8 Chavo en Desparrame
+296:0 | Tornamesistas Diplo tritura el 2009 El Ambigu | El Ambigu Radio 3 Diplo 2009
+170 | Let's Boogaloo Deep Funk Soul Latin Boogaloo compilation | Let's Boogaloo Volume 2
+1859 | Julio Bashmore mix 2011 Around Um Bongo's Revenge Heartbreaker | Julio Bashmore podcast 2011
+866 | Oskr1 mix breaks funk | Oskr1 Ziakstyle
+416 | Kiki BPitch Live at Goa 2009 | Kiki Bpitch Control live 2009
+277 | Dave Clarke chart December 2009 White Noise
+488 | A Plus Rinse FM 2010 house uk funky mix
+212 | Dancing Cheetah Generation Bass Tropicaliente | Bersa Discos Dancing Cheetah mix
+216 | William Cutting Pu-Tang | Pu-God William Cutting electro
+886:3 | Sweeterbeat electro set
+886:4 | TR-OODON 909
+886:5 | Duran Duran Duran DJ set breakcore | Duran Duran Duran Boiler Room
+795:16 | Agrupacion Mamanis cumbia
+795:1 | Sonidero Cordobestia
+795:6 | Super Guachin Pega la gilada
+629:3 | N-Type FWD Rinse January 2010
+1221 | Dr. Chi chkgn breakcore
+1464:0 | Generation Next by Pepsi 1998 disco completo
+84:0 | Silicon Boogie Silicon Garden mixtape
+133:0 | Funky Strike Footworks mix breakdance
+1331 | Teutonik Disaster Vol 1 Gomma
